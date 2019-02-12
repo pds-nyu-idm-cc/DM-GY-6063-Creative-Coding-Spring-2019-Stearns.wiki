@@ -2,4 +2,4 @@
 
 ## Journals
 
-[Phillip Stearns](journals/)
+[Phillip Stearns](journals/pstearns/pstearns_journal.md)
