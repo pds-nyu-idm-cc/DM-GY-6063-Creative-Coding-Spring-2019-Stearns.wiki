@@ -1,0 +1,19 @@
+# Notes, Examples, Assignments
+
+## WK 01
+
+* [Notes](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk01/notes-wk-01.md)
+* [Examples](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/tree/master/wk01/sketches)
+* [Homework](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk01/HomeWork-WK01.md)
+
+## WK 02
+
+* [Notes](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk02/notes-wk-02.md)
+* [Examples](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/tree/master/wk02/class_example_sketches)
+* [Homework](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk02/HomeWork-WK02.md)
+
+## WK 03
+
+* [Notes]()
+* [Examples]()
+* [Homework]()

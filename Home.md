@@ -1,16 +1,13 @@
-# Welcome to the DM-GY-6063-Creative-Coding-Spring-2019-Stearns wiki!
+# DM-GY-6063-Creative-Coding-Spring-2019-Stearns
 
-### Edited with markdown!
 
-## Today's Date:
 
-**Here's something interesting I found:**
+## Quick Links:
 
-a paragraph or two about the thing
+### [Notes, Examples, Homework Assignments](materials.md)
+### [Schedule](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/schedule.md)
+### [Presentation Assignments](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/research_presentation.md)
+### [Class Resources](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/resources.md)
+### [Syllabus](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/syllabus.md)
 
-add some images
-maybe links
-
-```
-code snippets
-```
+### [GitHub Help](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns)
