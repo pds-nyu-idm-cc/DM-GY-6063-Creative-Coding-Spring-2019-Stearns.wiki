@@ -1,10 +1,16 @@
 # Phillip's Creative Coding Journal
 
-## The Next Entry
-
 ## Tuesday February, 12th
 
 Today I went through GitHub hell...
+
+The .DS_Store file has plagued our class branches for weeks, but finally there may be an end in sight. After many painful manual merges where I tried to manually remote the pesky file from pull requests and ultimately our class repo, it seems that we are making some progress.
+
+Today, we started off class by making sure everyone had successfully updated their branch by reviewing [these steps](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/github_help/github_merging.md). The big item to check is that everyone has .DS_Store in their .gitignore file, set by clicking Repository > Repository Settings > Ignored Files and making sure that it's the only line present.
+
+We went over best practices of keeping our branches up to date. The first thing we should always do when sitting down to work on class material, is update the branch:
+
+Inhale, Fetch from Origin, Merge Upstream/Master into Current Branch, Push to Origin, and Exhale.
 
 
 ## Monday February, 11th
