@@ -1,5 +1,12 @@
 # Phillip's Creative Coding Journal
 
+## The Next Entry
+
+## Tuesday February, 12th
+
+Today I went through GitHub hell...
+
+
 ## Monday February, 11th
 
 This past week, I had three major projects to balance. First was a major installation for the Swiss furniture company [USM](https://www.usm.com/), second is a class on Ethical Hacking that I'm teaching at [Pioneer Works](https://pioneerworks.org/classes), and last but not least is a really awesome class on [Creative Coding](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns) that I'm teaching at NYU.
