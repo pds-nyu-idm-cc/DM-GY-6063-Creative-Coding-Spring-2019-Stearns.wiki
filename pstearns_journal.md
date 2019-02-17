@@ -12,6 +12,8 @@ We went over best practices of keeping our branches up to date. The first thing 
 
 Inhale, Fetch from Origin, Merge Upstream/Master into Current Branch, Push to Origin, and Exhale.
 
+There's also a new walkthrough on cloning and editing the wiki for posting journal entries that I promised to make.
+
 
 ## Monday February, 11th
 
