@@ -14,6 +14,6 @@
 
 ## WK 03
 
-* [Notes]()
-* [Examples]()
-* [Homework]()
+* [Notes](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk03/notes-wk-03.md)
+* [Examples](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/tree/master/wk03/examples)
+* [Homework](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk03/HomeWork-WK03.md)
