@@ -1,8 +1,14 @@
-
-
-
 ### [Hello, I love you won't you tell me your name](https://youtu.be/rX9Nb4KM9OQ?t=23)
 
+## Feb 19
+
+
+
+## Feb 12 
+
+After much doodling, I finally have half of an idea to eventually make into a game. The basic concept is to drive a sailboat to an island. I 'discovered' that .svg files can be inserted into Processing and they can be manipulated if needed. For now, I'm going to use this feature to save time on the drawing part.
+
+To be able to reach the island, I need to calculate whether the boat has finally arrived in the island area. Once that is true, I can show a 'game over' screen. Finally, I used royalty free sounds: one for the background [water noise](https://freesound.org/people/Pfannkuchn/sounds/360630/), and one ['ta-da'](https://freesound.org/people/plasterbrain/sounds/397354/) for the game over screen. [Freesound](https://freesound.org)
 
 ## Feb 5
 
