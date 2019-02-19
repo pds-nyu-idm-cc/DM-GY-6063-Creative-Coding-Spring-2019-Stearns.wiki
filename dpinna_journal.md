@@ -45,3 +45,14 @@ Lately, I've been playing with Python and Nodejs and various sensors and boards 
 - [Simon Stålenhag sci-fi paintings](http://www.simonstalenhag.se) (e.g., [Incident on the edge of town](https://www.redbubble.com/people/simonstalenhag/works/22450837-incident-on-the-edge-of-town) 
 - Dieter Rams' various projects, e.g. [Braun T1000 radio](http://dasprogramm.co.uk/shop/braun/view/27)
 - Vignelli's design ideas and execution: [1972 NY subway map](http://www.openculture.com/2014/05/designer-massimo-vignelli-explains-his-iconic-1972-new-york-city-subway-map.html), [Demitasse](https://www.dinnerpartydownload.org/design-is-one/).
+
+## Home climate: A project to discover and play with electronics and boards.
+
+I've owned a raspberry pi for many years, and I've destroyed a few, installing different OSs in them and keep them always on. I never took interest int he GPIO ports, but I suspected they were somehow important. After the finals in December, I decided to dedicate some time in playing with soldering, electronics and these magic GPIO ports. 
+
+What I decided I wanted to create was a set of sensors to measure temperature and humidity in my Brooklyn flat. I suspected that the air was a bit too dry and even with the radiators turned off it remains incredibly hot. 
+
+After some research, I found the cheap DHT-11 as nice sensors and discovered the ESP8622 board. Multiple firmware can be loaded into these wifi boards but having a little bit of familiarity with python, I decided to opt for the [Micropython firmware](http://micropython.org).
+I dismantled a couple of old USB power banks I had lying around and created a few sensors that every 30 minutes check humidity and temperature and send it to a local raspberry pi. In here a [Flask server](http://flask.pocoo.org) (yet again, python) is receiving the data from the sensors and provides a simple visualization. 
+
+Apart from the personal satisfaction to have 'built' something (more like put together) I believe these small sensors respect the need for data and the ability to use technology for something useful, without compromising in privacy, without creating the need for a large infrastructure and without needing a lot of electricity. There's the opportunity to optimize these sensors a bit and make sure they can run for months on a single charge. 
