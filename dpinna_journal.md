@@ -1,1 +1,29 @@
 ### Hello
+
+
+## Feb 5
+
+### Describe yourself and your current professional or creative practice in 1-2 paragraphs
+
+Hi! I'm Diego, I'm originally from Italy but spent quite a few years in London, UK. I've worked for about 8 years as a UX designer. I like variety, so I've enjoyed designing in a broad spectrum of products (iOS & Android mobile apps - Blackberry too [sic!], responsive websites and web applications, desktop software, experience design) and different sectors (Automotive, Academic, Healthcare, Insurance, Banking, Finance, Sports Betting, Pharmaceuticals, NGOs, Manufacturing, Social media, Advertising).
+
+Lately, I've been playing with Python and Nodejs and various sensors and boards (ESP8622, raspberry pi) to create small products end-to-end (from hardware to software).
+
+### Include images and links
+- [diegopinna.com](diegopinna.com) a selection of works from my portfolio
+- [Flickr](https://www.flickr.com/photos/dpinna13/) some pictures I take and edit
+
+### What kind of work are you interested in exploring during this class.
+- new ways to create a UI navigation for a small system (e.g., car dashboard, ATM, tickets kiosk or similar)
+- a paradigm for cross-cultural UIs (what Ikea's instruction achieve without words, or car symbols, applied to any other sector) that also considers accessibility from the ground up. 
+
+## What Inspires me
+### What are your current inspirations?
+- I find a lot of exciting projects and collection of ideas in Github and HNnews. "Behance" and "Creative Review" are an excellent gateway to other creative sectors that otherwise would be difficult to explore. 
+### People, projects, places, activities, tech and non-tech related:
+- Ustwo's Monument Valley games: [Monument Valley 2](https://ustwogames.co.uk/games/monument-valley-2/)
+- Luke Wroblewski, [lukew.com](lukew.com)
+- Julie Zhuo, [The year of the looking glass](https://medium.com/the-year-of-the-looking-glass)
+- [Simon Stålenhag sci-fi paintings](http://www.simonstalenhag.se) (e.g., [Incident on the edge of town](https://www.redbubble.com/people/simonstalenhag/works/22450837-incident-on-the-edge-of-town) 
+- Dieter Rams' various projects, e.g. [Braun T1000 radio](http://dasprogramm.co.uk/shop/braun/view/27)
+- Vignelli's design ideas and execution: [1972 NY subway map](http://www.openculture.com/2014/05/designer-massimo-vignelli-explains-his-iconic-1972-new-york-city-subway-map.html), [Demitasse](https://www.dinnerpartydownload.org/design-is-one/).
