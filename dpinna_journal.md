@@ -2,6 +2,13 @@
 
 ## Feb 19
 
+After an initial attempt to move the boat into a class object, I had to pause that effort as I wasn't able to add interaction to that object. I found a 'Super Mario' project for processing.js which at least suggests approaches that I should follow. 
+
+I added 'states' to the boat so when the boat is going right or left a different .svg is visualized. Once I introduce the logic for the hull integrity and the obstacles, I can add the 'sinking' state. I will need to check how to add a .gif to processing and, most importantly, how to create one based on my .svg files. 
+
+I keep having issues with the .svg I created from Sketch so that a manual edit of the file is always required. For the image of the wreck obstacles, I've tried to add them up as .png, but I suspect that is having a negative impact on the loading time. 
+
+I can now create a level via class: I need to provide the coordinates for the safe harbor and four obstacles.  I have created three different variations of new obstacles called Pirate islands. I will investigate how to extend the Island object (and/or maybe the obstacle one ?) and insert them into the level object. 
 
 
 ## Feb 12 
