@@ -3,9 +3,10 @@
 ## February, 12nd
 ### War Fan by Effy Fan
 
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/9B7zU-yyLAk?start=7744" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>## 
 
-[Watch this Video on YouTube](https://youtu.be/9B7zU-yyLAk?t=7744) 
+[[!Alt text](https://img.youtube.com/vi/9B7zU-yyLAk/0.jpg)](https://youtu.be/9B7zU-yyLAk?t=7744) 
 `Video starts at 2:09:00`
 
 
