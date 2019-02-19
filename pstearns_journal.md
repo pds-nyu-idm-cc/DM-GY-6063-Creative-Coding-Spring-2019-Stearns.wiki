@@ -1,5 +1,31 @@
 # Phillip's Creative Coding Journal
 
+## Monday February, 18th
+
+![](images/pstearns/leak.png)
+
+Following the 2016 elections, I turned my attention to how the Internet has become weaponized. Focusing on the present, to better understand what exactly is going on has been an ongoing project.
+
+In 2017, I was visiting artist for 3 months at the Hochschule Düsseldorf's Institute for Research and Applied Arts (IRAA), and held a seminar titled, [Digital Dark Age](https://github.com/phillipdavidstearns/-000000).
+
+Just prior to my time in residence, the infamous Wikileaks published a trove of documents purportedly obtained from the CIA detailing its covert cyber operations division. I've since been obsessed with learning more about what state sponsored threat actors are up to in cyber space. Following threat intelligence blogs and research on malware conducted by security firms indicates a strong overlap between state sponsored hacking and criminal activity.
+
+Some of my research has presented opportunities to access leaked data. While in Paris giving a talk at Parson's, I stumbled across links to a torrent of files stolen from the Macron presidential election campaign. The elections were a few days away, and clearly someone was trying to influence the results, but I was curious to got through the data myself, not to let media agencies summarize the contents. I wanted to approach it with an open mind, without an agenda except to observe what was actually there.
+
+![](images/pstearns/pwned.png)
+
+Today, I had a similar opportunity. About a month ago, I received an email notification in my inbox alerting me that my email address was found in a massive database of stolen passwords, called Collection #1. The alert came from [Have I Been Pwned](https://haveibeenpwned.com/), run by Trevor Hunt. He's written a [post on the "breach"](https://www.troyhunt.com/the-773-million-record-collection-1-data-reach/), detailing its contents: 772+ million unique email addresses.
+
+What's more is that in the past weeks, word has been spreading that what Trevor has access to was not only just a part of the original Collection #1 database, but that there were also Collections #2 - #5 and others out there. There's over 1TB of data in these collections; much of it compressed.
+
+What am I going to do with it all? First, I want to know which of my email addresses and passwords have been exposed. Second, I want to find a way to make something beautiful from this mess. The only way to manage this much data is with automation. I'm going to be working on putting together a suite of tools to help me sort through, analyze, and rework the material in the coming months.
+
+Some ideas for reworking the material involved semantic analysis of the passwords, to see if some of the 1337 speak changing of letters into numbers and symbols can be understood by a machine, and then teach that machine to create poetry using only exposed passwords.
+
+An easy task, would be to do basic statistical analysis and create a force directed graph of passwords based on frequency, but then also on their morphology.
+
+[Spam Poetry](https://en.wikipedia.org/wiki/Spam_poetry) anyone?
+
 ## Saturday February, 16th
 
 ### Lock Picking @ NYC Resistor
