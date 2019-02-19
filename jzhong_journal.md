@@ -1,14 +1,12 @@
 # James's Creative Coding Journal
 
-##Feburary, 19th
+## February, 12nd
+### War Fan by Effy Fan
 
-##Feburary, 12nd
-###War Fan by Effy Fan
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9B7zU-yyLAk?start=7744" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9B7zU-yyLAk?start=7744" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>## 
 
 [Watch this Video on YouTube](https://youtu.be/9B7zU-yyLAk?t=7744) 
-```Video starts at 2:09:00```
+`Video starts at 2:09:00`
 
 
 This is a project done by Effy from NYU's ITP program. 
@@ -19,7 +17,7 @@ As for how I understand it, she designs it as a musical instrument. When the pla
 
 I can contact Effy for her original code or her complete program is anyone is interested in studying it.
 
-## Feburary, 5th
+## February, 5th
 ### About Myself
 My `"real"` name is Shuai Zhong, but I've been called James since first grade in elementary school. I went to a bilingual school in Guangzhou China, and the English teacher who came from the United States wanted to give everybody an English name (for his own convenience, I think). And that is how I became James. After I graduate from high school in China, I went to the University of Pittsburgh for my BA, communication major with a music minor. 
 
