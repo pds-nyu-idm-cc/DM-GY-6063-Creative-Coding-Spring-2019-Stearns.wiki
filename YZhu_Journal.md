@@ -1,0 +1,89 @@
+# Yundi Jude Zhu's Creative Coding Journal
+
+## Tuesday, February 19, 2019
+
+### Journal 6: Today I (maybe) finished my first game! 
+
+It took me almost two weeks to catch up all the coding concepts and techniques to make a super simple game in Processing. It feels like the debugging process takes centuries, but I am glad that I made something that looks like a game! Yay!
+
+It's really unbelievable. While I was looking for reference online, many students say that making a game is like their final project for their very first Processing coding class. But we are able to make one by week 3. 
+
+Surprsingly, I feel that coding is not the hardest part during the game making process. I actually spent more time on concepting what the game should be about and what variables and functions I should use to make it fun. This really reminds me of my daily job as a journalist--the hardest part is how to find the story. A good story can only be told when the story itself is good.
+
+I went to cover the [New York Tory Fair](https://www.toyfairny.com/) these days, and a STEAM toy exhibitor really inspired me. He told me in an interview: Coding is important to us, because computer is the most powerful tool in our society, like pen and paper used to be. If you are able to code, it means that you are able to command computers. With the ability to code, you are able to use the most powerful tool in the world to create whatever that's gonna change the world.
+
+![](https://thumbor.forbes.com/thumbor/960x0/https%3A%2F%2Fblogs-images.forbes.com%2Fandyrobertson%2Ffiles%2F2019%2F02%2Ftoyfair-1.jpg)
+
+Even though my very frist game is really shitty, and I still have tons of work to catch on, I finally get the idea of what I am doing and what I should do next. Hopefully I can be able to code soon, like I am able to write and shoot.
+
+## Monday, February 18, 2019
+### Journal 5: Coolture Impact
+I came across an interactive display named [Coolture Imact](https://www.cooltureimpact.com/) on 42nd street, 8th Avenue. According to the website, it is "the largest interactive public art platform that intertwines reality and fantasy on the windows of the Port Authority Bus Terminal in Times Square."
+
+Coolture Impact is an incubator that explores and exploits new technologies, art content and social interaction. It creates a new paradigm in storytelling, where digital art is activated by, and exposed to, a large audience. Viewers are invited to experience and interact with art in a personal and exciting way to become an intrinsic part of the soulful artworks of our talented, featured artists.
+
+Since I work and live in the neighborhood, I have seen at least two different projects being featured on the interactive screens. The one impressed me most is a doodled New York City streets in simple colors. There are also ballons flying randomly on the street, and it looks like interacting with the passengers. I tried to wave at the screen, and the ballons were flowing my hands.
+
+![](https://www.leyard.com/media/1187128/coolture-timessquare.jpg)
+
+I wonder what techniques used for this kind of installation? What coding language does it use? Can Processing do something like this? Can I make something cool with Processing that can be featured on this screen one day?
+
+## Tuesday, February 12, 2019
+### Journal 4: Self challenge: Thinking in Math
+
+First of all, I found this [Macdown reference](https://macdown.uranusjr.com/blog/macdown-help/) that is very helpful.
+
+OK. The challenge. Since I have no background in coding, my very first challenge in coding is to think like a computer.
+
+According to Professor Stearns, computers operate with math. They can only understand human's order translated with math. As a liberal art student for whole my life, it's extremely hard for me to do that. (Chinese people are good at math is a big stereotype. I am not.)
+
+So, to train myself think like a computer, I am practicing how to use coordinate to locate an image on diagram instead of just doodle one on paper; instead of simply draw something bigger, I am considering what amount of components to increase to achieve a certain amount of larger size. I am also drawing mind maps to visualize logics behind my behaviors. 
+
+Since we are moving faster on the chapters, I am trying my best to adjust my logics. 
+
+>`if (JudeHungry > 50 ) {`
+>>`eatSomething`
+>>>`else {
+>>> goToSleep;`
+>>> 
+
+## Monday, February 11, 2019
+### Journal 3: What program is that?
+
+So, I looked through professor Stearns' website and found [this artwork](https://phillipstearns.com/artwork#/ayearincode/) very interesting:
+
+![](https://static1.squarespace.com/static/544a9357e4b0e537e01f1381/54ab0ab1e4b0f4be675d3ec5/55bbf1fde4b09f3341eed794/1438380561710/vectorDisplace001.png?format=2500w)
+
+The website didn't say much about what program used to create this cyborg oil painting. Can we do something similar with Processing? I am super excited to know how!
+
+## Tuesday, February 5, 2019
+### Journal 2: Jude's inspiration
+
+I am a full-time multimedia journalist who covers US-China related stories. My job requires me to be inspired by all the local and international media and news agencies. So, I am really into New York Times, New Yorker, VOX, VICE, and many Chinese media companies, such as Xinhua News Agency (新华社), South China Morning Post（南华早报）, and some social media channels like 当下频道 (sorry I didn't find their English name). I read their stories and watch their videos on a daily basis to get story ideas. I want my work to go viral and engage social awareness on some topics. Last year, I did a [short documentary](https://www.facebook.com/watch/?v=10156444655351291) on how Trump's immigration policy has been impacting millions of hardworking international students in getting their work visa.
+
+Recently, I am also inspired by NetFlix TV shows such as: "Black Mirror: Bandersnatch" and "Russian Doll". I am amazed by the concept of interactive storytelling. Few years ago, I took an interactive storytelling class with [Eko](https://helloeko.com/). There are many great projects like the "Black Mirror: Bandersnatch". The company has been exploring interactive storytelling in use of commercials, music video, and short films for many years. I think people are going to get bored with the passive viewership soon, and interactive storytelling is going to be everywhere.
+
+I am also inspired by "Summer Wars" (2009) and "Ready Player One" (2018), which both addressed on how virtual reality gaming could give us a platform to live a second life. Even though the VR headsets are still in its developing stage, I hope I could be capable of making VR stories that is not only a 360 video.
+
+![](https://media.giphy.com/media/3tMxUacS1ahcNSdBVh/giphy.gif)
+A clip from "Ready Player One" (2018)
+
+## Monday, February 4, 2019
+### Journal 1: About Yundi Jude Zhu
+
+![](https://66.media.tumblr.com/2f7033d432826a8fc7ef20bf626a5c85/tumblr_nus14aE8YX1uefyhgo1_1280.jpg)
+Jude's crazy selfie
+
+Hi!
+
+My name is Yundi Zhu, or Jude. I am originally from Beijing, China, and has been living in NYC for four years. I graduated with a B.A in Communications at the University of Colorado Denver, and a M.A in Media Studies at Pratt Institute. My professional history includes positions in journalism, advertising, marketing, public relations, and music production. My work varies from viral short videos to integrated digital storytelling.
+
+As a full-time multimedia reporter and a freelance video creator in New York City, I am taking my second master program at New York University to explore how multimedia storytelling could impact public consciousness and address social justice issues through the building of digital communities. Since I don't have any CS background, I am interested in learning anything about coding. I want to know how to build an interactive platform, as simple as a website, or as complicated as an art installation, to better tell a multimedia story.
+
+One project I aspire to is this interactive story: [Bhumika Can Speak For Herself](https://projects.asiaweekly.com/bhumika-can-speak-for-herself/) 
+
+Bhumika Shrestha is transgender rights activist and politician, and the first Nepali to travel abroad on an "other" gender passport. Nepal's LGTBI community has won several recent victories. The country now provides a third gender option on official documents, and is the first in Asia to explicitly protect gender and sexual minorities in its constitution. This interactive project allows audience to "live chat" with Bhmika, and ask her any questions.
+
+If you are interested in learning more about me, please check out my website: [www.juuud.com](http://www.juuud.com/) and my [LinkedIn](https://www.linkedin.com/in/juuud/).
+
+Thank you!
