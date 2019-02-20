@@ -14,7 +14,7 @@
 
 [Lauren Owen](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/lowen_journal)
 
-[Tao ZHANG](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/TZHANG)
+[Tao ZHANG](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/TZHANG_journal)
 
 
 
