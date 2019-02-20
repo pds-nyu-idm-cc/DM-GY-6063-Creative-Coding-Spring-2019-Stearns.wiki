@@ -6,3 +6,6 @@ I am Tao ZHANG, just a newbie accidentally stepping into the world of UI & UX, I
 
 Program is always magical to me, even if I was from computer science background. I have been touch with multiple programming languages, and used them to fulfil several purposes, such as speech processing, natural language processing. For most of the time, I was the person behind the scene to make a program and assure the function outside looks fancy. I just don’t know why the coding can be such creative and every time I saw an art piece or a well-designed product, I want to explore the program behind them, I want to tear the art apart, and figure out what is running to make it so attractive. So I would say, use programming to make art is something I have heard of but I might never want to try before. In some way, it challenges my coding skills. Seems like I am growing up, and learn something new.
 
+
+# Week_3 Journal
+
