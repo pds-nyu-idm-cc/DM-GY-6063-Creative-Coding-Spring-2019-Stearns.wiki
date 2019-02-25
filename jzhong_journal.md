@@ -18,12 +18,12 @@ Here is one of them: [Mural at 80 Flatbush] (http://downtownbrooklyn.com/news/20
 ![pano](https://newyorkyimby.com/wp-content/uploads/2017/11/80-Flatbush-November-2-1024x569.jpg)
 **and last but not least, this is what it looks like in whole**
 
-_**The Story**_ <br>
+####**The Story** 
 Briefly, the story behind the mural is that a developer bought the complex at 80 Flatbush and planned to build another high-rise apartment/business building over it. The construction was approved by the zoning office in 2017, but the residents at this area see this as another act of gentrification. <br>
 At 80 Flatbush Av, Fort-Greene, downtown Brooklyn, and the Boerum Hill area border. These three areas are considered highly gentrified and are filled with high-rise luxury residential, commercial, and mixed-use buildings. <br>
 But the community has another concern against 80 Flatbush av's construction. On the other side of Flatbush Avenue, sits a small garden named [Rockwell Place Bears Community Garden](https://goo.gl/maps/1s5VYReg1dk). Once the building rises up on the West side of the garden, it will block 50% of the sun time from the garden. Without enough sunshine, the plants in the garden would not survive. <br>
 
-_**Challenges**_ <br>
+####**Challenges**
 This mural consists of only white and black color, and the patterns are all drawn on a black surface with white paint. So to represent its color is fairly easy. However, it is up to us to interpret how hand-drawn patterns to appear on our digital adoption. Do we want it to be exactly like the mural, or do we make it look like a digital work? <br>
 For example, it is harder for us to make a perfect circle by hand, but for the computer, it is harder to make it imperfect. So when we try to adopt these artworks, whether do we imitate the imperfection made by human or not will be a question to figure out before we even start.
 
