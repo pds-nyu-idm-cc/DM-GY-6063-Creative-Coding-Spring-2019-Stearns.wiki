@@ -1,6 +1,38 @@
 # James's Creative Coding Journal
 
-## February, 12nd
+## February, 24th
+### Mural
+
+I was wondering if we can recreate murals on processing. First of all, most of the murals include shapes and patterns on a flat surface, which suits the condition we have on processing. At the same time, murals tend to express some sort of opinions or statements, and with digital tools, we can make the shapes and patterns dynamic. 
+
+Here is one of them: [Mural at 80 Flatbush] (http://downtownbrooklyn.com/news/2017/mural-at-80-flatbush).
+
+<br>
+![closeup picture 1](http://s3.amazonaws.com/downtown-brooklyn/imgr/mural-blog.jpg)
+**Here is a close-up of this Mural at 80 Flatbush.**
+
+[![Alt text](https://img.youtube.com/vi/9B7zU-yyLAk/0.jpg)](https://youtu.be/9B7zU-yyLAk?t=7744) 
+
+![mid distance](https://static1.squarespace.com/static/5a5d06af1f318da064198bb9/t/5acf8109352f53c9cae192d1/1523548559962/IMG_E2617.JPG)
+**and here is what it looks like when you are nearby.**
+
+![pano](https://newyorkyimby.com/wp-content/uploads/2017/11/80-Flatbush-November-2-1024x569.jpg)
+**and last but not least, this is what it looks like in whole**
+
+####**The Story** 
+Briefly, the story behind the mural is that a developer bought the complex at 80 Flatbush and planned to build another high-rise apartment/business building over it. The construction was approved by the zoning office in 2017, but the residents at this area see this as another act of gentrification. <br>
+At 80 Flatbush Av, Fort-Greene, downtown Brooklyn, and the Boerum Hill area border. These three areas are considered highly gentrified and are filled with high-rise luxury residential, commercial, and mixed-use buildings. <br>
+But the community has another concern against 80 Flatbush av's construction. On the other side of Flatbush Avenue, sits a small garden named [Rockwell Place Bears Community Garden](https://goo.gl/maps/1s5VYReg1dk). Once the building rises up on the West side of the garden, it will block 50% of the sun time from the garden. Without enough sunshine, the plants in the garden would not survive. <br>
+
+####**Challenges**
+This mural consists of only white and black color, and the patterns are all drawn on a black surface with white paint. So to represent its color is fairly easy. However, it is up to us to interpret how hand-drawn patterns to appear on our digital adoption. Do we want it to be exactly like the mural, or do we make it look like a digital work? <br>
+For example, it is harder for us to make a perfect circle by hand, but for the computer, it is harder to make it imperfect. So when we try to adopt these artworks, whether do we imitate the imperfection made by human or not will be a question to figure out before we even start.
+
+I will probably not do this in _Assignment 4_ but if anyone is willing to give a try, please do.
+
+
+
+## February, 12nd 
 ### War Fan by Effy Fan
 
 `Watch the video; Video starts at 2:09:00` 
@@ -15,7 +47,10 @@ As for how I understand it, she designs it as a musical instrument. When the pla
 
 I can contact Effy for her original code or her complete program is anyone is interested in studying it.
 
-## Challenges
+---
+
+### Challenges
+
 When I was working on assignment 2, I tried to make it more complicated than I needed to. I added a margin to display shapes and texts around the actual program. Initially, I was trying to make the shapes move horizontally, which I believe can be done by changing the Y value of the program. 
 
 ```
@@ -91,6 +126,8 @@ void draw() {
 ```
 
 It works with the `%` wrapping but I wanted it to bounce with the `if()`.
+
+---
 
 ## February, 5th
 ### About Myself
