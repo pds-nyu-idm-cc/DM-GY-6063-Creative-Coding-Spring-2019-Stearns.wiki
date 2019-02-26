@@ -1,9 +1,14 @@
 # Navigation
 
+* **[HOME](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki)**
+* **[MATERIALS](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/materials)**
+
 ## Student Journals
 
 
 [Iris Chen](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/ychen_journal)
+
+[Berta Hardiman](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/ahardiman_journal)
 
 [Nicole Nimeth](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/nimeth_journal)
 
