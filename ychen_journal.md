@@ -1,15 +1,96 @@
 #Iris Chen's Creative Coding Journal
 
+## Tuesday, February 26th
+
+### 1. Assignment Challenges
+
+This week's assignment is by far the most challenging one 😥...Challenges include:
+
+1. Using arrays to create different values of hue, saturation and brightness;
+2. Including different color schemes and complementary colors (relate to #1?);
+3. Class (I think I got the basic idea, but want to try again with more rectangles).
+
+I used [Mark Rothko](https://www.guggenheim.org/artwork/artist/mark-rothko)'s work as a first attempt to this assignment. Below is his original artwork [**UNTITLED**](http://www.artstor.org/collection/mark-rothko-collections-kate-rothko-prizel-and-christopher-rothko),1967.
+
+![](images/ychen_images/MR1.jpg)
+
+And with some codes I was able to produce the drawings below:
+ 
+![](images/ychen_images/MR-096.png)   ![](images/ychen_images/MR-198.png)
+
+I wanted to use arrays to sort out different values for hue, saturation, and brightness for the colors of the background and the two rectangles, so they can produce colors like complementary colros or different color schemes and so on. However, I've been having trouble with writing the arrays (I looked up various examples online as well as on Generative Design but I think I got distracted and confused by them). I haven't included this attempt of color changing in the assignment yet. I would like to fix this (with a fresh mind) at a later time.
+
+Meanwhile...I actually tried to remake Sonia Delaunay's work, but I was stuck at the beginning where I wanted to group the semicircles together so they could change colors together. 
+
+**Sonia Delaunay**
+
+![](images/ychen_images/sonia.jpg)
+
+
+**Mine:**
+Colors are random because I haven't gone that far yet...
+
+![](images/ychen_images/notsonia.png)
+
+
+### 2. Discovery: thedotisblack on YouTube
+
+While I was struggling through this assignment, I discovered this YouTube channel named **thedotisblack**, which is an addition to the platform/website [[the dot is black]](https://thedotisblack.com/). It was created by David Mrugala, a German architect, designer and educator, in 2014, and produces generative drawings with Processing!! 
+
+**Here are some examples of his work.**
+
+![](images/ychen_images/dot1.jpg)
+
+![](images/ychen_images/dot2.jpg)
+
+I watched his video [How to draw with code | CIRCLE RAYS (Made with Processing)](https://youtu.be/UZoVBMgzULk) which taught me about pushMatrix, popMatrix, and saveFrame. Although I only used saveFrame in my current version of Assignment 04, I thought this was really helpful at the beginning looking at how to create generative drawings. Here are the codes for this video.
+
+```
+void setup() {
+  size(800, 800);
+  background(#eeeeee);
+  //noLoop();
+}
+
+void draw() {
+  background(#eeeeee);
+  translate(width/2, height/2);
+  for (int n=0; n<3; n++) {
+    stroke(random(255), random(255), random(255));
+    for (int i=0; i<360; i+=1) {
+      float x = random(50, 150);
+      float y = random(150, 350);
+      pushMatrix(); 
+      rotate(radians(i));
+      strokeCap(CORNER);
+      strokeWeight(4);
+      //rect(x,y,55,55);
+      line(x, 0, y, 0);
+      popMatrix();
+    }
+  }
+  saveFrame("frames/####.jpg");
+}
+
+void keyPressed() {
+  redraw();
+}
+```
+And here's a screenshot from the video showing the drawings that can be made with his codes.
+
+![](images/ychen_images/dot3.png)
+
+
 ## Tuesday, February 19th
 
 ### 1. Discovery: Enso by teamLab
 
 "Enso is the Zen practice of drawing a circle with a single brush stroke," as teamLab's website introduces. I came across this artwork as I was browsing the exhibitions by [teamLab](https://www.teamlab.art/about/), which is an interdisplinary group of artists and technologists who work with art, tech, design, and the natural world. This particular artwork [Enso](https://www.teamlab.art/w/enso/) depits the calligraphy in a three-dimensional form in which viewers can experience the space and traces of the brush stroke. Very Zen and cool!
 
-2D image
+**2D image**
 ![](images/ychen_images/enso1.jpeg)
 
-On screen
+**On screen**
 ![](images/ychen_images/enso2.jpeg)
 
 
@@ -31,7 +112,8 @@ Working with code and form, Mary Huang used Processing to create ready-to-wear c
 
 I’ve always wanted to know how to create a moving pattern in which the objects are constantly changing their shapes (mostly in an aesthetically pleasing way). It could be basic geometric forms or common objects that continue to have different forms, rotations, moving directions, etc. I saw the programmed wall art by [Casey Reas] (https://whitney.org/audio-guides/1988?language=english&type=general&night=false&stop=7) at the Whitney Museum of American Art (audio guide #611). Casey Reas et al. also produced [another programmed project] (https://whitney.org/exhibitions/software-structures) similar to the one above.
 
-Casey Reas (b. 1972), {Software} Structure #003 B, 2004 and 2016.
+**Casey Reas (b. 1972), {Software} Structure #003 B, 2004 and 2016.**
+
 ![](images/ychen_images/casey.png)
 
 Given that I didn’t have any experience in coding, I am assuming that it involves a lot of coding in shapes and defining the range of variables that control those shapes and patterns. I am still researching and learning how these works are done!
