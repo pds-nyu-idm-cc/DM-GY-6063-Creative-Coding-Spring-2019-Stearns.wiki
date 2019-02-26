@@ -43,7 +43,7 @@ While I was struggling through this assignment, I discovered this YouTube channe
 
 ![](images/ychen_images/dot2.jpg)
 
-I watched his video [How to draw with code | CIRCLE RAYS (Made with Processing)](https://youtu.be/UZoVBMgzULk) which taught me about pushMatrix, popMatrix, and saveFrame. Although I only used saveFrame in my current version of Assignment 04, I thought this was really helpful at the beginning looking at how to create generative drawings. Here are the codes for this video.
+I watched his video [How to draw with code | CIRCLE RAYS (Made with Processing)](https://youtu.be/UZoVBMgzULk) which taught me about pushMatrix, popMatrix, and saveFrame. Although I only used saveFrame in my current version of Assignment 03, I thought this was really helpful at the beginning looking at how to create generative drawings. Here are the codes for this video.
 
 ```
 void setup() {
