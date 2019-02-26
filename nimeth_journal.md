@@ -1,14 +1,13 @@
 ## Running into problems 2/23
 
 
-I ran into multiple problems when trying to make the pattern of circles in my earlier post. When trying to draw circles on a curve, I could not get the code to work correctly, so I decided to try something a little easier. 
+I ran into multiple problems when trying to make the pattern of circles in my earlier post. When trying to draw circles on a curve, I could not get the code to work correctly, so I decided to try something a little easier.
 
 ![](images/nimeth_images/damien_hirst_square.jpg)
 
 I went back to one of Hirst earlier spot works and try to make the random colors in a grid form. When I finally got the circles to be in a grid form, the way I did it did not use arrays. I was wondering if I used an array would I be able to control the circle color better and interactivity. But when I tried to put it into an array, I could not get the logic right, and the circles came into the frame on a diagonal.
 
 I did get some color variation on the version without arrays. When the program runs the circles start out in pink, purple and reds. If the user clicks anywhere on the screen and holds the click down the circles turn to green & different shades of blues.
-
 
 
 ## Inspiration for dawing machine  2/21
