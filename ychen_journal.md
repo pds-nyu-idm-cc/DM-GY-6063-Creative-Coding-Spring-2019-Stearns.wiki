@@ -10,11 +10,11 @@ This week's assignment is by far the most challenging one 😥...Challenges incl
 2. Including different color schemes and complementary colors (relate to #1?);
 3. Class (I think I got the basic idea, but want to try again with more rectangles).
 
-I used [Mark Rothko](https://www.guggenheim.org/artwork/artist/mark-rothko)'s work as a first attempt to this assignment. Below is his original artwork [**UNTITLED**](http://www.artstor.org/collection/mark-rothko-collections-kate-rothko-prizel-and-christopher-rothko),1967.
+I used [Mark Rothko](https://www.guggenheim.org/artwork/artist/mark-rothko)'s work as a first attempt to this assignment. A marjority of his work includes color fields and color blocks on the canvas. Below is his original artwork [**UNTITLED**](http://www.artstor.org/collection/mark-rothko-collections-kate-rothko-prizel-and-christopher-rothko),1967.
 
 ![](images/ychen_images/MR1.jpg)
 
-And with some codes I was able to produce the drawings below:
+And with some codes I was able to produce some of the drawings below:
  
 ![](images/ychen_images/MR-096.png)   ![](images/ychen_images/MR-198.png)
 
