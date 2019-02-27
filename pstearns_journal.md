@@ -1,5 +1,50 @@
 # Phillip's Creative Coding Journal
 
+## Saturday February, 23rd
+
+This weekend I'm teaching a two-day intensive workshop on creative coding at [Pioneer Works](https://pioneerworks.org). I've posted those resources on my personal GitHub:
+
+[https://github.com/phillipdavidstearns/Creative-Coding-Workshops](https://github.com/phillipdavidstearns/Creative-Coding-Workshops)
+
+The premise of the workshops was to start with the basics of drawing in Processing, review the basic formal elements of art, and use that knowledge to reverse engineer and recreate a modernist work of art. Sound familiar?
+
+Here's how I did when trying to recreate a Bridget Riley piece, *"Cool Place"*
+
+The Original:
+
+![](images/pstearns/Bridget-Riley_02.jpg)
+
+My Preproduction:
+
+![](images/pstearns/bridget_riley_recreate_06.png)
+
+The Step by Step breakdown of how I did it is [here](https://github.com/phillipdavidstearns/Creative-Coding-Workshops/blob/master/creative_coding_01-day2.md) along with the code in the [examples](https://github.com/phillipdavidstearns/Creative-Coding-Workshops/tree/master/examples/day_02) for Day 02.
+
+This was a quick crack and the problem, so the code can still be refined, as well as be made to more precisely replicate Bridget's work.
+
+1. The colors in Bridget's work skew blue. Meaning I'd have to find a way to weight my random color selection to pick more blue hues.
+2. There's also a different statistical relationship between the colors are they appear than a simple random number generator can produce. Doing a brake down of each parallelogram, it's color, location on the screen and the colors of its neighbors might help me understand if there is an underlying pattern or whether the distribution of colors follows a "shape" that can be modelled with some other stochastic method.
+
+## Friday February, 22nd
+
+I've been asked to help a creative studio generate ideas for a VR escape room experience based around the theme of cyber security.
+
+As research I joined the folks at the studio to participate in my first escape room experience at [OM Escape](http://omescapeus.com).
+
+![](images/pstearns/escape.png)
+
+We completed the X room in about 50 minutes. The team included myself plus two members of the creative studio, a couple of friends from NEW INC, and a couple who were from another party.
+
+The challenge consisted mostly of finding clues and solving puzzles to obtain combinations to unlock clues to help us progress to the escape. The difficulty increased as we progressed, but the key was to stay clam, focused, and observant.
+
+Translating this experience into VR is really exciting, because it can open the doors to using the VR world as a portal between the physical world where the players are, and the virtual world. Clues can be placed in the physical world to help solve puzzles in the virtual world and visa versa or some mix in between.
+
+Some themes we are considering exploring are:
+
+* The Internet of Terrors
+* Hijacked Autonomous Vehicle (in Space?)
+* Nuclear Meltdown
+
 ## Monday February, 18th
 
 ![](images/pstearns/leak.png)

@@ -1,0 +1,92 @@
+## Running into problems 2/23
+
+
+I ran into multiple problems when trying to make the pattern of circles in my earlier post. When trying to draw circles on a curve, I could not get the code to work correctly, so I decided to try something a little easier.
+
+![](images/nimeth_images/damien_hirst_square.jpg)
+
+I went back to one of Hirst earlier spot works and try to make the random colors in a grid form. When I finally got the circles to be in a grid form, the way I did it did not use arrays. I was wondering if I used an array would I be able to control the circle color better and interactivity. But when I tried to put it into an array, I could not get the logic right, and the circles came into the frame on a diagonal.
+
+I did get some color variation on the version without arrays. When the program runs the circles start out in pink, purple and reds. If the user clicks anywhere on the screen and holds the click down the circles turn to green & different shades of blues.
+
+
+## Inspiration for dawing machine  2/21
+
+![](images/nimeth_images/damien_hirst_circle.jpg)
+
+Damien Hirst l Artist l [check his work out!](http://damienhirst.com/)
+
+My inspiration for this week is from Damien Hirst who is a British artist mostly known for his spot paintings. I wrote about him below too! I really like his spot paints and how he uses light and dark spots to make it seem like the dots are in motion. From reading about these paintings, he never uses the same color twice but arranges them to be complimentary. I want to make a programmed "spot painting" so that the colors keep changing. 
+
+
+## Coding astronaut game  2/19 
+
+
+I finally got my collision to work! (after asking for a lot of help) What I learned this week is to ask for help soon instead of trying to figuring out everything on my own. This has been one of the more difficult projects so far, but I'm happy how it turned out. 
+
+ 
+
+## Help! 2/18
+
+It's been four days, and I still am not sure how to make the collision work. I've been researching and watching a lot of tutorials but even can not get the collision to work with the keypress function.
+
+## Challenge your self 2/11
+
+![](https://static.designboom.com/wp-content/uploads/2016/07/onde_pixels_8.jpg)
+
+##### miguel chevalier (work above) [see more of his work here](https://www.designboom.com/art/miguel-chevalier-onde-pixel-unicredit-pavilion-milan-italy-08-01-2016/)
+##### Miguel Chevalier is a digital artist who creates interactive art pieces. 
+
+I really like interactive art installations. Last semester my team and I created a very basic installation. When  users walked under the projection and Kinect, the dots in the pattern moved. I want to explore how to make more interactive pieces using light and other materials in this class. I think if I had the right coding tools when developing this last semester it would function a little better and could have been a little more interesting. 
+
+
+## Personalized Skincare 2/10
+
+##### What program is that?
+
+# ![](https://www.jwtintelligence.com/wp-content/uploads/2019/01/HERO_Screen-Shot-2019-01-15-at-3.38.26-PM.jpg?ratio=1.8)
+
+L’Oreal created a sensor that measures skin PH levels so consumers can get a tailored product recommendation. I want to know how they built a sensor that could help everyone find products that work for their type of skin. They said they employ AI technology so I’m guessing L'Oreal needed to build a database on all different types of skin conditions, and once it scans closest to what the user has, they recommend a product.  
+
+Johnson & Johnson is also releasing an app for personalized face masks. All users have to do is scan their face and Neutrogena ships the masks to the users' house. I’m assuming its similar technology as L’Oreal. I'm really interested in this new personal skin care since its a problem I’ve been dealing with all my life. 
+
+[Read about it here!](https://www.jwtintelligence.com/2019/01/ces-2019-beauty-tech/?mc_cid=ca98a7660f&mc_eid=326a0c9e04)
+
+
+
+## Post 2 Inspiration
+
+### I draw my inspiration mostly from nature, typography (Jessica Hische), and modern artists such as Jackson Pollock and Damien Hirst. When I’m not sure what I want to do for a project I usually browse through [designspiration](https://www.designspiration.net/search/saves/?q=icon&qa=autocomplete&entered_query=icon&selected_query=icon&term_meta%5B%5D=icon%7Cautocomplete%7Cword%7C0). On this site you can type keywords in until you stumble upon something interesting. This site helps me figure out what I should do next for my side project. If you have time take a look! [brewed_nyc](https://www.instagram.com/brewed_nyc/)
+
+*Heres some work from the artists I mentioned above*
+
+Jessica Hische l Lettering artist l [check out her work!](http://jessicahische.is/working
+)
+
+![](http://jessicahische.is/content/02-working/04-Editorial/02-Washington-Post-40-eats/01.jpg)
+
+Damien Hirst l Artist l [check his work out!](http://damienhirst.com/)
+
+![](http://damienhirst.com/images/hirstimage/VeilofSimplicity_1_771_0.jpg)
+
+
+
+## Hi!
+
+
+I’m Nicole, and I’m a first-year student in the IDM program. I am really interested in data visualization. In this class, I want to learn more about how to pull data points into processing to make some kind of visual that people can interact with on the web. 
+
+##### Here are some links that I found intriguing
+
+###### <font size="2"> This is not interactive but a interesting visual of the US numbered highway system in numerical order 
+
+<font size ="2">[Highway system](https://external-preview.redd.it/mp4/pjWoSDld2pN5Q4OqLUU5_8glhhkb34CxTZIQlbC3KAM-source.mp4?s=df2476bd05411e7459ea43b1485381ef05300370)
+
+###### <font size="2">Interactive flight map of 50 of the worlds busiest airports by passengers traffic around the world. 
+
+[Interactive Flight map](http://flightroutes.geographica.gs/)
+
+###### <font size="2">’See the World through the Eyes of your Phone’ Kim Albrecht visualizes sensor data of how machines experience the world.
+
+[Artificial senses](https://artificial-senses.kimalbrecht.com/
+)
