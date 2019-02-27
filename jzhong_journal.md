@@ -1,6 +1,9 @@
 # James's Creative Coding Journal
 
+
 ## February, 26th
+### Wiki upload problem
+I am testing the wiki updates.
 ### Assignment 3 first attempt
 
 I was planning to duplicate this wall drawing on Processing:
