@@ -1,5 +1,64 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, February 26, 2019
+### Journal 8: Today I created a drawing machine!
+
+For the Drawing Machine project, I reproduced Piet Mondrian's "Composition with Red, Blue and Yellow" (1930). I chose it because the colors are so beautiful.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg/400px-Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg)
+
+A well-known work of, Mondrian contributes to the abstract visual language in a large way despite using a relatively small canvas. Thick, black brushwork defines the borders of the different geometric figures. Comparably, the black brushwork on the canvas is minimal but it is masterfully applied to become one of the defining features of the work.
+
+Here are my analysis on the components of this painting:
+
+####Lines and shapes:
+Big red square, the blue rectangular under the red's left corner, the yellow rectangular under the red's right corner, and four other white rectangulars fill out the space. The rectangulars have black strokes. Two strokes are thicker than others.
+
+####Color in RGB:
+* Red (210, 23, 36)
+* Yellow (245, 208, 47)
+* Blue (9, 76, 149)
+* White (223, 227, 226)
+* Stroke (0)
+
+####Texture:
+On canvas. No reflection.
+
+####Note on the design of drawing machine to recreate this art piece:
+I wanted to make a drawing machine to randomly recreate the composition. The shapes are going to relocate themselves according to the randomly assigned big red square. It took me a while to figure out how to caculate the coordinate for each shape. The hardest part of this project is that I couldn't find a good place for using recursion. So I created a circle pattern in background. Also, I am having trouble writing a function to export the image. I wonder if there is a screenshot function in Processing?
+
+## Monday, February 18, 2019
+### Journal 7: Tech problem form The Wandering Earth(2019)
+
+This week, I interviwed Guo Fan, the director of China's first homemade sci-fi blockbuster--"The Wandering Earth"(2019).
+
+![](https://d1oyefh7iseipu.cloudfront.net/amcpp/cinema/movie/image/11254.jpg)
+(Poster of The Wandering Earth)
+
+Having already grossed $650 million, "The Wandering Earth", adapted from Hugo Award winner Liu Cixin’s short story [CHECK: not novel], is the second highest-grossing film in Chinese box-office history and considered by many as a pioneer for a new era in Chinese sci-fi.
+
+The film plots a desperate mission to save planet Earth from being devoured by the dying sun by propelling it out of the solar system and into a new star system in the remote galaxy.
+
+During the interview, the director mentioned a very interesting coding problem he encountered during the production:
+how to make 100 screens turn on and off at the same time?
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmXfcJqj-dps_N5lqkRdbCeoNhOQ0Vp_Al9WiAkSZZ3dRlgZQZ)
+(Screenshot from "The Wandering Earth". There are more than 100 screens in the space station set.)
+
+Guo said, right now, China doesn't have a Hollywood standard UI team to help design the interface used in filmmaking. They have to purchase the screens, connect the cables, and code the program all by themselves.
+
+His team couldn't figure out how to use one button to control different screens which are showing different content at the same time.
+
+In the end, he said there were a mannually controled laptop behind each screen.
+
+I thought about "class" in Processing to solve this problem. 
+
+A class is a composite of fields (data) and methods (functions that are a part of the class) which may be instantiated as objects. The first letter of a class name is usually uppercase to separate it from other kinds of variables. 
+
+If the director is able to code a program in Processing, he should be able to name "class" for the screens. The screens should be the variables, and he can use function to control the different content to be displayed on each screen.
+
+I guess it's much hard to practice in film set. But, with the learning of Processing, I think it's highly possible that we can solve some certain practical problems in the future.
+
 ## Tuesday, February 19, 2019
 
 ### Journal 6: Today I (maybe) finished my first game! 
