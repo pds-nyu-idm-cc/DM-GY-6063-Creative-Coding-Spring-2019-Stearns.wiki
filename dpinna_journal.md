@@ -1,4 +1,19 @@
-### [Hello, I love you won't you tell me your name](https://youtu.be/rX9Nb4KM9OQ?t=23)
+## Feb 26
+
+I started looking around in search of an idea to further explore UI development. The concept that so far got stuck in my mind is to use a cube to navigate through menus. Can the movement of the cube suggest a parent/children relationship between categories and can the movement itself communicate users on how to navigate back?
+I'm always careful when introducing UI movements and animations as it might be difficult for all users to perceive movement: akinetopsia in its worst form doesn't allow the brain to register any motion, and a person might experience a set of static "images" in their head. Aside from this pathology, users might just be distracted to notice a movement and therefore lose a piece of functional information in how to interact with that part of the UI.
+
+The easy way to solve this is to add yet another part of the UI, e.g., an arrow or a 'back' button, to suggest or remind users how to navigate back or up.
+
+There are multiple challenges to be tackled. I'll be reviewing this (article)[https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/3d-user-interfaces#heading_Applications_of_3D_UIs_page_110115] and hopefully find an interesting question to answer. 
+
+## Feb 25
+
+I've been struggling with the assignment as I wasn't able to comprehend how the Translate function effectively works and why there isn't a function such as "shape(CENTER, CENTER)" to facilitate the rotation of items. I've found some funny solutions which in the end didn't help me achieve what I had in mind. I started sketching something inspired by Kandinsky, with simple lines and basic shapes. Before I reached anything conclusive I re-visited the (repetitive patterns)[https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk04/notes-wk-04.md#pattern] and wanted to re-create something of that sort. Unfortunately, rotating a shape and rotating it in relation to another one, becomes complicated quickly in a way then it is a challenge to make an object from it and calculate a distance and repeat them multiple times. 
+
+One interesting thing though was using the pushMatrix and popMatrix functions to avoid shapes moving together when a translate function is called. 
+
+I've been playing around with P5.js, and I feel that it's going to be simpler to code. I haven't enjoyed the experience with the Processing IDE so far, as it doesn't provide as much help or autocomplete functions as say Atom or Sublime text. It's only convenient when running the java sketch file. 
 
 ## Feb 19
 
