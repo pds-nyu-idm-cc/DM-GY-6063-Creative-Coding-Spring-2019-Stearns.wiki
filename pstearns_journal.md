@@ -1,5 +1,25 @@
 # Phillip's Creative Coding Journal
 
+## Sunday March 3th
+
+
+
+## Thursday February 28th
+
+### Ethical Hacking I - session 2: Kali Linux
+
+On Thursday, I met with my Ethical Hacking workshop participants for the secong session of the introduction to ethical hacking. The first session was a general overview of cyber hygiene, ethical hacking, the command line interface and bash scripting. This second session focused on getting students prepared for the second mondule by walking them through the setup of a Live bootable USB version of Kali Linux, the essential platform for penetration testing and ethical hacking.
+
+![](images/pstearns/hacking.gif)
+
+For those of you interested in ethical hacking and would like to learn more, feel free to checkout the workshop repository. The first section really is a deep dive introduction into bash, the default shell for the OSX command line interface. If you've never used the terminal app before (I've used it in class to update the GitHub repo), this will get you up to speed on the basics.
+
+![](images/pstearns/encrypted_persistence.png)
+
+
+
+![](images/pstearns/letsgethacking.gif)
+
 ## Saturday February, 23rd
 
 This weekend I'm teaching a two-day intensive workshop on creative coding at [Pioneer Works](https://pioneerworks.org). I've posted those resources on my personal GitHub:
