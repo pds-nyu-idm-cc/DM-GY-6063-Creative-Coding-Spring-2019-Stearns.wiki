@@ -2,7 +2,21 @@
 
 ## Sunday March 3th
 
+### Creative Coding II - Pixel Sorting and Datamoshing
 
+Another weekend, another workshop at Pioneer Works. Creative Coding II was for folks who had taken the Creative Coding I workshop or who already had experience working with Processing. We took a deep dive into recreating two of my favorite glitch art techniques.
+
+I did a little digging around to see if I could find any documentation of pixel sorting prior to the well known work of [Kim Asendorf](https://cargocollective.com/kimasendorf/Mountain-Tour), but could not. For now, it would seem that Kim set in motion a visual trend in Glitch Art. He released the Processing [code on GitHub](https://github.com/kimasendorf/ASDFPixelSort). I'd highly recommend checking it out. If you want some ideas about how to modify it, hit me up on Slack!
+
+![](images/pstearns/asendorf.png)
+
+[Datamoshing](https://www.youtube.com/watch?v=nS7QvOX8LVk) was popularized before pixelsorting, tapping into the creative aspects of compression artifacts and errors in video streams. By intentionally corrupting or modifying MPEG-4 compressed video stream data, one can produce a number of different datamoshing effects. I was able to trace the technique to 2007 and the artist Takeshi Murata, but prior to that, I wasn't able to find any definitive examples or references to the term.
+
+![](images/pstearns/takeshi.jpg)
+
+In the workshop, we didn't do an datamoshing, but we did try to recreate a similar effect by copying and pasting a region of an image back into itself but shifted over slightly. Have a look at the [class repository]() for ideas!
+
+![](images/pstearns/moshed.png)
 
 ## Thursday February 28th
 
@@ -12,13 +26,17 @@ On Thursday, I met with my Ethical Hacking workshop participants for the secong 
 
 ![](images/pstearns/hacking.gif)
 
-For those of you interested in ethical hacking and would like to learn more, feel free to checkout the workshop repository. The first section really is a deep dive introduction into bash, the default shell for the OSX command line interface. If you've never used the terminal app before (I've used it in class to update the GitHub repo), this will get you up to speed on the basics.
+For those of you interested in ethical hacking and would like to learn more, feel free to [checkout the workshop repository](https://github.com/phillipdavidstearns/Ethical-Hacking). The first section really is a deep dive introduction into bash, the default shell for the OSX command line interface. If you've never used the terminal app before (I've used it in class to update the GitHub repo), this will get you up to speed on the basics.
 
 ![](images/pstearns/encrypted_persistence.png)
 
+There wasn't a lot of coding going on in this workshop. We were literally just following instructions carefully. In the end, we installed homebrew, downloaded balenaetcher, gpg and wget. Used the gpg and wget tools to verify the checksums of our files. Then we burned the Kali .iso to our thumb drives. We then booted into Kali Linux Live to setup an encrypted persistence volume to keep our work and files safe. To wrap up, we connected to the Internet using Panda PAU05 USB WiFi adapters.
 
+A snag that we ran into had to do with hardware compatibility issues on new MacBooks. The new laptops implementing the T2 security chips required extra steps to enable booting from an external device. I'm still not 100% sure what security vulnerabilities this opens up for those folks with the new Macs, but it's probably beneficial to get a throwaway laptop from somewhere if you're going to do anything that you don't want tracked. You won't have to worry about advanced hardware security if you're booting into Kali on a chrome book.
 
 ![](images/pstearns/letsgethacking.gif)
+
+Looks like the second session is going to happen. I'm going to head down to the Lower Eastside ecology center to see if I can pickup any crackable WiFi routers ;)
 
 ## Saturday February, 23rd
 
