@@ -1,7 +1,11 @@
 ## So now my spending is being tracked and they know I'm at Burger King pretty often
 ![Image of Apple Pay logo](https://www.apple.com/v/apple-pay/i/images/overview/og_image.png?201812181248)
 I was one of the most skeptical of this when it first came out. Apple not only wanted to know how I was spending my day, who was emailing me, and what I was searching, they wanted to know my shopping habits too. Well, not today Tim Cook. Unfortunately, I needed to send someone some money and they only had Apple Pay. I am not a caveman that carries a stack of cash so I obliged and enetred my card information. Tim Cook got me once again.
+<<<<<<< HEAD
  
+=======
+
+>>>>>>> lowen
 So what was I thinking?
 
 **How does this work?** It is using near-field communication (NFC) technology that is passing encrypted credit card data to receptors. All I need is my finger print to confirm the purchase when my phone is super close to the iPad that is usually waiting for me at check out.
