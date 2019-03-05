@@ -1,3 +1,30 @@
+##What I learned 3/3
+
+When I start projects, I'm usually too ambitious. I ran into similar problems as last week, but I figured out arrays! (somewhat) It made it a lot easier for me to change the diameter of the circles. Still working on how to change the color by pressing a different key. Not sure if I can do it with the way I wrote this code.
+
+I wasn't able to get the lines to make it look exactly like Jackson Pollock's artwork.I was looking at adding in images, but every time I tried it, it wasn't working correctly. I decided to go back to the basics and try to get the circles in an array(which I couldn't figure out last time) and also to make the circles appear in a different position and size. 
+
+![](images/nimeth_images/drawingMachine_jackson_pollock.jpg)
+
+
+
+##Inspiration for paint machine 3/2
+
+![](images/nimeth_images/jackson-pollock-paint.jpg)
+[Learn more about him here!](https://www.moma.org/artists/4675)
+
+For this project I am focusing on the artist Jackson Pollock. He is an american painter who was a big part of the expressionist movement. I want to make a machine that makes similar art works.
+
+1. Figure out drawing lines, not having them dissapear until the user presses delete 
+2. Using up and down arrow to make the line thicker with the up and thinner pressing the down button
+3. Changing color by pressing left to make it lighter and right to make it darker. 
+
+
+#####Jackson Pollock l Refelection of the Big Dipper 
+
+![](images/nimeth_images/reflection-of-the-big-dipper.jpg) 
+
+
 ## Running into problems 2/23
 
 
