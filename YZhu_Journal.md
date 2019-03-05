@@ -1,5 +1,48 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, March 5, 2019
+### Journal 10: Robert Hodgin Flight 404
+
+Today, it's my turn for the research presentation. One of the artists I chose is Robert Hodgin.
+
+![](http://01sj.org/files/2010/03/hodginweb.jpg)
+Robert Hodgin and his cat
+
+Robert is the Interactive Director and Co-Founder of the Design + Technology studio Rare Volume, a Design & Technology Studio in New York City. Graduated in 1998 with a degree in Sculpture from the Rhode Island School of Design. His work ranges from simple 2D data visualizations to immersive 3D terrain simulations. His primary interests include theoretical physics, astronomy, particle engines, and audio visualizations. He works in Cinder, OpenGL, and GLSL. Hodgin’s own, highly absorbing website is Flight404, apparently named after either the familiar error code or the hijacked Japanese airline Flight 404 in 1973.
+
+I found him very interesting becuase his [personal website](http://roberthodgin.com/) have super detailed explanations for his projects.
+
+![](http://roberthodgin.com/wp-content/uploads/taxi_08.jpg)
+Screenshot of Taxi, Taxi!(2016)
+
+[Taxi, Taxi!(2016)](http://roberthodgin.com/portfolio/work/taxi-taxi/) is a digital installation featured on the 3-story display housed within Samsung 837, the new Samsung Experience Center located in Manhattan.
+
+This project uses NYC Open Data taxi data plotted against routes created with Open Street Map which is displayed within a 3D model of New York City. It is designed to run in realtime and was created with the Cinder C++ coding framework.
+
+By the way, I looked up and learned Cinder is a free and open source library for professional-quality creative coding in C++.
+
+Another cool project he did was [Adobe Remix(2015)](http://roberthodgin.com/portfolio/work/adobe-remix/).
+
+![](http://roberthodgin.com/wp-content/uploads/06.png)
+Screenshot of Adobe Remix
+
+He explained in details how he came up with the idea, doing the scratch, how he solved technical problem with other artists in collaboration, and how he learned things by himself to finish the project. I feel very relatable reading his notes. It gives me hope that if I could have the same passion and patience for one single project, I should be able to create some fancy stuff like he did.
+
+
+## Monday, March 4, 2019
+### Journal 9: Lauren McCarthy
+
+When I was watching this week's video about p5.js, Daniel Shiffman recommended another great coder on earth: Lauren McCarthy, who created p5.js.
+
+![](https://payload550.cargocollective.com/1/19/625408/13312174/LAUREN.gif)
+
+Lauren McCarthy is an American artist and computer programmer. McCarthy's work explores the impact of technology on individual identity and human interaction. In "Follower", a 2016 work, users could use an app to voluntarily request a person to follow them around New York for an entire day, without knowing the identity of the follower. In her 2017 work "Lauren", she installed cameras, microphones and speakers in her own apartment, then interacted with visitors by performing the role of an Amazon Alexa-styled virtual assistant. In the work "How we Act together", a collaboration with Kyle MacDonald, encourages viewers to follow computer-generated prompts to interact with video persona by nodding, screaming, greeting or making eye contact with the projection.
+
+McCarthy is just so cool in many ways. I like how she started her work based on social critics about real world problems. Human-machine interaction has been brought into a new level after AI being applied to all industries. Cameras everywhere. Censorship everywhere. Social media for everything. Do we feel more comfortable being watched by human or machine? What's the principle for privacy in the digital age?
+
+These are the questions we need to think about, and we can keep asking the questions by creating artworks like McCarthy's.
+
+
 ## Tuesday, February 26, 2019
 ### Journal 8: Today I created a drawing machine!
 
