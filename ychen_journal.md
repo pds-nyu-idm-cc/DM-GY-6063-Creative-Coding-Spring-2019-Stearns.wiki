@@ -1,5 +1,57 @@
 #Iris Chen's Creative Coding Journal
 
+## Tuesday, March 5th
+
+### 1. Assignment Challenges
+
+My UI "game" works like this: let the circles run for a bit, then when you click on the center square (aka button), the circles would stop running one at a time. The first challenge I had to make the button change to a hightlight color in gray. I thought that I could just use if statement like this...but it didn't work.
+
+```
+//square meaning the center button
+void square() {
+  noFill();
+  stroke(51);
+  strokeWeight(20);
+  rectMode(CENTER);
+  rect (width/2, height/2, 100, 100);
+
+  //tried to make a hightlight color when mouse position over it
+  color rectColor = color (51);
+  if (mouseX >= (width/2 - 50) && mouseX <= (width/2 + 50) && 
+    mouseY >= (height/2 - 50) && mouseY <= (height/2 + 50)) {
+    fill(rectColor);
+  }
+}
+```
+**Without the highlight color:**
+
+![](images/ychen_images/buttons-2921.png)
+
+And then I found some examples on Processing and used it. It didn't work the way I wanted to but it gave me something else. When I click on the button, it actually changes to a random color (I don't think it corresponds to the color of the circle that stops at the same time).
+
+**With different colors:**
+
+![](images/ychen_images/buttons-0489.png)
+
+I decided to go for the first option because I learned how to do the fading effects and I want to keep it there.
+
+The second challenge was that when I tried to increase the number of circles everytime I click (i.e., total = total + 1), _ArrayIndexOutOfBoundsException_ shows up and stops the game. I tried to change the total number or i's initial value in the for loops, but none of them was working. If I just decrease the number of circles it works just fine.
+
+### 2. Discovery: OpenProcessing.org
+
+When I was looking for inspiration for this assignment, I found [openprocessing.org](https://www.openprocessing.org/), which I thought was really cool. A lot of people submit their sketches to the website and others can all take a look at them. I was first inspired by the project named **Frozen Brush** by [Jason Labbe](https://www.openprocessing.org/sketch/413567) who used the particle system in this work. I actually tried to do it but it seems a bit too much for me to take at this moment. Here're some screenshots of his work.
+
+**When you click and drage the mouse:**
+
+![](images/ychen_images/JL1.png)
+
+**And when you press any key to change the fill/stroke:**
+
+![](images/ychen_images/JL2.png)
+
+
+
+
 ## Tuesday, February 26th
 
 ### 1. Assignment Challenges
