@@ -16,6 +16,10 @@
 
 [Diego Pinna](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/dpinna_journal)
 
+[Roo Shamim](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/roo_journal)
+
+[Silu Xu](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/Sxu_journal)
+
 [Wen Yu](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/wyu_journal)
 
 [Tao ZHANG](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/TZHANG_journal)
@@ -23,6 +27,7 @@
 [James Zhong](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/jzhong_journal)
 
 [Jude Zhu](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/YZhu_Journal)
+
 
 ## Professor's Journal
 
