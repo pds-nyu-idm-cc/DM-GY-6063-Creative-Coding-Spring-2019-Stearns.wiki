@@ -1,3 +1,33 @@
+## So now my spending is being tracked and they know I'm at Burger King pretty often
+![Image of Apple Pay logo](https://www.apple.com/v/apple-pay/i/images/overview/og_image.png?201812181248)
+I was one of the most skeptical of this when it first came out. Apple not only wanted to know how I was spending my day, who was emailing me, and what I was searching, they wanted to know my shopping habits too. Well, not today Tim Cook. Unfortunately, I needed to send someone some money and they only had Apple Pay. I am not a caveman that carries a stack of cash so I obliged and enetred my card information. Tim Cook got me once again.
+ 
+So what was I thinking?
+
+**How does this work?** It is using near-field communication (NFC) technology that is passing encrypted credit card data to receptors. All I need is my finger print to confirm the purchase when my phone is super close to the iPad that is usually waiting for me at check out.
+
+**Is it secure?** They have a security protocol called the EMV standard that keeps things protected. It is the same one used my major agencies and the reason why we hav chip technology in our cards instead of just the swipe.
+
+**Are they tracking my spending in an effort to sell my data to other firms or market to be heavier than ever before?** I mean, for some reason I have an iPhone 8 plus and cannot fathom the switching costs of going to a non-Apple product. There is also my affinity for blue text message threads over green, which is completely arbitary and has no bearing on the message app at all. So when Apple says they are not tracking spending in these long winded user agreements and white pages, I don't believe them. Data is the new gold standard and consumer buying habits are the latest hot commodity. Trust no technology company.
+
+Nonetheless, I accidentally leave my wallet at home or its at the bottom of my book bag and super inconvenient to reach so much that I use Apple Pay all the time. I am okay with Apple knowing I buy Burger King fries and apple pies (vegan) a little too often.
+
+[Read about Apple Pay here](https://www.livescience.com/48360-apple-pay-security.html)
+
+## That's what you're into? Oh, okay cool.
+![Image of Cardi B promoting ASMR video](https://i.ytimg.com/vi/HUMygkRhB88/maxresdefault.jpg)
+I never heard of this trend until Cardi B posted about her upcoming episode on youtube. To think people were really listing to people rub pillows and scratch things to make their skin crawl on purpose was beyond me. 
+
+**What is ASMR?** It stands for autonomous sensory meridian response, and it is the tingling sensation you feel on your scalp, neck, or spine. Surprisingly, there is a growing online community addicted to these sensations who do anything to make them happen.
+
+**How do you even trigger this?** So this is where youtube comes in. Lips smacking, whispers, and other audiotory happenings can make your skin start to tingle. Apparently, Bob Ross is the number one ASMR causer. He is soothing.
+
+**How are these sounds picked up and put in youtube videos?** A very powerful microphone and a noise cancelling studio. You do not want any background noise a to not divert attention to anything other than the trigger. Additionally, there is a method to producing good content (and even an online university devoted to teaching it). Sounds should be natural or methodical that either soothe for their randomness or predicatbility, respectively. When recording voice, mouths should be close to the microphone with sensitivity on high and your voice being directed towards your diaphragm.
+
+It is an art that I am not into, but each their own. Dr. Pimple Popper fulfills my weird video fetish more than enough (blackheads only, tumors or things with puss is gross).
+
+[Read about ASMR here](https://www.makeuseof.com/tag/5-youtube-videos-that-will-give-you-asmr-shivers/)
+
 ## Howwwwwww is that possible? What program is that?
 ![Image of wearable sign language to speech gloves](http://www.qrcodepress.com/wp-content/uploads/2019/02/Wearable-Technology-Sign-IO-YouTube.jpg)
 My brother shared an [article](http://www.qrcodepress.com/new-wearable-technology-transforms-sign-language-into-audible-speech/8535996/) with me about Roy Allela and his gloves that convert sign language gesture to speech. Previously, I have searched extensively on how I could be a sign language interpreter (it requires a lot of coursework) so this article was truly fascinating. Ability is often overlooked in technological advancement but this reinvigorated hope for me that we will truly be making the world that much of a better place for all. 
