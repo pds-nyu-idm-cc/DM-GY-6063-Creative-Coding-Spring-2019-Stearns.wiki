@@ -1,12 +1,9 @@
 # James's Creative Coding Journal
 
 ## March, 5th
-### New wiki problem
-let us see if there is a problem
+### A New Version!!!!
+
 ## February, 26th
-### Wiki upload problem
-I am testing the wiki updates.
-looks like it is not working
 
 
 ### Assignment 3 first attempt
