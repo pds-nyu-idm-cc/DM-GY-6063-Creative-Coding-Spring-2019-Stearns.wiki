@@ -1,3 +1,41 @@
+**## Journal 8. -- March 2**
+
+I read this description for an internship at IDEO, a place where I think I'd like to work to pay back my student loans which I decided to take to help me transition to "mid-career status"... sigh.  Anyway, the job description looks for "Some experience building simple, interactive, coded prototypes using HTML, and JavaScript." 
+
+Is this what we are supposed to be learning in class?  everything either sames too vague or too specific.  I hope that I would feel more confident about my 
+experience building simple, interactive, coded prototypes using HTML and Javascript, and more importantly why that would help in a team that's prototyping and creating strategies and digital products with IDEO. 
+
+**##Journal 7 -- March 1**
+
+I read this article about a guy who taught himself how to code. https://www.ideo.com/blog/how-i-taught-myself-to-code-in-3d. What is clear to me , is that most people learn new skills because they have an idea that they are passionate about, which allows them to fixate enough to obsessively try to figure out different approaches for problem-solving for achieving their vision.  I definitely feel like I have many clear and well-researched ideas, but need to develop better tools and systems for bringing these ideas to life through prototyping, feedback, processes, and collaborators who reinforce the focus. 
+
+**## Journal 6 Feb 28**
+
+I still need to figure out how to use arrays.  I missed part of last class, and I guess now we're using p5js.  I also wish I could find a really good refresher on geometry and calculus concepts as they related to animation and interaction.  I studied this a lot in high school, but it has been about 12 years since I've thought about how math works.  It's frustrating because I know the info is in my head somewhere and I have to figure out a plan to get it out. 
+
+I hope these journals upload!
+
+**##Journal 5. Feb 21**
+
+I am interested in how interaction works.  I am interested in how coding provides frameworks for data.  I have to catch up on reading
+
+**##Journal 4 Feb ?**
+
+I finally submitted my simple game homework.  I experimented with conditional statements and motion.  I want to play around more with colors changing but I guess I should move on the next homework.  I have to figure out how to set a variable for score. 
+
+
+**##Journal 3 Feb ?**
+
+We decided to create a navigation game that would teach kids how to explore the boroughs of NYC.  We are creating a prototype for a game that would be like Carmen Sandiego / PokemonGO but would encourage people in different local neighborhoods to explore museums, parks, local businesses, community spaces in an engaging way. 
+
+**##Journal 2 Feb ?**
+
+I was really excited to write about a project that I'm developing for Engineering Week at the New York Hall of Science. But I still don't undestand how journaling on Github works. It took me a long time to get to this page, and I'm not even sure if it's correct. And i forgot what I wanted to write about.
+
+I am creating a game (trying to). If I had more time to just focus on that challenge the game could feed into my professional work with social impact startups. This happens all the time! I don't know how to express ideas, and when I try to ask for help, I end up getting confused and unfocused and discouraged.
+
+The idea is to create a game that helps young New Yorkers map out how to get around the city (specifically to cool cultural spaces around the boroughs such as museums, DIY venues, urban farms, co-ops, and local businesses). The game helps them figure out how to get from point A to point B with limited time and budget, using different services like bus, subway, or ridesharing apps like Via, Lyft, Juno (but not Uber)
+
 ##Journal 1
 Welcome to the Roo-s-Journal wiki!
 
@@ -15,39 +53,12 @@ I also wish I could create a kickass business proposal for how "Withfriends.co" 
 
 I remember being really inspired by Bjork and her "Biophilia" project from 2011 or so. I see a lot of art and music and sometimes I see cool things here and there, but rarely remember the names of the artist because they sound very generic/homogenous to me, and i guess i wish society did a better job of cultivating concepts that come through collective consciousness, rather than attributing them to individuals who never truly are the "first" "the best" or "the most" of anything.
 
-##Journal 2
 
-I was really excited to write about a project that I'm developing for Engineering Week at the New York Hall of Science. But I still don't undestand how journaling on Github works. It took me a long time to get to this page, and I'm not even sure if it's correct. And i forgot what I wanted to write about.
 
-I am creating a game (trying to). If I had more time to just focus on that challenge the game could feed into my professional work with social impact startups. This happens all the time! I don't know how to express ideas, and when I try to ask for help, I end up getting confused and unfocused and discouraged.
 
-The idea is to create a game that helps young New Yorkers map out how to get around the city (specifically to cool cultural spaces around the boroughs such as museums, DIY venues, urban farms, co-ops, and local businesses). The game helps them figure out how to get from point A to point B with limited time and budget, using different services like bus, subway, or ridesharing apps like Via, Lyft, Juno (but not Uber)
 
-##Journal 3
 
-We decided to create a navigation game that would teach kids how to explore the boroughs of NYC.  We are creating a prototype for a game that would be like Carmen Sandiego / PokemonGO but would encourage people in different local neighborhoods to explore museums, parks, local businesses, community spaces in an engaging way. 
 
-##Journal 4
 
-I finally submitted my simple game homework.  I experimented with conditional statements and motion.  I want to play around more with colors changing but I guess I should move on the next homework.  I have to figure out how to set a variable for score. 
 
-##Journal 5
 
-I am interested in how interaction works.  I am interested in how coding provides frameworks for data.  I have to catch up on reading
-
-## Journal 6
-
-I still need to figure out how to use arrays.  I missed part of last class, and I guess now we're using p5js.  I also wish I could find a really good refresher on geometry and calculus concepts as they related to animation and interaction.  I studied this a lot in high school, but it has been about 12 years since I've thought about how math works.  It's frustrating because I know the info is in my head somewhere and I have to figure out a plan to get it out. 
-
-I hope these journals upload!
-
-##Journal 7
-
-I read this article about a guy who taught himself how to code. https://www.ideo.com/blog/how-i-taught-myself-to-code-in-3d. What is clear to me , is that most people learn new skills because they have an idea that they are passionate about, which allows them to fixate enough to obsessively try to figure out different approaches for problem-solving for achieving their vision.  I definitely feel like I have many clear and well-researched ideas, but need to develop better tools and systems for bringing these ideas to life through prototyping, feedback, processes, and collaborators who reinforce the focus. 
-
-## Journal 8
-
-I read this description for an internship at IDEO, a place where I think I'd like to work to pay back my student loans which I decided to take to help me transition to "mid-career status"... sigh.  Anyway, the job description looks for "Some experience building simple, interactive, coded prototypes using HTML, and JavaScript." 
-
-Is this what we are supposed to be learning in class?  everything either sames too vague or too specific.  I hope that I would feel more confident about my 
-experience building simple, interactive, coded prototypes using HTML and Javascript, and more importantly why that would help in a team that's prototyping and creating strategies and digital products with IDEO. 
