@@ -1,4 +1,4 @@
-#Iris Chen's Creative Coding Journal
+# Iris Chen's Creative Coding Journal
 
 ## Tuesday, March 5th
 
