@@ -1,3 +1,23 @@
+##Journal 9 March 6
+
+It was helpful to brainstorm my idea in class.  I was amazed by the feedback I got.  My brain is probably oversaturated with complex abstract ideas that usually perplex or irritate people, but being able to share ideas with my peers was helpful both practically and emotionally. 
+
+For the midterm I want to prototype a Dystopian ridesharing app that helps people think about the effects of gentrification on our communities and our ability to connect with each other.   
+
+There are two ways to think about this, and I have to research which way is more feasible.  Either the prototype will allow users to enter Origin A and Destination B, and generate two possible routes; one that is affordable but takes too long and one that is efficient but costs an exorbitant amount of money.  
+
+Although the idea of creating the "Origin" to "destination" model simulates the way Google Maps or ridesharing apps work, I don't think it conveys the point to the user.
+
+Perhaps this approach makes more sense.  The user can select from 3 or 4 "buttons" of what would be a regular task such as "going grocery shopping," "going to the gym," "visiting your best friend".  
+
+Maybe there is some kind of metric or visualization that counts the amount of time, money, and energy spent traveling around to complete the errands.  This simulation wouldn't actually be based off of real data, but simply just indicate that everything is spread out and expensive.
+
+The nuances of the concept could be way better explored.  I wonder what visuals to use (probably an actual app of NYC, where Manhattan is basically a dead zone.  Perhaps commuting through Manhattan means that it zaps your energy / time 100X than a non-Manhattan route?). 
+
+OK I think I need to sketch this out before falling into stream-of-consciousness mode.
+
+I think a valuable outcome of this prototype would be if it actually calculated how much time real New Yorkers spend running errands and doing normal things around the city, as a way to pitch the idea of a borough-focused subsidized ridesharing experience to a company like Via, that already has the infrastructure to implement the solution. 
+
 **## Journal 8. -- March 2**
 
 I read this description for an internship at IDEO, a place where I think I'd like to work to pay back my student loans which I decided to take to help me transition to "mid-career status"... sigh.  Anyway, the job description looks for "Some experience building simple, interactive, coded prototypes using HTML, and JavaScript." 
