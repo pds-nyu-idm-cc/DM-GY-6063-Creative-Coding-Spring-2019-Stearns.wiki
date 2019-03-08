@@ -1,5 +1,41 @@
 # Iris Chen's Creative Coding Journal
 
+## Thursday, March 7th Midterm Project Proposal
+
+In our previous class I mentioned my video project on sound, but at this moment I really wanted to keep it the same way without inserting images since it may take away part of the meaning of this video. 
+
+So...I definitely want to work on something art-related for the midterm project. After going through my journals, I am considering working on **pattern design**. 
+
+Here’s the leaves pattern I mentioned in my one of my journal entries.
+
+![](images/ychen_images/leaves.gif)
+
+[*Fluid Leaves*](http://reinoudvanlaar.nl/project/leavespattern/) is done by **Reinoud van Laar**, who utilizes Processing to produce variable printing results in different design one at a time. These patterns simulate the movement of tea as it steeps. The Processing libraries he used are Geomerative, ControlP5, Toxiclibs, Mesh.
+
+He used a program in Processing to set the strucutre of the basic forms. Does this "program" exist in Processing or do we have to make one?
+
+![](images/ychen_images/leaves2.gif)
+
+And to create the fluidity/movement, he used 'springs' and 'toxiclibs' in the Processing libraries as well as [a sketch on openprocessing](https://www.openprocessing.org/sketch/197). 
+
+![](images/ychen_images/leaves3.gif)
+
+
+To be very honest, I would be happy and satisfied if I could make something similar to van Laar's work. An aesthetically pleasing pattern design for this midterm project—not too ambitious but still doable 🤔?
+
+In terms of patterns, I want to evolve from making circles/balls into making more complex shapes. Here are some of my initial thoughts:
+
+* Fireworks
+* Brush strokes (monochrome vs. different colors)
+	* Similar to [Junyi Zhou's Starry Night](https://www.openprocessing.org/sketch/577742), but with actual brush storke shapes
+* Movement of paint and brush in Van Gogh’s Starry Night
+
+I really enjoy looking at people’s sketches on openprocessing.org, especially the ones using [the particle system] (https://www.openprocessing.org/browse/#). I am wondering if I can use the particle system in the midterm project. 
+
+Last but not least, I am going to the Armory Show on Saturday and I want to see if I can get any inspiration from there. 
+
+
+
 ## Tuesday, March 5th
 
 ### 1. Assignment Challenges
