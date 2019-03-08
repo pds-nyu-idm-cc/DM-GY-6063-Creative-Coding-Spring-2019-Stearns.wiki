@@ -1,5 +1,27 @@
 # Berta's Creative Coding Journal
 
+## Midterm Ideas (Week 7)
+For the midterms, I'm thinking of making a regenerative art that corresponds to music. I was looking at @artxcode.io for inspiration and I'm definitely most intrigued by coders who are able to create art from code. I also always associate creative coding with the background of concerts. What I aim to do is recreating a concert experience. 
+
+Inspirations: 
+[1](https://www.instagram.com/p/BuEYvxkHgEp/)
+[2](https://www.instagram.com/p/BttSs4MHdz6/)
+[3](https://www.instagram.com/p/BtikVGTnmXt/)
+[4 with Arduino](https://youtu.be/WDRFDdhdxvI)
+[5 with Arduino](https://youtu.be/sscMHJ3QoYg)
+
+Research Plan: 
+
+
+1. Look up the creators and if possible, how they make them, what program was used
+2. Also check OpenProcessing for inspiration
+2. Keep testing it out on my own in Processing
+3. If stuck, contact TA or classmate or Professor
+4. Reiterate the process above
+
+Next week, I have a workshop on the basics of physical computing with Arduino. It would be great to integrate the graphics from code and sync it to music. 
+
+
 ## Tuesday March 5th, 2019 (Week 6)
 
 Last Thursday I went to see the TA for coding help. I didn't understand how to implement the array function for my game and he introduced me to class. So I started studying and practicing about class on the weekend and began my 4th assignment. 
