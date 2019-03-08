@@ -1,3 +1,14 @@
+## March 6
+
+Hello from the future
+
+
+
+## March 5
+
+Hello, I love you won't you tell me your name
+
+
 ## Feb 26
 
 I started looking around in search of an idea to further explore UI development. The concept that so far got stuck in my mind is to use a cube to navigate through menus. Can the movement of the cube suggest a parent/children relationship between categories and can the movement itself communicate users on how to navigate back?
