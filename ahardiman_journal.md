@@ -1,6 +1,6 @@
 # Berta's Creative Coding Journal
 
-## Midterm Ideas (Week 7)
+## Midterm Ideas (Week 7) Friday, March 8th, 2019
 For the midterms, I'm thinking of making a regenerative art that corresponds to music. I was looking at @artxcode.io for inspiration and I'm definitely most intrigued by coders who are able to create art from code. I also always associate creative coding with the background of concerts. What I aim to do is recreating a concert experience. 
 
 Inspirations: 
@@ -37,7 +37,7 @@ The painting I replicated is titled <i> Full from Homage to the Square: Ten Work
 
 ![](images/ahardiman_images/josefalbers.png)
 
-![](images/ahardiman_images/alberts_replicateprocessing.png)
+![](images/ahardiman_images/albers_replicateprocessing.png)
 
 
 ## Tuesday February 19th, 2019 (Week 4)
