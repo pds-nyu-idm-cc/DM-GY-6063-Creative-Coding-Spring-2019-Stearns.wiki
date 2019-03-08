@@ -1,4 +1,25 @@
-##What I learned 3/3
+## Mid-Term project 3/8 
+
+For my midterm project, I want to focus on programming  different brushes in processing, to create typographical compositions. I first got my inspiration from Jessica Hische. She is an American type designer & hand letterer. You can see her work below.
+
+![](images/nimeth_images/dig_the_earth.jpg)
+
+##### Jessica Hische l [Here's some of her work!  ](http://jessicahische.is/working)  
+
+As I searched for more inspiration, I stumbled upon an article by SOSO which is an interactive design agency located in Boston and San Diego. One of the designers, Jackie Littman, developed hand lettering in processing for a holiday card. This look made me think of Jessica Hische's work immediately. Since I now know it is possible to create typography in processing, I wanted to explore this more. 
+
+![](images/nimeth_images/holiday-poster-art_1300.jpg)
+
+##### Jackie Littman l [Here's some of her work!  ](http://jackielittman.com/)  
+
+##### SOSO l [check them out!](https://www.sosolimited.com/)
+
+From looking at the code, it seems like they made an SVG file to create the image. What I am going to need to make this project is creating different classes to it is easy to see the different brushes in the code. I need to have key commands to switch to different brushes. I'm not sure if I will be able to control the weight on the lines. I'm trying to make at least three different brushes, so it creates an interesting composition in the end.   
+
+
+
+
+## What I learned 3/3
 
 When I start projects, I'm usually too ambitious. I ran into similar problems as last week, but I figured out arrays! (somewhat) It made it a lot easier for me to change the diameter of the circles. Still working on how to change the color by pressing a different key. Not sure if I can do it with the way I wrote this code.
 
@@ -8,7 +29,7 @@ I wasn't able to get the lines to make it look exactly like Jackson Pollock's ar
 
 
 
-##Inspiration for paint machine 3/2
+## Inspiration for paint machine 3/2
 
 ![](images/nimeth_images/jackson-pollock-paint.jpg)
 [Learn more about him here!](https://www.moma.org/artists/4675)
