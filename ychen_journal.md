@@ -8,7 +8,7 @@ So...I definitely want to work on something art-related for the midterm project.
 
 Here’s the leaves pattern I mentioned in my one of my journal entries.
 
-![](images/ychen_images/leaves.gif)
+![](images/ychen_images/Leaves.gif)
 
 [*Fluid Leaves*](http://reinoudvanlaar.nl/project/leavespattern/) is done by **Reinoud van Laar**, who utilizes Processing to produce variable printing results in different design one at a time. These patterns simulate the movement of tea as it steeps. The Processing libraries he used are Geomerative, ControlP5, Toxiclibs, Mesh.
 
