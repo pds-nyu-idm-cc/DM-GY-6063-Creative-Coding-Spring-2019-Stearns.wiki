@@ -1,3 +1,4 @@
+
 # **Midterm Project**
 Submit your 1-page description of your project and begin work gathering materials, identifying examples from within Processing and online that might help you. When you discover something, when you have an idea, write a Journal Entry for it!
 
