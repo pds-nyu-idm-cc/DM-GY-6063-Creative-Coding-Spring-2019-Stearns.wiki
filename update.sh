@@ -16,5 +16,6 @@ done
 echo "[*] Pushing new changes."
 git add -A
 git commit -am "updates $DATE"
+git push
 
 exit 0
