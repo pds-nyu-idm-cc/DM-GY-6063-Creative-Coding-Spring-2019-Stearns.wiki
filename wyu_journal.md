@@ -1,4 +1,29 @@
 # Wen Yu's Creative Coding Journal
+## Friday March, 8th
+After some days thinking, I get some ideas about my midterm project.
+### Project Concept
+As the result of the brainstorming in the previous lesson, my midterm project is more inclined to combine some of the logic of the theoretical course I have learned to find a job with processing, to create an interaction based technology that makes people feel the work is How to work and exist in the works of our lives. Obviously, the interactive features of processing enable people to experience this process more personally.
+### Research Plan
+I would like to search for some related games like job simulator and imiating the experience of working. I think appreciating these games can give me the sense of how to build my project interaction with users and it can inspire me of how to design the functions of the game.
+
+#### Inspirations
+
+* Job Simulator [link] (https://www.youtube.com/watch?v=3-iMlQIGH8Y)
+ 
+![](images/wyu_images/js.png)
+
+* Cooking Mama [link] (https://www.youtube.com/watch?v=3-iMlQIGH8Y)
+
+![](images/wyu_images/cooking mama.png)
+#### References
+
+I would like to find some sketchs from Openprocessing to support the construction of my functions.
+
+- Game Time [link](https://www.openprocessing.org/sketch/654476)
+- Game of Life [link](https://www.openprocessing.org/sketch/667774)
+
+However, I guess I still need find more games like those to help me finish my proposal.
+
 ## Monday March, 4th
 It is a hard day for me. I have spent the whole day in changing my week3 game to this new UI game.
 Because I did not use Class in week3 game, this time I try to change the Function into Class. However, it really bothers me how to use the class in ArrayList. After watching the video of Shiffman, I got the idea of how to achieve it. Still, it took me a lot of time to make the balls moving around as I used to do. After many times debugging, Because I had added the "float xx" into the move section, I could not make my balls move smoothly. I spent the whole afternoon to figure out why it did not work. But thanks god! Finally, I got it.
