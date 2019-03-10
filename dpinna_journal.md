@@ -1,12 +1,53 @@
-## March 6
+## March 10
 
-Hello from the future
+### Open the door, close the door
+
+In my mind right now, a cube has six doors, not just faces. If I open a door, I might have six more doors to open, or, quite possibly, twelve options revealing a dodecahedron within the first cube.
+
+Here's my exploration challenge: 
+- make a set of doors, 
+- place them on one face of a cube. 
+
+So far I was able to create two doors that open specularly to each other.  
+
+While looking for inspiration, I landed on an impressive set of examples by [Purin Phanichphant](http://purin.co/Experiments-with-P5-js) with simple forms and toggle status - although with some quite complicated implementations. His "12: Pyramide" and "5: Cube Farm" were particularly insightful. 
+
+I wished I found this page a few weeks back: [Gene Kogan](http://genekogan.com/code/p5js-transformations/) rotation is explained visually in a way I would have immediately got it when I was attempting to create some rotational symmetry à la Islamic art. 
 
 
 
 ## March 5
 
-Hello, I love you won't you tell me your name
+####Assignment exploration
+
+Playing with Progressing in the past few weeks has raised the question: what is the best application for Progressing? Its purpose has been clear from the beginning, but somehow the 'right' application - where it should excel - escaped me. So now, approaching Processing from a different angle has given me the ability not just to follow the themes presented in class, but also explore and wander to find out how CCers have employed Processing and what they came up with it.
+
+One of the first questions I raised was within the UI space, and what kind of UI elements Processing could help build. The idea would be to create something that could leverage the simplicity with which Processing switches from 2D and 3D spaces. That could be applied easily within the AR and VR spaces. Elements that can be interacted with give haptic feedback and perhaps communicate a status - selected/deselected. 
+
+A secondary space could be playing with numbers and follow the path traced by Ben Fry in the Data visualization realm. Does Processing a better job to express data relations than other more established libraries? Namely D3js, Chartjs, and Highcharts. Can it excel by jumping away from the real web2D world to the 3D space and bring data visualization in the AR/VR space with ease? Can that work with news reporting and allow for expanding the options available when visualizing data?
+
+Thinking about the experiments I've done in the recent past, I have the hypothesis that I could visualize my home climate data visually with Processing. Numbers are pretty hard to beat in terms of clarity, but can I remove that half-second mental processing time, to visualize whether the room is too hot and or too dry? 
+
+Some interesting libraries for Processing:
+- p5.scribble looks nice, but I can't think of any real-life usage apart from making a page appear wireframe-like.
+
+- p5.scenemanager:
+    - embed different UI within the same context
+    - avoid page reload/ajax delays 
+    - showing a gallery or a dashboard with up to 5 scene
+
+- [NyARToolkit](https://translate.google.com/translate?sl=auto&tl=en&u=http%3A%2F%2Fnyatla.jp%2Fnyartoolkit%2Fwp%2F)
+
+
+- From Processing to Unity or iOS directly. 
+
+Some inspirational readings:
+
+- [3D UI development](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/3d-user-interfaces#heading_Applications_of_3D_UIs_page_110115)
+- [Future 3D UI applications and potential](https://www.interaction-design.org/literature/article/the-ui-of-the-future-3d-user-interfaces-current-applications-and-potential)
+
+
+
 
 
 ## Feb 26
