@@ -7,6 +7,12 @@ git pull
 echo "[*] Checking out branches and merging any changes."
 for i in $(git branch | grep -v 'master'); do
 	git checkout $i
+
+	if [ ! $? -eq 0 ]; then
+		echo "[!] Something's wrong. See GIT error message."
+		exit $?
+	fi
+	
 	git pull
 	git checkout master
 	git merge $i
