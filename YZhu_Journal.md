@@ -1,5 +1,31 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Friday, March 8, 2019
+### 1-Page Description about Midterm Project
+
+For the midterm project, I want to make something that can be part of an ongoing project of mine. I am proposing a Dumbo selfie challenge social campaign that engage people to explore Dumbo, take selfies with collectable AR sticker/frame/filters, which can only be unlocked on site at certain spots. The spots include famous Dumbo attractions, stores, coffee shops, bars, public park, etc. The AR sticker/frame/filters are underwater-related elements or scenes. The idea is to let users know how Dumbo looks like underwater in 80 years due to the climate change. According to [scientific research](https://www.dailymail.co.uk/sciencetech/article-5040895/New-York-map-shows-parts-city-water.html), by 2100, the estimated 500-year flood height would be 17 feet (5.2 meters), and by 2300 it would be about 50 feet (15 meters).
+
+I have already made a really rough prototype which can be checked [here] (https://www.youtube.com/watch?v=ECLqdp6bo70). 
+
+So far, the components for this project includes an App with location and AR function and a website with data visualization for the campaign. To get people interested in this campaign and have the urge to explore different places like a treasure hunt, I need really cool designs of those AR sticker/frame/filters. I want to show the Jane’s carousel undersea, the sea waves rushes to the screen, a school of fish swimming around the user, etc. I hope those AR sticker/frame/filters can be animated, artistic, interactive, and informative.
+
+Here are some inspirations that are made by Processing and p5.js:
+
+[https://www.openprocessing.org/sketch/576489](https://www.openprocessing.org/sketch/576489)
+[https://www.openprocessing.org/sketch/654366](https://www.openprocessing.org/sketch/654366) 
+[https://www.openprocessing.org/sketch/670863](https://www.openprocessing.org/sketch/670863)   
+[https://www.openprocessing.org/sketch/611317](https://www.openprocessing.org/sketch/611317) 
+[https://www.openprocessing.org/sketch/524516](https://www.openprocessing.org/sketch/524516)
+
+For the midterm, I want to challenge myself making one or more of the objects belows:
+
+1. An animated wave based on Perlin noise.
+2. A school of animated fish that swims back and forth in the screen.
+3. Make a simple AR sticker demo in Processing with facial-recognition.
+
+I need more research on making animation and AR demos in Processing, and how to export them to other website or smartphone.
+
+
 ## Tuesday, March 5, 2019
 ### Journal 10: Robert Hodgin Flight 404
 
