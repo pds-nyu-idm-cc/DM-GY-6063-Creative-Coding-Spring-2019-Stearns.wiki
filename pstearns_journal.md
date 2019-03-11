@@ -1,5 +1,53 @@
 # Phillip's Creative Coding Journal
 
+## Sunday March 
+
+### Automating File Transfers Between Raspberry Pis
+
+![](images/pstearns/forever.jpg)
+
+I was put in touch with artist duo [Eva and Franco Mattes](http://0100101110101101.org/) about a project they're working on in which files, personal images of theirs, need to be passed through an ethernet cable, back and forth, forever. 
+
+>Hey,
+>
+>we're working on a new thing and we need some tech help, we can pay a fee for the time, maybe you can do it or you know someone who could? It'd have to be here in NY so we can meet you/him/her…
+>
+>in a nutshell: setting up 1 or 2 small computers (raspberry pi?), offline, so that they exchange data (stored locally, inside the computer) between each other, through ethernet cables, back and forth, forever,
+is this something you could do? other people?
+>
+>pls lemme know,
+>thanks so much!
+
+I'm a fan of their work and just so happened top have worked recently with Raspberry Pis, using them in the USM project to run a networked interface implemented with Processing, so I reached out.
+
+I can't share too much about the details of my work on the project, but if you'd like to see the code I'm writing, I can show you in person before class.
+
+So far the work has involved:
+
+* Setting up two RPis with a stripped down version of [Raspbian](https://www.raspberrypi.org/downloads/raspbian/).
+* Configuring the devices to use permanent IP addresses over an ethernet connection.
+* Setting up [ssh](https://www.ssh.com/) keys to allow for automated passwordless remote login and secure ftp.
+* Writing a [bash](https://www.gnu.org/software/bash/) script that automatically downloads files from a connected device.
+
+
+## Thursday March
+
+### Ethical Hacking II: WiFi Attacks
+
+![](images/pstearns/wifi-router.jpg)
+
+The last of my workshops at Pioneer Works started today, [Ethical Hacking II session 1: WiFi Attacks](https://github.com/phillipdavidstearns/Ethical-Hacking). There were 6 students from the previous classes in attendance, plus one newcomer who unfortunately didn't have prior experience with Linux and was unable to follow along.
+
+Some of the attacks we covered included the WPS brute force and pixie dust attacks and offline brute force dictionary attacks against WPA and WPA2 security protocols. Most importantly, we discussed way in which these attacks can be defended against by changing router settings or by setting up secure passwords. 
+
+In the case of WPS, if you can't disable to settings, and your device is vulnerable to either the pixie dust or brute force attacks, then you should probably consider upgrading your router. The WPA attacks we looked at involved brute forcing passwords offline, but this can be rendered pretty ineffective if you have good password habits.
+
+Check whether any of your passwords have been exposed by entering your email address at [haveibeenpwned.com](https://haveibeenpwned.com/). There's even a feature to [test your passwords](https://haveibeenpwned.com/Passwords). I know... aren't you just giving away your password? Well, shouldn't you be changing them and using a [password manager](https://www.techopedia.com/definition/31435/password-manager) to maintain them?
+
+I visited the [Lower East Side Ecology Center](https://www.lesecologycenter.org)'s [Gowanus Reuse Store](https://www.lesecologycenter.org/programs/ewaste/reuse-store/) to do some shopping for old routers. I was able to get loads of different routers, some more vulnerable than others, for $5 each!
+
+Students who were first to pwning one of the routers in class got to take them home!
+
 ## Sunday March 3th
 
 ### Creative Coding II - Pixel Sorting and Datamoshing
