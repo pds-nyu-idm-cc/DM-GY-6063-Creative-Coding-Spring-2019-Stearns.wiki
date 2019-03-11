@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "[*] Switching to master fetching changes."
+echo "[*] Switching to master, fetching changes."
 
 git checkout master
 git pull
