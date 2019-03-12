@@ -87,7 +87,7 @@ This piece below by Larry Poons (acrylic on canvas)
 
 Last but not least...spotted this cutie at one of the booths!
 
-![](images/ychen_images/asdoggie.gif)
+![](images/ychen_images/asdoggie.GIF)
 
 
 ## Thursday, March 7th
