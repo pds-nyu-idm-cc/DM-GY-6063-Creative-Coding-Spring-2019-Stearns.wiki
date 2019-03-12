@@ -1,33 +1,3 @@
-##Journal 10 March 11
-
-Usually journaling and expressing myself is super helpful in self-learning and research, but this whole github thing makes me feel handicapped. But I am determined not to get stuck.  Just the very thought of how frustrating it's going to be to upload this journal distracts me from reading and thinking.
-
-That said, I wish I had a time machine or a personal assistant to help me organize my time into tasks that really make sense to my big picture, which is honestly the only thing I can make myself care about.
-
-I really appreciated being able to brainstorm my idea as I wrote about in the last journal entry. I wish we could do more of that but everyone is so busy outside of class.
-
-My classmates' feedback really helped me on a practical level (the part of me which seriously sees myself as a social entrepreneur, and the part of me which is stifled in the classroom, since I can only think about the how the financial investment I'm making will impact my goals).  I know I need to reframe my way of thinking...
-
-Anyway, I realize that I need to create value for myself in this class.  As usual, my real ideas are too ambitious.  So I guess it makes more sense to make art.  I wanted to make music videos, and so I think it will be more fun and straightforward to focus on learning how to code visuals and animations.  I am sure the stuff I make will be dinky and embarrassing, but I hope it will help me learn how to be taken more seriously by my potential collaborators in the future.
-
-I watched a bunch of videos on how sound files work in processing.  I am thinking about my work with After Effects and how the concept of keyframing to match rhythm and composition was essential to the types of visuals I was imagining.  
-
-Here's my plan:
-
-1. Figure out how to upload sound to Processing
-2. Understand how processing "reads" sound.  This will probably make sense after I read and watch videos to see the different ways I can approach this.
-3. Think about how I want to represent the sound in color, shapes, motion. 
-4. I already have a tutor (my baby brother who is so smart and can deal with my passionate personality) on call to help me as I work, so I don't get stuck and waste time
-
-Videos:
-Music Visualizer tutorial: https://www.youtube.com/watch?v=XS62cBK9E7w
-
-Music Visualizer Waves example: https://www.youtube.com/watch?v=VOHYuH8qYiU
-
-Music Visualizer Circle: https://www.youtube.com/watch?v=a-Ht7d-tECY
-
-Music Video super fancy with source code https://www.youtube.com/watch?v=gHpxRv4MBBA
-
 ##Journal 9 March 6
 
 It was helpful to brainstorm my idea in class.  I was amazed by the feedback I got.  My brain is probably oversaturated with complex abstract ideas that usually perplex or irritate people, but being able to share ideas with my peers was helpful both practically and emotionally. 
