@@ -2,16 +2,7 @@
 # **Midterm Project**
 Submit your 1-page description of your project and begin work gathering materials, identifying examples from within Processing and online that might help you. When you discover something, when you have an idea, write a Journal Entry for it!
 
-I'd like to see at least 3 Project related posts concerning the above, plus Processing or P5.js sketches that have outlines and comments indicating how you are planning your project.
-
-* Let's take a moment to think about what we want to do, what we want to make. Is there a problem, whether technical, aesthetic, personal, social that you would like to work on using what we've learned so far. It doesn't have to be big, and it doesn't have to stray far from the two themes we keep coming back to: Game or Art. Write down at least 3 things you want to do, make, create.
-
-* Of the three ideas, let's share the most important one with the group. Identify how you might approach representing, researching/exploring or solving the problem, ask others for suggestions, offer suggestions.
-
-* Based on this feedback, try to simplify your formulation of the problem. What elements will you need to bring in. What research do you need to do. What materials do you need to gather. What techniques do you need to learn?
-
-Put together a 1-page write up describing your mid-term project based on the above.
-
+For my mid-term project, I'm making a interaction display icon for a children's narrative-based learning game. The only difference between that I'm developing versus the others in the market place is that my methodology is a fine balance between narrative and ludology rooted in the learning sciences 
 
 
 # **March 12, 2019**
