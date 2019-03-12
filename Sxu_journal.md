@@ -1,6 +1,23 @@
 #Silu Xu
+
 -
-##Midterm project description
+##March 12th-wk6
+###1.
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 2019-03-12 下午5.37.25.png)
+
+I suddenly have the idea that, instead of choosing from the real keyboard and drawing keyboard on screen, why don't we combined them? The user can choose either using physical keyboard or mouse sliding to create a sequence of sound. 
+
+###2.
+
+I do some research on music simulator, and there is a lot going on already. One of the simulator call “sampulator” inspired me for its simplicity. It does not add a single sound like other ones. To help music beginner makes good music in a short time, some of the sounds that a single button generate actually contain a sequence of sound, a chord. It also adds human voice on the bottom line of keys. Maybe I can use some sound other than a single instrument one too! even nature sound!
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 2019-03-12 下午5.37.44.png)
+[http://sampulator.com/]()
+
+
+
+
+##March 7th-Midterm project description
 Experience:
 
 My project idea is to create a keyboard that you can make sound music and visual music at the same time. When you press a key, it will generate a single sound and an animated shape showing on screen. I might use the piano’s sound. There are different shapes and animation connected to each key. The shapes will pop up randomly at every corner. I have not decided to relate to the real key on a computer keyboard or draw the keys as buttons on the screen. If they are on screen, I will choose “move the mouse above it to trigger it” instead of  “click on it.” since that might add more fluency on the playing. 
@@ -21,39 +38,104 @@ I think coding bring more possibilities for existing classic musical instruments
 [https://tangible.media.mit.edu/project/andante/]()
 
 
--
-
-Hi! I am Silu Xu. I lived in Shenzhen, China for the past 18 years, and I had my undergrad in UCSD for four years. I studied communication and film study, so my works includes visual arts, documentary, journalism. I have no CS background and my media work are mostly one-way communication. Therefore, I am interested in how coding can make interaction and enable more possibility of media. 
-
-One of the project I like is the Penguins Mirror.
-[https://vimeo.com/129674054]()
-
-The Penguins Mirror is an interactive mirror constructed with 450 stuffed penguins atop rotating motors. The artist Daniel Rozin also makes several similar rotating interactive installation like fur mirror, wooden mirror. I find really interesting that coding change the way a mirror can be. 
-
-![](/Users/siluxu/Desktop/屏幕快照 2019-02-26 下午5.27.10.png)
 
 
 
-##journal entries-wk2
-
-I went to see Whitney Museum this week and it opened a new "programing art" exhibition. One of the art installation, called Conserving Nam June Paik’s Fin de Siècle II, 1989, was really eye-catching.  
-
-![](/Users/siluxu/Downloads/IMG_7880.jpg)
-It consist of a lot of small and large TV, and they together becomes a huge screen. In the middle part, it often works together to show a large image, and the little ones aside shows a smaller version of the image of other image. I stood there for a really long time and I did see any recurring image. I am not sure the images that is chosen in the middle are a random decides or pre-arrange. I like video art and I hope I could understand the behind method of this piece through the class getting deeper. 
-
-
-##journal entries-wk4
-This week, after watching many tutorials and got the help from TA, I finally have some sense of the structure and logic of coding. 
-A challenge I am facing is the learning pace is too fast for me. Not only I don't know how to use a new method but also I am not sure what can it do. I write my drawing machine with a for loop to draw the image, but we need to use recursion. It can achieve the same function but the logic is different. 
-
-Since I went 
-
-
-##journal entries-wk5
+##March 5th-wk5
+###1.assignment
 I see Rafael Rozendaal's "intotime" work, and that inspire me to do a art that you can click everywhere.I came from a south part where it is always warm, so recent weeks are the time that I see most of the snow in my life. 
 
-![](/Users/siluxu/Downloads/giphy.gif)
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/giphy.gif
+)
 
 I decided to draw snow-like practicles on screen. Since this assignment was focus on button, I tried to add another button on the screen to change the snow particles or have other functions. However, I didn't find a way to keep both mousepressed function :"cliker everywhere to show snow" and "click a button area," not sure If we can do that. I found that p5js can directly add a "button" without defining that area. Wish I can do that lol.
 
 Then, I switched from mousepressed to keypressed, and added color change to the snow. The snow looked like confetti from the sky in holiday event. However, some weird twinkle effect showed once the particle come, and I didn't find a solvent for that. 
+
+
+###Lillian Schwartz
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/large_Schwartz_Screen_Shot_2018-09-20_at_6.59.29_PM.png)
+Lillian Schwartz, Newtonian I, 1978
+
+Lillian F. Schwartz is an American artist considered a pioneer of computer-mediated art.
+In Newtonian I Lillian Schwartz draws upon mathematical systems to create the illusion of three-dimensional images. Schwartz was interested in the unpredictability of the macro language systems used to create these films, which generated unexpected forms by randomly selecting the areas and shapes into which they would grow.
+
+Her other works are like the
+1984 “THE MUSEUM OF MODERN ART” – 30 Sec.
+[http://lillian.com/page/13/?author=0]()
+She uses New pixel-editing techniques to extend the psychology of perception.
+
+
+
+##February 26th-wk4
+###1. Inspiration
+
+Since the first step of the assignment is trying to reproduce an artist’s style, the first artist who has a strong personal style that came to my mind is Andy Warhol. As a significant person in pop art, he is famous for creating screen-printing identical images many times, each has a slight difference. And he gives different colour combinations for the same image. All of his style characteristics seem to fit for computer art. 
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/165969.jpg)
+[https://whitney.org/collection/works/3253]()
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/Coke_4-1353447993m.jpg)
+
+###2. Assignment
+
+This week, after watching many tutorials and got the help from TA, I finally have some sense of the structure and logic of coding. 
+A challenge I am facing is the learning pace is too fast for me. Not only I don't know how to use a new method but also I am not sure what can it do. 
+
+To imitate Andy Warhol's style, my first idea was to put in an image and change the colour, hue, and etc. I liked the blue coke bottle piece I saw at the Whitney Museum, so I want to reproduce that.  Then I noticed that it was difficult to find the exact area of the bottle, so I decided to draw a bottle-like shape as a compromise. I wrote my drawing machine with a for loop to draw the image, but we need to use recursion. It can achieve the same function but the logic is different. That was the most challenage I faced. 
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 3.png)
+
+
+
+##February 19th-wk3
+
+###1.Discovery
+
+I went to The Forbidden City this summer and the museum is trying to do creative work base on traditional Chinese culture and cultural relic. One work they exhibited was a wall high of a touch screen that displays some famous porcelains existing in the museum right now.  
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/catchpic_a_a3_a33b2074429e12d521adc12379011a70.png)
+
+People can get a close look at the details, turn them around, and make a combination of those porcelains. This artwork gives ordinary people a chance to closely interact with those valuable objects.
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/f44d30758a0c1b4801a530.jpg)
+
+###2.Assignment
+
+This week I had a hard time finding what game I can do with my little coding experience. In the end, I did a snake game but I didn’t successfully draw a real snake and control its tail. Instead, I replaced the snake with the little ball I made the last time. One of the major challenage I met was how to make the ball detect the object (the food in snake game). After asking for help from others, I ended up bringing up the range that the ball detects things, so the object is easier to be detected. Another challenge I didn’t manage to solve is to actually end the game. I think I might need to add another “if” condition. 
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 .png)
+
+
+
+##February 12th-wk2
+
+###1.Discovery
+I went to see Whitney Museum this week and it opened a new "programing art" exhibition. One of the art installations, called Conserving Nam June Paik’s Fin de Siècle II, 1989, was really eye-catching.  
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/IMG_7880.jpg)
+
+It consist of a lot of small and large TV, and they together becomes a huge screen. In the middle part, it often works together to show a large image, and the little ones aside shows a smaller version of the image of other image. I stood there for a really long time and I did see any recurring image. I am not sure the images that is chosen in the middle are a random decides or pre-arrange. I like video art and I hope I could understand the behind method of this piece through the class getting deeper. 
+
+###2.Challenge yourself
+Before this class, I can’t really separate coding with software that already exists. Now I know that those convenient software tools are constructed by coding too. While I learn to draw a picture with programming by drawing each line one by one, I miss drawing software like photoshop and illustrator so much. Therefore, I am curious that how can we make a button that does not just generate something, but also can let the user do something else on that base? Like a drawing pen, when the user clicks the pen button, he can draw with the pen. Basically, you link a function to a button. I hope I can learn that someday and make my own software!
+
+
+
+##February 5th-wk1
+###About me
+
+Hi! I am Silu Xu. I lived in Shenzhen, China for the past 18 years, and I had my undergrad in UCSD for four years. I studied communication and film study, so my works include visual arts, documentary, journalism. I have no CS background and my media work are mostly one-way communication. Therefore, I am interested in how coding can make interaction and enable more possibility of media. 
+
+One of the projects I love is the Penguins Mirror.
+[https://vimeo.com/129674054]()
+
+The Penguins Mirror is an interactive mirror constructed with 450 stuffed penguins atop rotating motors. The artist Daniel Rozin also makes several similar rotating interactive installation like fur mirror, wooden mirror. I find really interesting that coding change the way a mirror can be. 
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 2019-02-26 下午5.27.10.png)
+
+
+###Inspiration
+Since I am interested in films and I have studied films before, I spend most of my leisure time on films. I have inspired by lots of films, which I am not just talking about film settings or plots, but also any elements. I tried to combine lots of film elements in my work. Also, I am fascinated about traditional culture, especially Chinese and Japanese culture. I like to recreate old things or put in traditional components in my work. When I am doing a project, I talk to my friends and go to the museum too. 
+
+The idea of Impressionism extend my vision a lot. It makes me understand the magic and charming of changing, distorting, and recreating the original exact things, and also the different hamlets vary in each person’s eyes. 
