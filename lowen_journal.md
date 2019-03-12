@@ -61,7 +61,7 @@ _____
 ### February 17
 ![Image of Apple Pay logo](https://www.apple.com/v/apple-pay/i/images/overview/og_image.png?201812181248)
 I was one of the most skeptical of this when it first came out. Apple not only wanted to know how I was spending my day, who was emailing me, and what I was searching, they wanted to know my shopping habits too. Well, not today Tim Cook. Unfortunately, I needed to send someone some money and they only had Apple Pay. I am not a caveman that carries a stack of cash so I obliged and enetred my card information. Tim Cook got me once again.
- 
+
 So what was I thinking?
 
 **How does this work?** It is using near-field communication (NFC) technology that is passing encrypted credit card data to receptors. All I need is my finger print to confirm the purchase when my phone is super close to the iPad that is usually waiting for me at check out.
@@ -107,21 +107,19 @@ ____
 Art inspires me. Creativity shakes me to my core. A good book, a painting, a masterfully written tv show dialogue, and even a good user interface design in the latest technologies shakes the room for me. So it is no surprise my book collection is massive and I hate loaning out books. Buy your own copy because mind are precious and I will never forgive you if you damage it. I binge watch tv shows because once I find something I like, I owe it to the artist/creator/writer to see it through, to know the intended final, to experience what they wanted for me. Movies are my weakness. I had phase where the Turner Classic Movies station was my favorite channel and I watched every Golden Era film they put on. Obsessed was an understatement.
 
 One day, Fiddler on the Roof aired. My attention had never been so captivated. The story, the actors, the music (a musical fan I am not) took me to a new world. I wanted to create something that could be so beautiful. I could always draw and went through some very dark experimental phases in 2nd grade. I hope no one has those drawings but I wish I had them to look at so I could see my progress. My parents tried to put me into art school but the interviewer said the eye's of my mermaid were crooked and I instantly became uninterested. In the words of Erykah Badu, "I am an artist so I am sensitive about my sh*t." I still am but less about drawing or graphics I design digitally, more so my writing.
-
 I want to children's books and novels. I have four different book drafts in my Notes app. No one has read them, but I will let someone soon as I finish (and perfect them). 
-
 I cannot go without mentioning my love for nature and the interconnectedness I believe we have to the universe. The same atoms that make the sun burn bright and make water the elixir of life make us. That motivates me every day to be brilliant and pour into others, and reminds me that we are united. We are the stars, the sky, the rain, the seas, everything. So why wouldn't we do and be everything possible.
 ________
 # LAUREN OWEN
 ### 25 YEAR OLD WEB DEVELOPER & DIGITAL DESIGNER BASED IN NEW YORK CITY
 ### February 3
+<<<<<<< HEAD
 
+=======
+>>>>>>> 299d4a6015eb516325fbf3f6173b7e4f6598e3d6
 Born and raised in Lithonia, Georgia, I am a 2016 graduate of the Howard University School of Business where I received a BBA in Information Systems with honors. My courses set the ground work for my career in web development and my leadership in extracurricular activities, including Alpha Chapter Delta Sigma Theta Sorority, Incorporated, Campus Pals, and student council, laid the foundation for my goal to help organizations make bigger more effective impacts. I aspire to promote technology and innovation for individuals and companies, which I have begun work in as a volunteer Tech Education Teacher at Georgetown Day School, a freelance web developer, and the Web Design and Development Specialist for the National Headquarters of my sorority. I seek to move into higher education as a professor later in life in order to inspire young minds the same way my Information Systems faculty inspired me.
-
 Fast forward to 2019, and I have found my purpose. My love of boos and technology have found a way to coexist. A TED Talk on people with [multiple passions](https://www.ted.com/talks/emilie_wapnick_why_some_of_us_don_t_have_one_true_calling?language=en&utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare) inspired me to challenge myself to stop looking for a box I fit in and instead make the world my playing field. I want to learn more languages so I can disrupt the book industry in ways they never saw coming. I want to get more creative to I can write page turners for readers from child to adult levels. I want the piece of mind that comes with autonomy, and I won't stop until I get it.
-
 Very aggressive. I am aware. When you found your calling, you go for it and don't let anything stop you.
-
 ________
 ## Welcome!
 ### January 29
