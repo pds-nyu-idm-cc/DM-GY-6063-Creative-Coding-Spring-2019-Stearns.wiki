@@ -1,3 +1,30 @@
+## Progress 3/12
+
+Yesterday I went to see Che-Yu Wu (our TA) and we talked through how to start to program the different brushes. In the examples that we went through we used the moused pressed function to make the start drawing different line and he taught me if-else statements to change to different brushes. I'm trying to take what we talked about yesterday and apply svg images to create a variety of brush strokes. 
+
+Here's an image of what we started to create 
+
+![](images/nimeth_images/brushes.jpg) 
+
+Here's a picture of one of the svg brushes that I'm testing out 
+
+![](images/nimeth_images/brush01.jpg) 
+
+
+## Mid-Term Progress 3/10
+
+Over the weekend I didn't have a lot of time to start programming my project but I was thinking about what type of brushes I want to include in my piece and how I am going to differentiate them. I drew a lot of inspiration from markers. I want the final programmed piece to have the same effect as if the user drew it with a maker and not on a computer.  So I want to try to have that faded maker look when the pen is not fully pressed down on the paper. 
+
+I also want to have at least 3-5 different brush sizes to give the users some variation while making their composition. I figured I would programme numbers 1 to 3 (or 5) with 1 being the thinnest stroke to 3(or 5) being the thickest. I also want to add in ink splatter that is in the second picture below.
+
+Here are some posters that I was looking at 
+
+![](images/nimeth_images/Heavyweight-JillianAdel.jpg)
+[source](https://www.designspiration.net/save/893435969752/)
+![](images/nimeth_images/she_matters.jpg)
+[source](https://www.designspiration.net/save/3357496294711/)
+
+
 ## Mid-Term project 3/8 
 
 For my midterm project, I want to focus on programming  different brushes in processing, to create typographical compositions. I first got my inspiration from Jessica Hische. She is an American type designer & hand letterer. You can see her work below.
