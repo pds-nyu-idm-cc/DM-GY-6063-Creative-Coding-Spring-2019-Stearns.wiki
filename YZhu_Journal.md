@@ -1,5 +1,77 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, March 12, 2019
+### Journal 12: Midterm Update-Face Detection
+
+So, I found Daniel Shiffman’s workshop class six years ago at ITP on [Face Detection](https://github.com/JudeXSYD/Face-It). 
+
+I am not sure if the techniques mentioned are still up to date, but it’s a good start for my research on how to use Processing to make an AR animated sticker.
+
+The course materials led me to the OpenCV library: [https://github.com/atduskgreg/opencv-processing](https://github.com/atduskgreg/opencv-processing)
+
+OpenCV for Processing is based on OpenCV's official Java bindings. It attempts to provide convenient wrappers for common OpenCV functions that are friendly to beginners and feel familiar to the Processing environment.
+
+Some [examples](https://github.com/atduskgreg/opencv-processing/tree/master/examples ) that are extremely helpful:
+
+* LiveCamTest
+Access a live camera and do image processing on the result, specifically face detection.
+[Code](https://github.com/atduskgreg/opencv-processing/blob/master/examples/LiveCamTest/LiveCamTest.pde)
+
+* FaceDetection
+Detect faces in images.
+[Code](https://github.com/atduskgreg/opencv-processing/blob/master/examples/FaceDetection/FaceDetection.pde) 
+
+* DilationAndErosion
+Thin (erode) and expand (dilate) an image in order to close holes. These are known as "morphological" operations.
+Code: https://github.com/atduskgreg/opencv-processing/blob/master/examples/DilationAndErosion/DilationAndErosion.pde
+
+* Detect Face in Live Video
+[Code](https://github.com/shiffman/Face-It/blob/master/OpenCV/LiveFaceDetect/LiveFaceDetect.pde)
+
+These help me a lot on the first try of facial detection in Processing.
+
+## Monday, March 11, 2019
+### Journal 11: Midterm update-What we learned so far
+
+I want to make an animated filter in Processing that can be applied on an AR environment. First of all, how to make the animation?
+
+So far I learned there are two ways to do so. First, I import some animated gif into the program. Second, I transform the images with function or Translation & Rotation. Or, a combination of both.
+
+I think a better way to make something for midterm is utilize everything we learned until now.
+
+So I will probably try a stastic portrait image first to use as a background picture for the prototype.
+
+It means that I won't be spending a lot of time on learning new things that we haven't covered in this class so far.
+
+I think this is very important so that I can new shifting my main focus to how to utilize the examples and homeworks that I have did before.
+
+
+## Friday, March 8, 2019
+### 1-Page Description about Midterm Project
+
+For the midterm project, I want to make something that can be part of an ongoing project of mine. I am proposing a Dumbo selfie challenge social campaign that engage people to explore Dumbo, take selfies with collectable AR sticker/frame/filters, which can only be unlocked on site at certain spots. The spots include famous Dumbo attractions, stores, coffee shops, bars, public park, etc. The AR sticker/frame/filters are underwater-related elements or scenes. The idea is to let users know how Dumbo looks like underwater in 80 years due to the climate change. According to [scientific research](https://www.dailymail.co.uk/sciencetech/article-5040895/New-York-map-shows-parts-city-water.html), by 2100, the estimated 500-year flood height would be 17 feet (5.2 meters), and by 2300 it would be about 50 feet (15 meters).
+
+I have already made a really rough prototype which can be checked [here] (https://www.youtube.com/watch?v=ECLqdp6bo70). 
+
+So far, the components for this project includes an App with location and AR function and a website with data visualization for the campaign. To get people interested in this campaign and have the urge to explore different places like a treasure hunt, I need really cool designs of those AR sticker/frame/filters. I want to show the Jane’s carousel undersea, the sea waves rushes to the screen, a school of fish swimming around the user, etc. I hope those AR sticker/frame/filters can be animated, artistic, interactive, and informative.
+
+Here are some inspirations that are made by Processing and p5.js:
+
+[https://www.openprocessing.org/sketch/576489](https://www.openprocessing.org/sketch/576489)
+[https://www.openprocessing.org/sketch/654366](https://www.openprocessing.org/sketch/654366) 
+[https://www.openprocessing.org/sketch/670863](https://www.openprocessing.org/sketch/670863)   
+[https://www.openprocessing.org/sketch/611317](https://www.openprocessing.org/sketch/611317) 
+[https://www.openprocessing.org/sketch/524516](https://www.openprocessing.org/sketch/524516)
+
+For the midterm, I want to challenge myself making one or more of the objects belows:
+
+1. An animated wave based on Perlin noise.
+2. A school of animated fish that swims back and forth in the screen.
+3. Make a simple AR sticker demo in Processing with facial-recognition.
+
+I need more research on making animation and AR demos in Processing, and how to export them to other website or smartphone.
+
+
 ## Tuesday, March 5, 2019
 ### Journal 10: Robert Hodgin Flight 404
 

@@ -1,4 +1,52 @@
-##What I learned 3/3
+## Progress 3/12
+
+Yesterday I went to see Che-Yu Wu (our TA) and we talked through how to start to program the different brushes. In the examples that we went through we used the moused pressed function to make the start drawing different line and he taught me if-else statements to change to different brushes. I'm trying to take what we talked about yesterday and apply svg images to create a variety of brush strokes. 
+
+Here's an image of what we started to create 
+
+![](images/nimeth_images/brushes.jpg) 
+
+Here's a picture of one of the svg brushes that I'm testing out 
+
+![](images/nimeth_images/brush01.jpg) 
+
+
+## Mid-Term Progress 3/10
+
+Over the weekend I didn't have a lot of time to start programming my project but I was thinking about what type of brushes I want to include in my piece and how I am going to differentiate them. I drew a lot of inspiration from markers. I want the final programmed piece to have the same effect as if the user drew it with a maker and not on a computer.  So I want to try to have that faded maker look when the pen is not fully pressed down on the paper. 
+
+I also want to have at least 3-5 different brush sizes to give the users some variation while making their composition. I figured I would programme numbers 1 to 3 (or 5) with 1 being the thinnest stroke to 3(or 5) being the thickest. I also want to add in ink splatter that is in the second picture below.
+
+Here are some posters that I was looking at 
+
+![](images/nimeth_images/Heavyweight-JillianAdel.jpg)
+[source](https://www.designspiration.net/save/893435969752/)
+![](images/nimeth_images/she_matters.jpg)
+[source](https://www.designspiration.net/save/3357496294711/)
+
+
+## Mid-Term project 3/8 
+
+For my midterm project, I want to focus on programming  different brushes in processing, to create typographical compositions. I first got my inspiration from Jessica Hische. She is an American type designer & hand letterer. You can see her work below.
+
+![](images/nimeth_images/dig_the_earth.jpg)
+
+##### Jessica Hische l [Here's some of her work!  ](http://jessicahische.is/working)  
+
+As I searched for more inspiration, I stumbled upon an article by SOSO which is an interactive design agency located in Boston and San Diego. One of the designers, Jackie Littman, developed hand lettering in processing for a holiday card. This look made me think of Jessica Hische's work immediately. Since I now know it is possible to create typography in processing, I wanted to explore this more. 
+
+![](images/nimeth_images/holiday-poster-art_1300.jpg)
+
+##### Jackie Littman l [Here's some of her work!  ](http://jackielittman.com/)  
+
+##### SOSO l [check them out!](https://www.sosolimited.com/)
+
+From looking at the code, it seems like they made an SVG file to create the image. What I am going to need to make this project is creating different classes to it is easy to see the different brushes in the code. I need to have key commands to switch to different brushes. I'm not sure if I will be able to control the weight on the lines. I'm trying to make at least three different brushes, so it creates an interesting composition in the end.   
+
+
+
+
+## What I learned 3/3
 
 When I start projects, I'm usually too ambitious. I ran into similar problems as last week, but I figured out arrays! (somewhat) It made it a lot easier for me to change the diameter of the circles. Still working on how to change the color by pressing a different key. Not sure if I can do it with the way I wrote this code.
 
@@ -8,7 +56,7 @@ I wasn't able to get the lines to make it look exactly like Jackson Pollock's ar
 
 
 
-##Inspiration for paint machine 3/2
+## Inspiration for paint machine 3/2
 
 ![](images/nimeth_images/jackson-pollock-paint.jpg)
 [Learn more about him here!](https://www.moma.org/artists/4675)

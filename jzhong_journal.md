@@ -1,12 +1,73 @@
 # James's Creative Coding Journal
 
+## March 10th
+## Mid-Term Project Ideas
+
+As I mentioned in class, I am intended to make a point-of-sale machine, inspired by my recent encounter with people from software companies such as the _Menusifu_ and _Square_. 
+
+I made a _Coffee Shop_ program in my undergrad Intro to Java class, but instead of the `void draw()` function, we `println()` everything -- welcome prompts, menu selections, the receipt showing individual prices, total cost, as well as the tax. When the user selects the item to purchase, they need to input the exact number representing the items they wanted to purchase. For example, if the screen prompt `1. Ice Coffee`, the user would need to type in exactly the numeric number `1` when the system asks for it. This mechanism is not only slow, but also redundant, and the user interface is merely text-based on a blank screen; there is no customization available to the user interface.
+
+In this project, I will rewrite the coffee shop project and add a tip feature to it. As an international student in the US, I was always confused in the custom of tipping. They said it was a tradition and it has been a tradition for a while, but at the end of each meal, people still pull out calculators in order to figure out the exact amount they need to tip. Another argument is that tipping reflects the performances of the waiters, and therefore, they will improve their services to earn more tip. But if there is already an amount of tip, say 15%, as standard, then does it really matter for the waiters to provide anything other than a merely acceptable service? If so, then why don't employers simply add the amount of tip to the waiters' payslip and save the hassle?
+
+I would like to address this issue in my project. I have not figured out how, though. This is my current ideas of the project.
+
+## March, 8th
+### Update on the Easing Issue 
+
+**_the Problem_**<br>
+I presented the easing issue in class on Tuesday. I cound not figure out why my easing process only execute the first frame. It turned out that I put the **if-then** statement, which included the `.choose` class function, in the `mouseClicked();` function to randomize the selection of one of five buttons.
+
+**_What I've learned:_**<br>
+Since Easing is a process, much alike the bouncy movement in previous projects, it requires constantly refreshing of the screen for the movement process to be presented. The `mouseClicked();` function, on the other hand, only happens at the moment (or at the frame) when mouse is clicked; it is not a moment. Therefore, by putting the easing process there, it will only turn out with the first frame of the process.
+
+**_the Solution_**<br>
+Refering back to the bouncy ball project again, the movement process happens in the `void draw()` function. <br>e.g.:
+
+```
+void draw() {
+	background(0); //this is refreshing background every frame
+	noStroke();
+	circle(width/2, height/2, 50);
+	x++;y++;//here, movement is in the draw function
+}
+```
+Therefore, I put the `if then` statement which includes the `b1.choose` function in class Button inside of the draw function, but left `int rand=int(random(5));` in the `mouseClicked();` function. So that now when the mouse is clicked, the randomization will still happen but the `if-then` statement will test which number is selected to execute the process.
+
+Here is my example:
+
+```
+void draw() {
+  background (198);
+	//b1 - b2.display are all just displaying the buttons
+  b1.display();
+  b2.display();
+  b3.display();
+  b4.display();
+  b5.display();
+
+  displayText();
+  
+  movement(); //this function includes the if-then statement
+  
+  reset();
+  
+}
+
+void mouseClicked() {
+  rand = int(random(5));//randomization happens here
+  keyPress = false;//this is for my newly added reset function
+}
+```
+
+**_final thoughts_**<br> This is my first object-oriented coding project that I used ``class``right at the begining. Learned a lot in this project, especially about how processing/java handles frames and their flow of code executions. It takes some getting used to for me to transfer my thought from the regular top to bottom coding to object-oriented, but I'm glad that we made this change.
+
 ## March, 5th
-### New wiki problem
-let us see if there is a problem
+### A New Version of gitHub!!!!
+
+Apparently, gitHub pushed an update on its desktop app. Let's see if it will improve our journal wiki situation.
+
+
 ## February, 26th
-### Wiki upload problem
-I am testing the wiki updates.
-looks like it is not working
 
 
 ### Assignment 3 first attempt

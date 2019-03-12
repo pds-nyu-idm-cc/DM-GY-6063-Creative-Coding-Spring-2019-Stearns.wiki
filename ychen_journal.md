@@ -1,8 +1,137 @@
-#Iris Chen's Creative Coding Journal
+# Iris Chen's Creative Coding Journal
+
+## Tuesday, March 12th 
+
+### Journal 14: Processing Libraries
+
+In the past couple days I downloaded some processing libraries—Control P5, Geomerative and ToxiClibs—and started to play around with them. 
+
+There were some problems at the beginning: none of them was running even though I placed them into the "libraries" folder in Processing based on the instruction. After asking in the slack channel I put them in the sketch and they started to work.
+
+However, there were still some issues with Geomerative. I imported the library to sketch and then tried to run the example "createStar" but it showed errors.
+
+![](images/ychen_images/geomerativeissue.png)
+
+Not very sure what the rgeom library is...couldn't find it on Processing.org.
+
+## Monday, March 11th
+
+### Journal 13: Research Presentations—Jer Thorp & Red Paper Heart
+
+I did some research on Jer Thorp and Red Paper Heart for this week's presentation. 
+
+[**Jer Thorp**](https://www.jerthorp.com/ 
+) is a Canadian data artist currently based in NY. I chose two of his work: Just Landed - 36 Hours (2009) and 9/11 Memorial: Names Placement Algorithm (2011). 
+
+- [Just Landed - 36 Hours (2009)](http://blog.blprnt.com/blog/blprnt/just-landed-processing-twitter-metacarta-hidden-data) 
+
+![](images/ychen_images/jerdata.jpg)
+
+I chose this because Dan Shiffman mentioned this work in one of the introduction videos and this is pretty much done in Processing. Jer took tweets that have the phrases 'just landed in...' or 'just arrived in...' and extracted their locations using MetaCarta's Location Finder API as well as their home locations on Twitter profile. He then built a 3D map showing the travel history of the tweet/data.
+
+- [9/11 Memorial: Names Placement Algorithm (2011)](http://blog.blprnt.com/blog/blprnt/all-the-names)
+
+![](images/ychen_images/911name_1.png)
+**9/11 Memorial**
+
+![](images/ychen_images/911name_2.png)
+**Custom Software Tool**
+
+This work suprised me because I never thought that algorithm was behind the name placement at the 9/11 Memorial. There were nearly 3000 names and almost 1500 “meaningful adjacency” requests by family members of the victims. He used a custom software tool built in processing which allowed him and architects to view the layouts in different modes, groups and affiliations.
+
+[**Red Paper Heart**](https://redpaperheart.com/) is an interactive art studio in Brooklyn, NY. They're a group of designers, creative coders, animators, engineers and developers creating fun experiences by using objects, spaces and of course, people! RPH really focuses on the feelings and emotions they want to evoke and start their projects from there.
+
+The work RPH produces is definitely more hybrid, so I chose two different types of projects to present.
+
+- [Pinball Performance (2016)](https://redpaperheart.com/work/pinball)
+
+![](images/ychen_images/pinball.jpg)
+
+Playing pinball not just a game but also a performance. They took vintage pinball machines and reinvented them by installing sensors inside. Player can use all the pins, plungers and flipper-hits to trigger custom sounds and artful animations on monitors positioned around the machine. All the art, colors, sound match the intensity of how you’re playing it!
+
+
+- [Remember (2013)](https://redpaperheart.com/work/remember)
+
+![](images/ychen_images/rose.jpg)
+
+Inspired by classic wooden push toys, _Remember_ is a combination of physical computing, typography, design, engineering, and coding. To play with this, people would wear a headset-like monitor, which is a MindWave device that detects the brain activity and translate into string tension, and control the way the pieces move. Magic—chilhood dreams come true.
+
+
+## Saturday, March 9th
+
+### Journal 12: The Armory Show!
+
+I went to the Armory Show today and saw lots of artwork done in different media. Based on what I proposed for the midterm project, I found some inspiration/references that I could consider while working on the midterm.
+
+Before going into the references, when I saw Josef Albers's interaction of colors, I immediately thought of the assignment I did on reproducing Mark Rothko's paintings. I could totally make this using Processing now.
+
+![](images/ychen_images/as1.jpg)
+**Josef Albers**
+
+If I decided on creating brush stroke pattern, this would be the actual brush storke shapes to use in the project.
+
+![](images/ychen_images/as2.jpg)
+**Forgot to Note the Name of the Artist (Sorry!)**
+
+Sol LeWitt's _Wavy Brushstrokes_ shown in the two images below resemble the movement that I would like to use in the project. They are somewhat similar to [Junyi Zhou's Starry Night](https://www.openprocessing.org/sketch/577742) I mentioned in the previous journal entry.
+
+![](images/ychen_images/as3.jpg)
+**Sol LeWitt**
+
+![](images/ychen_images/as4.jpg)
+**Sol LeWitt**
+
+This piece below by Larry Poons (acrylic on canvas) 
+
+![](images/ychen_images/as5.jpg)
+
+Last but not least...spotted this cutie at one of the booths!
+
+![](images/ychen_images/asdoggie.GIF)
+
+
+## Thursday, March 7th
+
+### Journal 11: Midterm Project Proposal
+
+
+In our previous class I mentioned my video project on sound, but at this moment I really wanted to keep it the same way without inserting images since it may take away part of the meaning of this video. 
+
+So...I definitely want to work on something art-related for the midterm project. After going through my journals, I am considering working on **pattern design**. 
+
+Here’s the leaves pattern I mentioned in my one of my journal entries.
+
+![](images/ychen_images/Leaves.gif)
+
+[*Fluid Leaves*](http://reinoudvanlaar.nl/project/leavespattern/) is done by **Reinoud van Laar**, who utilizes Processing to produce variable printing results in different design one at a time. These patterns simulate the movement of tea as it steeps. The Processing libraries he used are Geomerative, ControlP5, Toxiclibs, Mesh.
+
+He used a program in Processing to set the strucutre of the basic forms. Does this "program" exist in Processing or do we have to make one?
+
+![](images/ychen_images/leaves2.gif)
+
+And to create the fluidity/movement, he used 'springs' and 'toxiclibs' in the Processing libraries as well as [a sketch on openprocessing](https://www.openprocessing.org/sketch/197). 
+
+![](images/ychen_images/leaves3.gif)
+
+
+To be very honest, I would be happy and satisfied if I could make something similar to van Laar's work. An aesthetically pleasing pattern design for this midterm project—not too ambitious but still doable 🤔?
+
+In terms of patterns, I want to evolve from making circles/balls into making more complex shapes. Here are some of my initial thoughts:
+
+* Fireworks
+* Brush strokes (monochrome vs. different colors)
+	* Similar to [Junyi Zhou's Starry Night](https://www.openprocessing.org/sketch/577742), but with actual brush storke shapes
+* Movement of paint and brush in Van Gogh’s Starry Night
+
+I really enjoy looking at people’s sketches on openprocessing.org, especially the ones using [the particle system] (https://www.openprocessing.org/browse/#). I am wondering if I can use the particle system in the midterm project. 
+
+Last but not least, I am going to the Armory Show on Saturday and I want to see if I can get any inspiration from there. 
+
+
 
 ## Tuesday, March 5th
 
-### 1. Assignment Challenges
+### Journal 10: Assignment Challenges—Buttons/UI "Game"
 
 My UI "game" works like this: let the circles run for a bit, then when you click on the center square (aka button), the circles would stop running one at a time. The first challenge I had to make the button change to a hightlight color in gray. I thought that I could just use if statement like this...but it didn't work.
 
@@ -37,7 +166,7 @@ I decided to go for the first option because I learned how to do the fading effe
 
 The second challenge was that when I tried to increase the number of circles everytime I click (i.e., total = total + 1), _ArrayIndexOutOfBoundsException_ shows up and stops the game. I tried to change the total number or i's initial value in the for loops, but none of them was working. If I just decrease the number of circles it works just fine.
 
-### 2. Discovery: OpenProcessing.org
+### Journal 9: Discovery—OpenProcessing.org
 
 When I was looking for inspiration for this assignment, I found [openprocessing.org](https://www.openprocessing.org/), which I thought was really cool. A lot of people submit their sketches to the website and others can all take a look at them. I was first inspired by the project named **Frozen Brush** by [Jason Labbe](https://www.openprocessing.org/sketch/413567) who used the particle system in this work. I actually tried to do it but it seems a bit too much for me to take at this moment. Here're some screenshots of his work.
 
@@ -54,7 +183,7 @@ When I was looking for inspiration for this assignment, I found [openprocessing.
 
 ## Tuesday, February 26th
 
-### 1. Assignment Challenges
+### Journal 8: Assignment Challenges—Reproducing Art
 
 This week's assignment is by far the most challenging one 😥...Challenges include:
 
@@ -85,7 +214,7 @@ Colors are random because I haven't gone that far yet...
 ![](images/ychen_images/notsonia.png)
 
 
-### 2. Discovery: thedotisblack on YouTube
+### Journal 7: Discovery—thedotisblack on YouTube
 
 While I was struggling through this assignment, I discovered this YouTube channel named **thedotisblack**, which is an addition to the platform/website [[the dot is black]](https://thedotisblack.com/). It was created by David Mrugala, a German architect, designer and educator, in 2014, and produces generative drawings with Processing!! 
 
@@ -135,7 +264,7 @@ And here's a screenshot from the video showing the drawings that can be made wit
 
 ## Tuesday, February 19th
 
-### 1. Discovery: Enso by teamLab
+### Journal 6: Discovery—Enso by teamLab
 
 "Enso is the Zen practice of drawing a circle with a single brush stroke," as teamLab's website introduces. I came across this artwork as I was browsing the exhibitions by [teamLab](https://www.teamlab.art/about/), which is an interdisplinary group of artists and technologists who work with art, tech, design, and the natural world. This particular artwork [Enso](https://www.teamlab.art/w/enso/) depits the calligraphy in a three-dimensional form in which viewers can experience the space and traces of the brush stroke. Very Zen and cool!
 
@@ -146,7 +275,7 @@ And here's a screenshot from the video showing the drawings that can be made wit
 ![](images/ychen_images/enso2.jpeg)
 
 
-### 2. Assignment Challenges
+### Journal 5: Assignment Challenges—Making a Game
 
 This week I tried to modify my game to make it more complete, but I had two major challenges. I had a hard time putting in a collision detection engine for the balls that are moving. The two objects are sometimes (or most of the time) overlapping. Another challenge is to use the noise() function to make the balls moving more randomly. These two problems might be related?
 
@@ -154,13 +283,13 @@ This week I tried to modify my game to make it more complete, but I had two majo
 
 ## Tuesday, February 12th
 
-### 1. Discovery: Mary Huang's CONTINUUM
+### Journal 4: Discovery—Mary Huang's CONTINUUM
 
 ![](images/ychen_images/huang.jpg)
 
 Working with code and form, Mary Huang used Processing to create ready-to-wear clothing and haute couture pieces. Huang developed the concept of [CONTINUUM] (http://www.rhymeandreasoncreative.com/portfolio/index.php?project=continuum), which uses computational design to create customized clothing based on one’s personal measurements. Processing (or the custom software she developed through Processing—which I am not sure about) allows the user to draw a dress and turn it into a 3D model. I came across Huang’s projects in one of Daniel Shiffman’s introduction to Processing videos and I was interested in the idea of how the project allows individuals to participate in the design process. However, I was surprised that not a lot of people have discussed Huang’s work as well as the combination of technology and fashion.
 
-### 2. New Technique: Moving Patterns
+### Journal 3: New Technique—Moving Patterns
 
 I’ve always wanted to know how to create a moving pattern in which the objects are constantly changing their shapes (mostly in an aesthetically pleasing way). It could be basic geometric forms or common objects that continue to have different forms, rotations, moving directions, etc. I saw the programmed wall art by [Casey Reas] (https://whitney.org/audio-guides/1988?language=english&type=general&night=false&stop=7) at the Whitney Museum of American Art (audio guide #611). Casey Reas et al. also produced [another programmed project] (https://whitney.org/exhibitions/software-structures) similar to the one above.
 
@@ -177,12 +306,12 @@ Here's a cool example of [leaves pattern] (http://reinoudvanlaar.nl/project/leav
 
 ## Tuesday, February 5th
 
-### 1. Why am I taking this course?
+### Journal 2: Inspirations
+
+Most of my inspiration comes from social media, particularly Instagram. I often browse different accounts related to art, digital media, design, etc. I also keep a mobile app called Eyepetizer, which I think is in Chinese only, but it includes some interesting creative videos, mini-documentaries, music videos, commercials, and animation. I recently discovered two websites that offer some creative designs and projects. They are [Ads of the World] (http://adsoftheworld.com) and [Motionographer] (http://motionographer.com).
+
+### Journal 1: Why am I taking this course?
 
 I am taking the Creative Coding course because this would be an important creative skill to have as I am considering doing something related to digital media and marketing after I graduate. I have been wanting to learn to code in my undergraduate school but I did not have a chance to do so. So here I am. I have no experience in coding or programming prior to coming to this course, but I took a graphic design course last year and started to get into video editing this past December. 
 
 By taking this course, I want to gain a basic understanding of what coding does and how it can complement (or maybe construct) the work I do in the future. Although we will be learning Java in most class sessions, I would like to acquire and carry on with the skills of learning different coding languages, which I believe is transferable.
-
-### 2. Inspirations
-
-Most of my inspiration comes from social media, particularly Instagram. I often browse different accounts related to art, digital media, design, etc. I also keep a mobile app called Eyepetizer, which I think is in Chinese only, but it includes some interesting creative videos, mini-documentaries, music videos, commercials, and animation. I recently discovered two websites that offer some creative designs and projects. They are [Ads of the World] (http://adsoftheworld.com) and [Motionographer] (http://motionographer.com).
