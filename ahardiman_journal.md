@@ -1,5 +1,65 @@
 # Berta's Creative Coding Journal
 
+##Midterm Ideas Update (Week 7) Tuesday, March 12th, 2019
+
+I went to the Armory Show this past weekend to get inspired by the arts showcased there. Although I did see some impressive digital art, I was particularly fascinated by this artwork by a creative coder Tim Rodenbroeker. I stumbled upon this concept called ["Programming Posters"](https://vimeo.com/305336392) and I am thinking that this is what I want to do for the midterms. 
+
+![](images/ahardiman_images/tim1.jpg)
+![](images/ahardiman_images/tim2.jpg)
+![](images/ahardiman_images/tim3.jpg)
+
+For the midterms, I decided to make a programming poster inspired by Tim Rodenbroeker creations. I like digital design and I want to explore creating interactive visual designs through code. In order to do this, I need to look at how the artist use code to make interactive images on the digital poster. The artist uses Processing to create the posters and so I'm going to explore how to integrate the interactive aspect to it to my own. In addition to Processing, the artist also uses TouchOSC, which is described as "a simple application for any platform that sends floating-point-values to any Processing-application." I'm not sure how to use this program yet so I need to explore what it adds to the poster. 
+
+Research Plan:
+<br>
+1. Research the code and test it out <br>
+2. Research about TouchOSC and test it out <br>
+3. Reiterate <br>
+
+The artist also has a resource for programming that can be found [here](https://timrodenbroeker.de/resources/)
+
+Below is the code Tim uses for rasterizing an image:
+[blog post](https://timrodenbroeker.de/how-to-rasterize-an-image-with-processing/)
+
+
+```
+color FG = #111111;
+color BG = #f1f1f1;
+PImage img; 
+
+void setup() {
+  size(500, 700); 
+  background(BG);
+  img = loadImage("woman.jpg");
+  img.resize(500, 700);
+}
+
+void draw() {
+  background(BG);
+  fill(FG);
+  noStroke();
+  float ratio = float(height)/float(width);
+  float tilesX = map(mouseX, 0, width, 10, 100);
+  float tilesY = ratio * tilesX;
+  float tileSize = width / tilesX;
+  for (int y = 0; y < img.height; y += tileSize) {
+    for (int x = 0; x < img.width; x += tileSize) {
+      color c = img.get(x, y);
+      float b = map(brightness(c), 0, 255, 1, 0);
+      pushMatrix();
+      translate(x, y);
+      rect(0, 0, b * tileSize, b * tileSize);
+      popMatrix();
+    }
+  }
+}
+```
+
+To take it further:
+
+I also saw an interactive AR poster and tattoo (Tattoo!!?! Can you believe?) from [frog](https://www.instagram.com/frog_design/) design (under the SXSW Story Highlight). If time permitted, I would love to know how to take the digital poster to the next level. 
+
+
 ## Midterm Ideas (Week 7) Friday, March 8th, 2019
 For the midterms, I'm thinking of making a regenerative art that corresponds to music. I was looking at @artxcode.io for inspiration and I'm definitely most intrigued by coders who are able to create art from code. I also always associate creative coding with the background of concerts. What I aim to do is recreating a concert experience. 
 
@@ -27,6 +87,12 @@ Next week, I have a workshop on the basics of physical computing with Arduino. I
 Last Thursday I went to see the TA for coding help. I didn't understand how to implement the array function for my game and he introduced me to class. So I started studying and practicing about class on the weekend and began my 4th assignment. 
 
 I'm trying to make a grid with a button in the middle. Everytime the user presses the button either the grid increases or decreases. I want it to be random. I started using class for this and now I'm stuck on adding more than 2 objects in the program. 
+
+## Saturday March 2nd, 2019 (Week 6)
+
+Yesterday, something interesting happened. I played the DDR (Dance Dance Revolution) for the first time since I was a 13 years old. What was interesting to me however, was that I immediately thought of how the creator uses code to organize the game. When the arrows reach a certain point, it disappears and the score increased based on the accuracy of your steps. 
+
+Before this class, I for sure, wouldn't think of a game this way so this was a huge revelation for me. Needless to say, my appreciation for game designers grew immensely.
 
 ## Tuesday February 26th, 2019 (Week 5)
 
