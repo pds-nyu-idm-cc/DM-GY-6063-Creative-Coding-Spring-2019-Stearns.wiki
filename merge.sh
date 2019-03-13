@@ -3,7 +3,7 @@
 echo "[*] Switching to master, fetching changes."
 
 git checkout master
-git pull
+git pull origin master
 
 echo "[*] Checking out branches and merging any changes."
 
@@ -15,16 +15,16 @@ for i in $(git branch | grep -v 'master'); do
 		exit $?
 	fi
 	
-	git pull
+	git pull origin $i
 	git checkout master
 	git merge $i
-	git push
+	git push origin master
 done	
 
-echo "[*] Pushing new changes."
+echo "[*] Publishing new changes."
 
 git add -A
 git commit -am "updates $DATE"
-git push
+git push origin master
 
 exit 0
