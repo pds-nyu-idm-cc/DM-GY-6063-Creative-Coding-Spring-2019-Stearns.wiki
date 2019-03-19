@@ -1,6 +1,40 @@
 # Phillip's Creative Coding Journal
 
-## Sunday March 
+## Friday March 16th
+
+### Hack the Box
+
+## Thursday March 14th
+
+### Ethical Hacking II: Network Discovery
+
+This was the final installment of a 4-module ethical hacking workshop series I led at Pioneer Works for folks with non-technical backgrounds. The topic of network discovery has to do with understanding what networks consist of, how they're put together, and how to discover what devices are connected and how their communication is managed.
+
+I became curious about the subject following Edward Snowden's disclosure of NSA spying operations. The idea that someone could "tap" into my web browsing activity was something I was vaguely aware of, but unable to fully grasp up until that point. I was an internet user, but more or less ignorant of how this worked on a technical level.
+
+Without knowing exactly how one could intercept internet traffic or what it looked like, what information could be obtained by it, I was in complete darkness as to how to prevent or detect it. I simply lacked the tools and the drive to clear the technical hurdles to gain deeper insight.
+
+This changed in the wake of the 2016 presidential race, when I started focusing my attention on the weaponization of internet technologies. In the process started from the bottom up. Learning networking by learning the tools that allow network administrators to gain visibility into their networks. These are widely available, many for free, allowing anyone with the slightest curiosity to explore and learn.
+
+Some of those tools are:
+
+* `tcpdump` - a packet capture tool that comes loaded on most operating systems
+* `ping` - a call and response tool used for troubleshooting network connections
+* `arp` - a tool for examining and editing Address Resolution Protocol or ARP tables
+* `nmap` - Network Mapper, an industry standard tool used to, well, map networks, amongst other things
+* `wireshark` - An industry standard packet capture and analysis tool.
+
+For this workshop I setup a lab to test these tools, consisting of:
+
+* An isolated wireless network
+* A machine hosting a half dozen Virtual Machines for scanning practice
+* Two ways to setup a Kali Linux system for performing scans and network auditing.
+
+A major shift in perspective that I hope to impart on the participants, is the idea that all of us are system administrators. Even if we don't have a WiFi router in our homes, or a laptop, our cellphones are networked devices. They contain sensitive data and need to be secured. The ability to control who has access to data and processes—the flow of information through a device or system—is the primary role of the sys admin.
+
+For those of us with our own home networks, this workshop provided a few tools and techniques for seeing what devices are on a network, what services they're running, and some techniques for identifying suspicious activity.
+
+## Sunday March 10th
 
 ### Automating File Transfers Between Raspberry Pis
 
@@ -30,15 +64,15 @@ So far the work has involved:
 * Writing a [bash](https://www.gnu.org/software/bash/) script that automatically downloads files from a connected device.
 
 
-## Thursday March
+## Thursday March 7th
 
 ### Ethical Hacking II: WiFi Attacks
 
 ![](images/pstearns/wifi-router.jpg)
 
-The last of my workshops at Pioneer Works started today, [Ethical Hacking II session 1: WiFi Attacks](https://github.com/phillipdavidstearns/Ethical-Hacking). There were 6 students from the previous classes in attendance, plus one newcomer who unfortunately didn't have prior experience with Linux and was unable to follow along.
+The last of my workshops at Pioneer Works started today, [Ethical Hacking II session 1: WiFi Attacks](https://github.com/phillipdavidstearns/Ethical-Hacking).
 
-Some of the attacks we covered included the WPS brute force and pixie dust attacks and offline brute force dictionary attacks against WPA and WPA2 security protocols. Most importantly, we discussed way in which these attacks can be defended against by changing router settings or by setting up secure passwords. 
+The attacks we covered included WPS brute force and pixie dust attacks as well as offline brute force dictionary attacks against WPA and WPA2 security protocols. Most importantly, we discussed way in which these attacks can be defended against by changing router settings or by setting up secure passwords. 
 
 In the case of WPS, if you can't disable to settings, and your device is vulnerable to either the pixie dust or brute force attacks, then you should probably consider upgrading your router. The WPA attacks we looked at involved brute forcing passwords offline, but this can be rendered pretty ineffective if you have good password habits.
 
@@ -48,7 +82,7 @@ I visited the [Lower East Side Ecology Center](https://www.lesecologycenter.org)
 
 Students who were first to pwning one of the routers in class got to take them home!
 
-## Sunday March 3th
+## Sunday March 3rd
 
 ### Creative Coding II - Pixel Sorting and Datamoshing
 
@@ -86,7 +120,7 @@ A snag that we ran into had to do with hardware compatibility issues on new MacB
 
 Looks like the second session is going to happen. I'm going to head down to the Lower Eastside ecology center to see if I can pickup any crackable WiFi routers ;)
 
-## Saturday February, 23rd
+## Saturday February 23rd
 
 This weekend I'm teaching a two-day intensive workshop on creative coding at [Pioneer Works](https://pioneerworks.org). I've posted those resources on my personal GitHub:
 
@@ -111,7 +145,7 @@ This was a quick crack and the problem, so the code can still be refined, as wel
 1. The colors in Bridget's work skew blue. Meaning I'd have to find a way to weight my random color selection to pick more blue hues.
 2. There's also a different statistical relationship between the colors are they appear than a simple random number generator can produce. Doing a brake down of each parallelogram, it's color, location on the screen and the colors of its neighbors might help me understand if there is an underlying pattern or whether the distribution of colors follows a "shape" that can be modelled with some other stochastic method.
 
-## Friday February, 22nd
+## Friday February 22nd
 
 I've been asked to help a creative studio generate ideas for a VR escape room experience based around the theme of cyber security.
 
@@ -131,7 +165,7 @@ Some themes we are considering exploring are:
 * Hijacked Autonomous Vehicle (in Space?)
 * Nuclear Meltdown
 
-## Monday February, 18th
+## Monday February 18th
 
 ![](images/pstearns/leak.png)
 
@@ -157,7 +191,7 @@ An easy task, would be to do basic statistical analysis and create a force direc
 
 [Spam Poetry](https://en.wikipedia.org/wiki/Spam_poetry) anyone?
 
-## Saturday February, 16th
+## Saturday February 16th
 
 ### Lock Picking @ NYC Resistor
 
@@ -177,7 +211,7 @@ Picking a lock is like security hacking in many ways. There's that rush of align
 
 Locks, like computers are all around us. We use them without a giving second thought to how they work. When I first started learning about what was between me and the Internet, a whole new world opened up. I can't look at a WiFi access point or locks in quite the same way again.
 
-## Tuesday February, 12th
+## Tuesday February 12th
 
 Today I went through GitHub hell...
 
