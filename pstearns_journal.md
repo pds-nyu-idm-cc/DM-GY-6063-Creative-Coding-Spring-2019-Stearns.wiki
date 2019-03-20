@@ -1,8 +1,56 @@
 # Phillip's Creative Coding Journal
 
-## Friday March 16th
+## Wednesday March 20th
 
-### Hack the Box
+### Image and PVectors
+
+I've begun exploring different approaches to generate force vectors based on images and pixel data.
+
+One of the biggest challenges in creative coding is figuring out how to make interesting and meaningful connections between abstract coding concepts and emotions or ideas. Sometimes you have a clear goal in mind with a very well defined path to executing and little opportunity to deviate from that path. Other times, your goals may be open ended and oriented to finding the expressive properties of a system.
+
+When you're building a system from scratch, as we are doing in this class, it's easy to get overwhelmed by the multitude of possibilities that we freeze. It's also easy to get stuck, not knowing how to proceed once you've reach a certain point. One way to overcome these stumbling blocks is to focus on only one possible way forward at a time.
+
+For a while now, I've been playing force driven particle systems and coupling them to other processes I use in my practice, such as pixel sorting or datamoshing. Once a particle system is coupled to an effect, it can become challenging to rethink how these particles are directed to move. There are a few options available:
+
+* Gravitational Attraction
+* Magnetic Fields
+* Flocking
+
+Flocking was my first introduction to complex force directed movement. Prior to this, I was working with gravitation and mass-spring systems. When dealing with datamoshing, the use of vectors based movement to spread pixels like a fluid, there were a few techniques I had left unexplored:
+
+* Creating a non-uniform force field from Image Brightness
+* Creating a non-uniform force field from Image Hue
+* Mapping to Optical Flow data
+
+I've recently made some progress on creating a non-uniform force field from image brightness. The concept behind translating image brightness into a force vector has to to with treating the brightness as a `z` coordinate perpendicular to the `x` and `y` pixel coordinates.
+
+![](images/pstearns/triangulation.png)
+
+At any given location on the image, three nearby points form a triangle. The plane containing these points approximates the slope of the image brightness at that location. The amount of force in the direction of that slope is a projection its normal vector onto x, y space.
+
+We can use this force to guide objects to appear to move from brighter regions of an image to darker ones. In the case of the example I've put together ([noiseNormalMoverInMotion.pde](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk08/examples/overBreak/noiseNormalMoverInMotion/noiseNormalMoverInMotion.pde)), the greyscale image is generated with the `noise()` function. It uses perlin noise to create a random, non-uniform output in up to three dimensions. After specifying x and y inputs, changing the z input to continuously will alter the shape of the non-uniform force field.
+
+![](images/pstearns/topo.png)
+
+The next steps are to use a still image to provide the force field, swap that out with web camera input, and then add image controls for brightness and contrast.
+
+## Saturday March 17th
+
+### Hack the Box @ Hack Manhattan
+
+Today I hacked my first box on [Hack the Box](https://hackthebox.eu) with a crew of folks at the hacker/maker space, [Hack Manhattan](https://hackmanhattan.com/).
+
+Hack the Box is a safe place to learn and test out security hacking skills. There are servers setup with different virtual machines that members can log into over a VPN and try to gain access to. The boxes various challenges, most of which are based on real-world situations.
+
+The goal of each challenge is to get both user and root level access on a box. This is done by using various techniques that cover a range of different skill sets and knowledge sets. Points are awarded to hackers based on the level of access gained and the level of difficulty on the box.
+
+My first box was, netmon, a machine that was running an out of date and vulnerable version of a network monitoring service. The process of gaining access starts with enumerating the different services available on the box. Some have open ports for services like web-portals, FTP access, SSH access, or other services that can provide clues or access to the box.
+
+It was a huge learning experience, and it definitely helped to be working in the presence of a few more experienced hackers, folks who are professionals in IT and security for major international banks.
+
+No, hackers are not evil by nature. See this definition from the [Jargon File](http://www.catb.org/~esr/jargon/html/H/hacker.html).
+
+
 
 ## Thursday March 14th
 
