@@ -1,4 +1,7 @@
 # Wen Yu's Creative Coding Journal
+## Saturday March, 9th
+Today, I tried to rethink about my project. Because I have found a project related to my idea. However, this project is about music visualization.
+
 ## Friday March, 8th
 After some days thinking, I get some ideas about my midterm project.
 ### Project Concept

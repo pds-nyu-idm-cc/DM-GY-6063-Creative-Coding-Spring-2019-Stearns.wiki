@@ -1,6 +1,136 @@
 # Phillip's Creative Coding Journal
 
-## Sunday March 3th
+## Wednesday March 20th
+
+### Image and PVectors
+
+I've begun exploring different approaches to generate force vectors based on images and pixel data.
+
+One of the biggest challenges in creative coding is figuring out how to make interesting and meaningful connections between abstract coding concepts and emotions or ideas. Sometimes you have a clear goal in mind with a very well defined path to executing and little opportunity to deviate from that path. Other times, your goals may be open ended and oriented to finding the expressive properties of a system.
+
+When you're building a system from scratch, as we are doing in this class, it's easy to get overwhelmed by the multitude of possibilities that we freeze. It's also easy to get stuck, not knowing how to proceed once you've reach a certain point. One way to overcome these stumbling blocks is to focus on only one possible way forward at a time.
+
+For a while now, I've been playing force driven particle systems and coupling them to other processes I use in my practice, such as pixel sorting or datamoshing. Once a particle system is coupled to an effect, it can become challenging to rethink how these particles are directed to move. There are a few options available:
+
+* Gravitational Attraction
+* Magnetic Fields
+* Flocking
+
+Flocking was my first introduction to complex force directed movement. Prior to this, I was working with gravitation and mass-spring systems. When dealing with datamoshing, the use of vectors based movement to spread pixels like a fluid, there were a few techniques I had left unexplored:
+
+* Creating a non-uniform force field from Image Brightness
+* Creating a non-uniform force field from Image Hue
+* Mapping to Optical Flow data
+
+I've recently made some progress on creating a non-uniform force field from image brightness. The concept behind translating image brightness into a force vector has to to with treating the brightness as a `z` coordinate perpendicular to the `x` and `y` pixel coordinates.
+
+![](images/pstearns/triangulation.png)
+
+At any given location on the image, three nearby points form a triangle. The plane containing these points approximates the slope of the image brightness at that location. The amount of force in the direction of that slope is a projection its normal vector onto x, y space.
+
+We can use this force to guide objects to appear to move from brighter regions of an image to darker ones. In the case of the example I've put together ([noiseNormalMoverInMotion.pde](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk08/examples/overBreak/noiseNormalMoverInMotion/noiseNormalMoverInMotion.pde)), the greyscale image is generated with the `noise()` function. It uses perlin noise to create a random, non-uniform output in up to three dimensions. After specifying x and y inputs, changing the z input to continuously will alter the shape of the non-uniform force field.
+
+![](images/pstearns/topo.png)
+
+The next steps are to use a still image to provide the force field, swap that out with web camera input, and then add image controls for brightness and contrast.
+
+## Saturday March 17th
+
+### Hack the Box @ Hack Manhattan
+
+Today I hacked my first box on [Hack the Box](https://hackthebox.eu) with a crew of folks at the hacker/maker space, [Hack Manhattan](https://hackmanhattan.com/).
+
+Hack the Box is a safe place to learn and test out security hacking skills. There are servers setup with different virtual machines that members can log into over a VPN and try to gain access to. The boxes various challenges, most of which are based on real-world situations.
+
+The goal of each challenge is to get both user and root level access on a box. This is done by using various techniques that cover a range of different skill sets and knowledge sets. Points are awarded to hackers based on the level of access gained and the level of difficulty on the box.
+
+My first box was, netmon, a machine that was running an out of date and vulnerable version of a network monitoring service. The process of gaining access starts with enumerating the different services available on the box. Some have open ports for services like web-portals, FTP access, SSH access, or other services that can provide clues or access to the box.
+
+It was a huge learning experience, and it definitely helped to be working in the presence of a few more experienced hackers, folks who are professionals in IT and security for major international banks.
+
+No, hackers are not evil by nature. See this definition from the [Jargon File](http://www.catb.org/~esr/jargon/html/H/hacker.html).
+
+
+
+## Thursday March 14th
+
+### Ethical Hacking II: Network Discovery
+
+This was the final installment of a 4-module ethical hacking workshop series I led at Pioneer Works for folks with non-technical backgrounds. The topic of network discovery has to do with understanding what networks consist of, how they're put together, and how to discover what devices are connected and how their communication is managed.
+
+I became curious about the subject following Edward Snowden's disclosure of NSA spying operations. The idea that someone could "tap" into my web browsing activity was something I was vaguely aware of, but unable to fully grasp up until that point. I was an internet user, but more or less ignorant of how this worked on a technical level.
+
+Without knowing exactly how one could intercept internet traffic or what it looked like, what information could be obtained by it, I was in complete darkness as to how to prevent or detect it. I simply lacked the tools and the drive to clear the technical hurdles to gain deeper insight.
+
+This changed in the wake of the 2016 presidential race, when I started focusing my attention on the weaponization of internet technologies. In the process started from the bottom up. Learning networking by learning the tools that allow network administrators to gain visibility into their networks. These are widely available, many for free, allowing anyone with the slightest curiosity to explore and learn.
+
+Some of those tools are:
+
+* `tcpdump` - a packet capture tool that comes loaded on most operating systems
+* `ping` - a call and response tool used for troubleshooting network connections
+* `arp` - a tool for examining and editing Address Resolution Protocol or ARP tables
+* `nmap` - Network Mapper, an industry standard tool used to, well, map networks, amongst other things
+* `wireshark` - An industry standard packet capture and analysis tool.
+
+For this workshop I setup a lab to test these tools, consisting of:
+
+* An isolated wireless network
+* A machine hosting a half dozen Virtual Machines for scanning practice
+* Two ways to setup a Kali Linux system for performing scans and network auditing.
+
+A major shift in perspective that I hope to impart on the participants, is the idea that all of us are system administrators. Even if we don't have a WiFi router in our homes, or a laptop, our cellphones are networked devices. They contain sensitive data and need to be secured. The ability to control who has access to data and processes—the flow of information through a device or system—is the primary role of the sys admin.
+
+For those of us with our own home networks, this workshop provided a few tools and techniques for seeing what devices are on a network, what services they're running, and some techniques for identifying suspicious activity.
+
+## Sunday March 10th
+
+### Automating File Transfers Between Raspberry Pis
+
+![](images/pstearns/forever.jpg)
+
+I was put in touch with artist duo [Eva and Franco Mattes](http://0100101110101101.org/) about a project they're working on in which files, personal images of theirs, need to be passed through an ethernet cable, back and forth, forever. 
+
+>Hey,
+>
+>we're working on a new thing and we need some tech help, we can pay a fee for the time, maybe you can do it or you know someone who could? It'd have to be here in NY so we can meet you/him/her…
+>
+>in a nutshell: setting up 1 or 2 small computers (raspberry pi?), offline, so that they exchange data (stored locally, inside the computer) between each other, through ethernet cables, back and forth, forever,
+is this something you could do? other people?
+>
+>pls lemme know,
+>thanks so much!
+
+I'm a fan of their work and just so happened top have worked recently with Raspberry Pis, using them in the USM project to run a networked interface implemented with Processing, so I reached out.
+
+I can't share too much about the details of my work on the project, but if you'd like to see the code I'm writing, I can show you in person before class.
+
+So far the work has involved:
+
+* Setting up two RPis with a stripped down version of [Raspbian](https://www.raspberrypi.org/downloads/raspbian/).
+* Configuring the devices to use permanent IP addresses over an ethernet connection.
+* Setting up [ssh](https://www.ssh.com/) keys to allow for automated passwordless remote login and secure ftp.
+* Writing a [bash](https://www.gnu.org/software/bash/) script that automatically downloads files from a connected device.
+
+
+## Thursday March 7th
+
+### Ethical Hacking II: WiFi Attacks
+
+![](images/pstearns/wifi-router.jpg)
+
+The last of my workshops at Pioneer Works started today, [Ethical Hacking II session 1: WiFi Attacks](https://github.com/phillipdavidstearns/Ethical-Hacking).
+
+The attacks we covered included WPS brute force and pixie dust attacks as well as offline brute force dictionary attacks against WPA and WPA2 security protocols. Most importantly, we discussed way in which these attacks can be defended against by changing router settings or by setting up secure passwords. 
+
+In the case of WPS, if you can't disable to settings, and your device is vulnerable to either the pixie dust or brute force attacks, then you should probably consider upgrading your router. The WPA attacks we looked at involved brute forcing passwords offline, but this can be rendered pretty ineffective if you have good password habits.
+
+Check whether any of your passwords have been exposed by entering your email address at [haveibeenpwned.com](https://haveibeenpwned.com/). There's even a feature to [test your passwords](https://haveibeenpwned.com/Passwords). I know... aren't you just giving away your password? Well, shouldn't you be changing them and using a [password manager](https://www.techopedia.com/definition/31435/password-manager) to maintain them?
+
+I visited the [Lower East Side Ecology Center](https://www.lesecologycenter.org)'s [Gowanus Reuse Store](https://www.lesecologycenter.org/programs/ewaste/reuse-store/) to do some shopping for old routers. I was able to get loads of different routers, some more vulnerable than others, for $5 each!
+
+Students who were first to pwning one of the routers in class got to take them home!
+
+## Sunday March 3rd
 
 ### Creative Coding II - Pixel Sorting and Datamoshing
 
@@ -38,7 +168,7 @@ A snag that we ran into had to do with hardware compatibility issues on new MacB
 
 Looks like the second session is going to happen. I'm going to head down to the Lower Eastside ecology center to see if I can pickup any crackable WiFi routers ;)
 
-## Saturday February, 23rd
+## Saturday February 23rd
 
 This weekend I'm teaching a two-day intensive workshop on creative coding at [Pioneer Works](https://pioneerworks.org). I've posted those resources on my personal GitHub:
 
@@ -63,7 +193,7 @@ This was a quick crack and the problem, so the code can still be refined, as wel
 1. The colors in Bridget's work skew blue. Meaning I'd have to find a way to weight my random color selection to pick more blue hues.
 2. There's also a different statistical relationship between the colors are they appear than a simple random number generator can produce. Doing a brake down of each parallelogram, it's color, location on the screen and the colors of its neighbors might help me understand if there is an underlying pattern or whether the distribution of colors follows a "shape" that can be modelled with some other stochastic method.
 
-## Friday February, 22nd
+## Friday February 22nd
 
 I've been asked to help a creative studio generate ideas for a VR escape room experience based around the theme of cyber security.
 
@@ -83,7 +213,7 @@ Some themes we are considering exploring are:
 * Hijacked Autonomous Vehicle (in Space?)
 * Nuclear Meltdown
 
-## Monday February, 18th
+## Monday February 18th
 
 ![](images/pstearns/leak.png)
 
@@ -109,7 +239,7 @@ An easy task, would be to do basic statistical analysis and create a force direc
 
 [Spam Poetry](https://en.wikipedia.org/wiki/Spam_poetry) anyone?
 
-## Saturday February, 16th
+## Saturday February 16th
 
 ### Lock Picking @ NYC Resistor
 
@@ -129,7 +259,7 @@ Picking a lock is like security hacking in many ways. There's that rush of align
 
 Locks, like computers are all around us. We use them without a giving second thought to how they work. When I first started learning about what was between me and the Internet, a whole new world opened up. I can't look at a WiFi access point or locks in quite the same way again.
 
-## Tuesday February, 12th
+## Tuesday February 12th
 
 Today I went through GitHub hell...
 

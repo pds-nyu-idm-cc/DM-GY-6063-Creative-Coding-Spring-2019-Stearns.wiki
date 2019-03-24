@@ -1,5 +1,51 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, March 12, 2019
+### Journal 12: Midterm Update-Face Detection
+
+So, I found Daniel Shiffman’s workshop class six years ago at ITP on [Face Detection](https://github.com/JudeXSYD/Face-It). 
+
+I am not sure if the techniques mentioned are still up to date, but it’s a good start for my research on how to use Processing to make an AR animated sticker.
+
+The course materials led me to the OpenCV library: [https://github.com/atduskgreg/opencv-processing](https://github.com/atduskgreg/opencv-processing)
+
+OpenCV for Processing is based on OpenCV's official Java bindings. It attempts to provide convenient wrappers for common OpenCV functions that are friendly to beginners and feel familiar to the Processing environment.
+
+Some [examples](https://github.com/atduskgreg/opencv-processing/tree/master/examples ) that are extremely helpful:
+
+* LiveCamTest
+Access a live camera and do image processing on the result, specifically face detection.
+[Code](https://github.com/atduskgreg/opencv-processing/blob/master/examples/LiveCamTest/LiveCamTest.pde)
+
+* FaceDetection
+Detect faces in images.
+[Code](https://github.com/atduskgreg/opencv-processing/blob/master/examples/FaceDetection/FaceDetection.pde) 
+
+* DilationAndErosion
+Thin (erode) and expand (dilate) an image in order to close holes. These are known as "morphological" operations.
+Code: https://github.com/atduskgreg/opencv-processing/blob/master/examples/DilationAndErosion/DilationAndErosion.pde
+
+* Detect Face in Live Video
+[Code](https://github.com/shiffman/Face-It/blob/master/OpenCV/LiveFaceDetect/LiveFaceDetect.pde)
+
+These help me a lot on the first try of facial detection in Processing.
+
+## Monday, March 11, 2019
+### Journal 11: Midterm update-What we learned so far
+
+I want to make an animated filter in Processing that can be applied on an AR environment. First of all, how to make the animation?
+
+So far I learned there are two ways to do so. First, I import some animated gif into the program. Second, I transform the images with function or Translation & Rotation. Or, a combination of both.
+
+I think a better way to make something for midterm is utilize everything we learned until now.
+
+So I will probably try a stastic portrait image first to use as a background picture for the prototype.
+
+It means that I won't be spending a lot of time on learning new things that we haven't covered in this class so far.
+
+I think this is very important so that I can new shifting my main focus to how to utilize the examples and homeworks that I have did before.
+
+
 ## Friday, March 8, 2019
 ### 1-Page Description about Midterm Project
 

@@ -1,7 +1,23 @@
 # James's Creative Coding Journal
 
+
+## March 12th
+
+### Found an old Netscape digital art
+[Olia Lialina - My Boyfriend Came Back from the War (1996)](https://anthology.rhizome.org/my-boyfriend-came-back-from-the-war)
+
+Apparently, Lialina is using HTML when she coded this in 1996.
+What will it be if Lialina is doing it today? Using processing or javaScript?
+
+### Mid-Term Project Update
+It is still on an ideation stage, but especially after reading Phillip's comment, I decide to alter my direction slightly. 
+
+The culture of tipping isn't really suitable for a point-of-sale machine to explore. Tipping is only one of the steps people encounter when they are operating a point-of-sale machine. Therefore, I am shifting my focus on the mechanism of the machine and the frustrations that people encounter when they operate it.
+
+I am currently sketching out the concept and seeking inspiration from the process. It really does not have to be a POS machine; I think a shopping portal would be more appropriate for this digital era in which we live.
+
 ## March 10th
-## Mid-Term Project Ideas
+### Mid-Term Project Ideas
 
 As I mentioned in class, I am intended to make a point-of-sale machine, inspired by my recent encounter with people from software companies such as the _Menusifu_ and _Square_. 
 

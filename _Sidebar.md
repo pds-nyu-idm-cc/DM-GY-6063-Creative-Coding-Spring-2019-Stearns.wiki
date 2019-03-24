@@ -5,6 +5,7 @@
 
 ## Student Journals
 
+[Jason Charles](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/Jason's-Journal)
 
 [Iris Chen](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/wiki/ychen_journal)
 
