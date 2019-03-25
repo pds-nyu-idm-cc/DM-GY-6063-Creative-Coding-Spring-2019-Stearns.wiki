@@ -31,7 +31,7 @@ Progress so far not great:
 - Additionally, when the `if` statement resets, the lines appear overlapped to each other in the center of the screen, assuming they're getting `y = 0`, not entirely sure why.
 
 
-![](/Users/Diego/Workspace/nyu/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/dpinna_images/three_lines.png)
+![](images/dpinna_images/three_lines.png)
 
 
 
