@@ -36,8 +36,9 @@ Joe, or Joe's brother, left an old hard drive of their's in a publicly accessibl
 
 What was on Joe's drive? Thankfully not anything beyond 2012, but still, there was a lot that Joe left exposed by not properly erasing his drives before disposing of them. Yes, I looked. Being naturally curious, I poked around, but I wasn't looking for nudie photos (I didn't find any. Joe is a respectful gentleman). I was after information that a.) would allow someone to steal Joe's identity, b.) information that would give a motivated individual access to Joe's passwords at other places, like work.
 
-Here are two keys items I want to focus on:
+Here are some keys items I want to focus on:
 
+* Scans of IDs: Passport, Driver's License...
 * Tax Forms
 * Apple Keychain
 
