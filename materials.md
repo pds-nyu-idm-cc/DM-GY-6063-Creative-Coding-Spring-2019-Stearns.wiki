@@ -1,5 +1,11 @@
 # Notes, Examples, Assignments
 
+## WK 08
+
+* [Notes](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk08/notes-wk-08.md)
+* [Examples](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/tree/master/wk08/examples)
+* [Homework](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk08/HomeWork-WK08.md)
+
 ## WK 07
 
 * [Notes](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk07/notes-wk-07.md)
