@@ -25,7 +25,7 @@ Hack the Box has a policy about not publishing hints or specifics about the boxe
 
 ### This is Joe...
 
-![](images/ptearns/joe.png)<br>
+![Insert Picture of Joe Here](images/ptearns/joe.png)<br>
 Name changed to protect identity.
 
 Joe, or Joe's brother, left an old hard drive of their's in a publicly accessible e-waste recycling deposit. This wouldn't be a problem if the drive had been properly erased before being disposed of.
@@ -130,7 +130,17 @@ This kind of work is very process oriented. First there is a question of whether
 
 ### Exploration: Tests
 
-![](images/pstearns/)
+![](images/pstearns/test_01.GIF)<br>
+This is the initial test mapping brightness to a topology and using that to roll balls to dark areas.
+
+![](images/pstearns/points.png)<br>
+Let's remove the image and see whether we can make out my face.
+
+![](images/pstearns/networks.png)<br>
+Drawing lines between points that are close, but not too close.
+
+![](images/pstearns/edges.png)<br>
+This didn't work out too well. Was using convolution to create dark edges, but points get stuck in the noise.
 
 
 
