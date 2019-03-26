@@ -1,3 +1,17 @@
+
+## Progress 3/25
+
+Since my brushes were first created in illustrator I am having trouble changing the colors. I went to Che-Yu to see if he can help me find a solution. We were using the load and update pixels but when it changed the color it still had black in it. I think I'm going to get have to make a library up top with different colors and link them to different keys. I still want to make some ink splatter key. I think I'll use the same logic I used for the Jackson Pollock Machine and just adjust the size and color of the dots. 
+
+![](images/nimeth_images/picture1.jpg)
+
+
+## Getting the brush styles right 3/21
+
+Over spring break I was testing out different brush styles. At first, I thought all of the brushes looked the same but then I started to change the height and widths. That's when I started to see the different styles more clearly. I also figure out how to make the screen full size and created a key to "erase" the drawing by pressing 'e'. I wasn't sure how to figure out the key for delete but I'm still looking into it! This is the progress that I made so far.
+
+![](images/nimeth_images/pricture2.jpg)
+
 ## Progress 3/12
 
 Yesterday I went to see Che-Yu Wu (our TA) and we talked through how to start to program the different brushes. In the examples that we went through we used the moused pressed function to make the start drawing different line and he taught me if-else statements to change to different brushes. I'm trying to take what we talked about yesterday and apply svg images to create a variety of brush strokes. 
