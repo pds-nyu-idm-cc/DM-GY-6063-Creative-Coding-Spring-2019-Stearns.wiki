@@ -1,3 +1,26 @@
+# **March 25, 2019**
+Science Fair Demo-Day
+
+I received some really good feedback at the Science Fair Demo-Day for the paper prototype that I've developed.
+Here are some of the highlights of the insights collected:
+*FEELING is important
+*Bright colors should be associated and aligned to learning goals
+
+*She would’ve love to interact and try for herself
+*Explore on her own and see where she can go
+*Test the sound! 
+*It’s going to be an important ASPECT→ SOUND EFFECTS
+*POWER UP→ What is the level up like?
+
+*What are the different modes of PLAY?
+*Academic Skill Building
+*Play and explore artistic creations
+*Multiple player game→ 
+*Where are my friends? What are they doing?
+*Where are they hanging out?
+*Can we work together to achieve certain goals?
+
+
 # **March 15, 2019**
 Today is our first day of the Startup Bootcamp here at NYU. These workshops are designed for NYU startup teams to learn how to test the value of their ideas with their customers and partners. Currently, I'm testing my thesis, which is a game mechanic to develop literacy skills within a narrative-based learning platform.
 
