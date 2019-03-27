@@ -1,5 +1,177 @@
 # Iris Chen's Creative Coding Journal
 
+## Wednesday, March 27th
+
+### Journal 18: Midterm Update - mini milestone
+
+So...I was really struggling with the arrays since my codes wouldn't show the multiple particles I was imagining. I felt like I didn't fully understand how arrays work so I went back to Daniel's videos ([arrays](https://www.youtube.com/watch?v=NptnmWvkbTw&list=PLRqwX-V7Uu6bO9RKxHObluh-aPgrrvb4a) & [class](https://www.youtube.com/watch?v=XwfOVFelLoo)). 
+
+I started with just 2 objects and followed along with Daniel's example. I was finally (finally) able to make them appear. See here:
+
+```
+int total = 2;
+int noiseScale = 800;
+float radius = 5;
+Particle p;
+
+Particle [] allparticles = new Particle[total];
+
+void setup() {
+  size (500, 500);
+  background (0);
+  frameRate(500);
+
+  allparticles[0] = new Particle();
+  allparticles[1] = new Particle();
+}
+
+void draw() {
+  allparticles[0].move();
+  allparticles[0].touchedEdge();
+  allparticles[0].display();
+
+  allparticles[1].move();
+  allparticles[1].touchedEdge();
+  allparticles[1].display();
+}
+
+class Particle {
+  PVector position;
+  PVector velocity;
+  PVector direction;
+  PVector acceleration;
+  float speed = 0.5;
+
+  Particle () {
+    float x = random(width);
+    float y = random(height);
+
+    acceleration = new PVector(0, 0);
+    velocity = new PVector (0, 0);
+    direction = new PVector(0, 0);
+    position = new PVector (x, y);
+  }
+
+  void move() {
+    float angle = noise(position.x/noiseScale, position.y/noiseScale)*noiseScale;
+    direction.x = cos(angle);
+    direction.y = sin(angle);
+    velocity = direction.copy();
+    velocity.mult(speed);
+    position.add(velocity);
+  }
+
+  void touchedEdge () {
+    if (position.x > width || position.x <0 || position.y > height || position.y <0) {
+      position.x = random (5, width);
+      position.y = random (5, height);
+    }
+  }
+
+  void display() {
+    noStroke();
+    smooth();
+    fill(255);
+    ellipse(position.x, position.y, radius, radius);
+  }
+}
+
+```
+
+And then I started adding for loops so I could have more particles...and it worked!! See here:
+
+```
+int total = 20;
+int noiseScale = 800;
+float radius;
+//Particle p;
+
+Particle [] allparticles = new Particle[total];
+
+void setup() {
+  size (500, 500);
+  background (0);
+  frameRate(500); //to speed up the movement
+
+  //for the size of the moving particle
+  for (int a = 0; a < total; a++) {
+    radius = map (a, 0, total, 1, 2);
+  }
+
+  //setting up multiple particles
+  for (int i=0; i <total; i++) {
+    allparticles[i] = new Particle();
+  }
+}
+
+void draw() {
+
+  allparticles[0].move();
+  allparticles[0].display();
+  allparticles[0].touchedEdge();
+
+  //allparticles[1].move();
+  //allparticles[1].display();
+  //allparticles[1].touchedEdge();
+  //background (0);
+}
+
+class Particle {
+  PVector position;
+  PVector velocity;
+  PVector direction;
+  PVector acceleration;
+  float speed = 0.5;
+
+  Particle () {
+    float x = random(width);
+    float y = random(height);
+
+    acceleration = new PVector(0, 0);
+    velocity = new PVector (0, 0);
+    direction = new PVector(0, 0);
+    position = new PVector (x, y);
+  }
+
+  void move() {
+    float angle = noise(position.x/noiseScale, position.y/noiseScale)*noiseScale;
+    direction.x = cos(angle);
+    direction.y = sin(angle);
+    velocity = direction.copy();
+    velocity.mult(speed);
+    position.add(velocity);
+  }
+
+  void touchedEdge () {
+    if (position.x > width || position.x <0 || position.y > height || position.y <0) {
+      position.x = random (10, width);
+      position.y = random (10, height);
+    }
+  }
+
+  void display() {
+    noStroke();
+    smooth();
+    fill(255);
+
+    ellipse(position.x, position.y, radius, radius);
+  }
+}
+
+```
+Here's the screenshot of the result:
+
+![](images/ychen_images/midterm3.png)
+
+I noticed that some of the paths overlap each other and that a lot of the original start points have this tail-like look—trying to figure out how to fix it.
+
+**What's next:**
+
+- Fix the "tails," if I can.
+- Change the colors of the particles. I also want to change the overall color as the mouse moves around.
+- Try to make the lines avoid the mouse as it moves/drags. I am still looking at the codes Che-yu helped me and working with the "related distance" he mentioned.
+
+
 ## Monday, March 25th
 
 ### Journal 17: Midterm Update
