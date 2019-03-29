@@ -1,5 +1,27 @@
 # Iris Chen's Creative Coding Journal
 
+## Thursday, March 28th
+
+### Journal 19: Midterm Update -color
+
+Played with the color.
+
+```
+  void changeColor() {
+    if (mouseY > 0 && mouseY < height) {
+      pcolor = color (noise(mouseY/50,100)*300,noise(mouseX/50,200)*300,noise(mouseY/50,300)*255);
+    } else {
+    }
+  }
+```
+
+Got this.
+
+![](images/ychen_images/midterm3color.png)
+
+Will experiment more.
+
+
 ## Wednesday, March 27th
 
 ### Journal 18: Midterm Update - mini milestone
