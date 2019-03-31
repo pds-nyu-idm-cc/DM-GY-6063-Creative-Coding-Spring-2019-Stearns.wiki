@@ -2,6 +2,8 @@
 
 ## Sunday, March 31th
 
+### Journal 20: Midterm Update - "tails"
+
 Tried to fix the tails by changing the angle of moving particles! It was orignially ***noiseScale** which is 800. I changed it to ***10** and the tails are significantly reduced. However, the problem is that the particles also stopped re-appearing.
 
 ```
@@ -12,10 +14,12 @@ No tails, but we don't get more particles. This is a screenshot after everything
 
 ![](images/ychen_images/midterm3_stop.png)
 
+#### 
+
 
 ## Thursday, March 28th
 
-### Journal 19: Midterm Update -color
+### Journal 19: Midterm Update - color
 
 Played with the color.
 
