@@ -9,6 +9,14 @@ As for Waltz Binaire, which is a great play on the word binary and the waltz to 
 
 [Presentation with a lot of words](https://www.canva.com/design/DADV-6jv5gE/RbD1EofLKzPRYgb9HCbVzQ/view?utm_content=DADV-6jv5gE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
 
+## Letter Learner lives! (but in a different way)
+### April 1
+
+Goodness. I make such high expectations for myself without considering constraints such as time and sleep. I wanted to change the world with Letter Learner but I didn't realize a week is not enough time. It is okay. I still love myself for all that I am and all that I am not. So what happened? I was able to change the letters to images with creatures who have corresponding names. The vector files were procured from Freepik with whom I have a premium account. Then I made the home screen more user friendly including a logo and some of the characters appearing on the screen. I also added some background music to make it extra kid friendly. 
+
+I am satisfied with the final result but I know there is always room for improvement. A great professor once told me make sure its done over perfect. Technically this has been done for a month.
+
+
 ## Encouragement comes when you least expect it
 ### March 26
 Whew. Today I had the worst headache ever. Maybe the pigtails I put in my hair today were too tight? Maybe my glasses were really starting to kill me from the bridge of my nose inward. Maybe my mind is just tired. Either way, my attention span in my EdTech course was virtually non-existent until Jan Plass began his guest lecture an hour in.
