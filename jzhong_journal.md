@@ -1,7 +1,40 @@
 # James's Creative Coding Journal
 
+
+## March 26
+### Update on Midterm Project!
+
+Ok I admit that I didn't update the Journal like I'm supposed to. So here is all the updates for this and last week.
+
+I said I am making a point of sale machine, but I figure it is more of a UI design rather than a creative art project. Therefore, I am going for my second idea - audio visualization.
+
+Last semester, I made a song with two friends of mine: [Jonathan Philip (J.P.) - Sa Ka Fête](https://youtu.be/VirrP0oWn-g). Although my friends worte and performed this song, I recorded, edited, and mixed it all by myself. And I realized the Minim library, which has a frequency analyzation feature. So, I am going to sample some data from the song, and try to use the data to compose some images.
+
+I started by exploring the FFT functioon of Minim. I started by transforming the lines of the frequency analyzation example into circles. This process took almost a week, because I had to look into differen examples to learn what different commands do. I managed to make differen kinds of circular representation of the frequency response map, and I was able to limit the numbers of the circles (otherwize I would just be making hundreds of circles overlaping on each other).
+
+The next step is to make the data extracting more controlable. For now, the FFT is reading data every frame. I would like it to get data and update my shapes about once per second. I am thinking about using Class to create 30 circles (or any other shapes). I still need to figure out how to manage the objects so that they read the data when I want it to. So this is what I am trying. After I manage to get that, I should be able to start designing the image I want to make.
+
+I would also see if I can get another set of data with Minim. For now I only get the frequency and amplitude. With another set of data, I can assign it to another parameter. For example, I am currently using frequency as the x axis, and amplitude for the radius. With another data set, I can get the music to control the y axis, too.
+
+Feel free to explore my project in the student_work folder.
+
+## March 12th
+
+### Found an old Netscape digital art
+[Olia Lialina - My Boyfriend Came Back from the War (1996)](https://anthology.rhizome.org/my-boyfriend-came-back-from-the-war)
+
+Apparently, Lialina is using HTML when she coded this in 1996.
+What will it be if Lialina is doing it today? Using processing or javaScript?
+
+### Mid-Term Project Update
+It is still on an ideation stage, but especially after reading Phillip's comment, I decide to alter my direction slightly. 
+
+The culture of tipping isn't really suitable for a point-of-sale machine to explore. Tipping is only one of the steps people encounter when they are operating a point-of-sale machine. Therefore, I am shifting my focus on the mechanism of the machine and the frustrations that people encounter when they operate it.
+
+I am currently sketching out the concept and seeking inspiration from the process. It really does not have to be a POS machine; I think a shopping portal would be more appropriate for this digital era in which we live.
+
 ## March 10th
-## Mid-Term Project Ideas
+### Mid-Term Project Ideas
 
 As I mentioned in class, I am intended to make a point-of-sale machine, inspired by my recent encounter with people from software companies such as the _Menusifu_ and _Square_. 
 

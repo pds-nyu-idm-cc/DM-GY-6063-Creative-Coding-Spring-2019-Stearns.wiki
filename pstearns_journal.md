@@ -1,6 +1,234 @@
 # Phillip's Creative Coding Journal
 
-## Sunday March 
+## Sunday March 24th
+
+### Hack The Box @ Hack Manhattan
+
+This weekend I met up with a member of Hack Manhattan to take on the next Hack the Box challenge. This time it was just the two of us, with little to no experience either building or breaking web apps and this box was all about real world vulnerabilities in web apps.
+
+Though rated as easy, it was tough to get the initial foothold into the system. As usual, it seemed like a.) there was more than one way to hack the box, b.) there were loads of red herrings, especially if you didn't know what to look for. My coding experience in Processing and P5.js, didn't really get me too far at all. It was my prior experience tinkering with Python that really came in handy, though you really had to have some familiarity with PHP, JavaScript, API requests, Python, and C++.
+
+Some of the tools I used in the challenge:
+
+* Nmap (Network Mapper)
+* Firefox running foxyproxy + web developer tools
+* BURP Suite
+* Python
+* gcc compiler
+* msfvenom - metasploit payload generator
+
+It looked like one of the last vulnerabilities could be exploited using metasploit. Al though I have gotten comfortable enough with the metasploit console for recond and initial exploitation, I had never worked with meterpreter sessions before so I gave that a shot. I managed to start a reverse shell on the box, open a session in metasploit and upgrade it to a meterpreter session, but wasn't able to do anything with it. Still have a lot to learn there.
+
+Hack the Box has a policy about not publishing hints or specifics about the boxes until they're retired, so I can't really get much more into it than this.
+
+## Friday March 22nd
+
+### This is Joe...
+
+![Insert Picture of Joe Here](images/ptearns/joe.png)<br>
+Name changed to protect identity.
+
+Joe, or Joe's brother, left an old hard drive of their's in a publicly accessible e-waste recycling deposit. This wouldn't be a problem if the drive had been properly erased before being disposed of.
+
+### Don't Be Like Joe!
+
+![](images/pstearns/drive.jpg)
+
+What was on Joe's drive? Thankfully not anything beyond 2012, but still, there was a lot that Joe left exposed by not properly erasing his drives before disposing of them. Yes, I looked. Being naturally curious, I poked around, but I wasn't looking for nudie photos (I didn't find any. Joe is a respectful gentleman). I was after information that a.) would allow someone to steal Joe's identity, b.) information that would give a motivated individual access to Joe's passwords at other places, like work.
+
+Here are some keys items I want to focus on:
+
+* Scans of IDs: Passport, Driver's License...
+* Tax Forms
+* Apple Keychain
+
+### Identity Theft
+
+Tax documents have a lot of personal information, from past addresses, places of employment, income, social security number and possibly personal information about spouses, property ownership or investments.
+
+For malicious actors, someone else's personal data is a ticket to doing other more nefarious things. An ex of mine had her identity stolen and had to go through additional screening (private interview and identity verification) whenever returning from an international trip. A minor inconvenience, but this all illustrates a bigger point:
+
+Your identity is valuable and you should protect it.
+
+### Credentials
+
+Leaving your credentials accessible to malicious actors or choosing weak passwords is literally giving someone else the ability to take over your online identity, not only to impersonate you, but to possibly block you from your social media accounts and wipe out all of your activity on accessible platforms.
+
+What's that? Everything is safe because you store it in your keychain? Well... it's only as safe as your password is strong.
+
+### Cracking the Safe
+
+I'm known for advocating for the use of a password manager and sometimes get asked why I don't just use the Apple Keychain. The number one reason is that they're vulnerable to brute force attacks.
+
+Brute force attacks involve using a program to try out a lot of different password combinations until one works. The code to do this is readily available online. I found a python script [here](https://github.com/ziman/keychain-bruteforce).
+
+Python come installed on most MACs so setting up to use this is simple, even if you've never used the terminal before. Hint: these steps involve running commands in terminal.
+
+1. Press `command+spacebar` and type `terminal`, press enter when Terminal.app is selected.
+2. You need `git`. Not sure if you have it? Run `git --version`. If get a "command not found", checkout this [installation guide]().
+3. Change to a directory to clone `keychain-bruteforce`. Something like `cd /usr/local/opt` is good.
+4. Clone the repository: `git clone https://github.com/ziman/keychain-bruteforce.git`
+5. Change to the cloned directory: `cd keychain-bruteforce`
+6. Run `python bruteforce.py` to run the script and you should get the following output:
+
+```
+usage: bruteforce.py [-h] -w WORDLIST [keychain]
+```
+
+You need to supply the path to the wordlist and the keychain file. There's a way to generate ta wordlist using the `mkwordlist.py`, but I opted for using a well known list of plaintext passwords exposed in the hack of RockYou.com ([checkout the story behind RockYou](https://darknetdiaries.com/episode/33/)).
+
+In the end, the command I ran looked like this:
+
+```
+python /bruteforce_threaded.py -w rockyou.txt login.keychain
+```
+
+And off it went! The RockYou list has over 14 million passwords. You should never use these passwords as they're as good as not having one. So how long was it going to take my laptop to crunch through all 14 million? As written, 7-8 days. A while but I could just leave a dedicated computer running this program and if the password is in the list, it would find it.
+
+But I'm impatient and lazy, and had enough experience with python that I wrote a version of the script that utilizes the CPU better through a technique called multi-threading
+
+![](images/pstearns/python_brute_forcer.png)
+
+So did I find it? Yes... in just under 8 minutes... and guess what it was...
+
+![](images/pstearns/nice_password_bro.png)
+
+But did it actually work? Can we unlock the keychain with this? Let's try it out on the gmail account entry.
+
+![](images/pstearns/gmail.png)
+
+Nope. This did not disappoint. Not. One. Bit. Joe has a great sense of humor, but downright... poopy password habits.
+
+OK so now we're getting to the lessons learned:
+
+1. Securely erase your media before recycling. Ideally though, you should encrypt your data with a strong password in the event of theft or misplacement.
+2. Use a password manager. No, not keychain, not a plaintext file with all your easily brute forceable [permutations](https://github.com/madglory/permute_wordlist). Something like LastPass or 1Password.
+3. Use Two Factor Authentication wherever you can and all the time. This will ensure that if someone does get a hold of your credentials, that they'll have to clear another hurdle and you should setup your accounts to receive an alert when this activity is detected.
+
+Has your email address been involved in a breech? Are your passwords exposed? Find out the answers to these questions and more at [Have I Been Pwned](https://haveibeenpwned.com/)
+
+## Thursday March 21st
+
+### Interactive Display for Harrison and Star
+
+I'm doing some preliminary research for a potential project with Harrison and Star. The project is to create an interactive display that captures peoples' portraits in a network graph. It would be presented on a large screen in a conference and simple to interact with.
+
+So far I've been exploring ways of causing particles to gravitate to regions of an image, directly applying some of the ideas in the previous post to live camera feed. The first step is to get the video into processing, then convert it to grey scale and make the dark region pull nearby particles toward them.
+
+### Setup: Gathering Materials
+
+I installed the Processing foundation's **video** library to import my web camera's video stream into my sketches. The idea being that I'd convert the image to greyscale and use the brightness as the force field to move points around. After that I'd work to see how well the system created a sense of a face or shapes as particles, then as network graphics.
+
+We covered libraries just before break, but didn't really go over it in detail. I've put together a guide so that you can import libraries to give you access to extended features to explore and integrate into your projects. Check out the [Library quick guide]().
+
+### Process: Chasing ideas
+
+My process starts with a question or an idea. This particular project started as a prompt from a prospective client to create an interactive work that doubles as a photo booth, in the style of another artist.
+
+Generally when I do client work, as long as it isn't too close to my art practice, I'm able to keep things separate and they each fulfill me in different ways. I'm drawn to the challenges of translating something that is visually beautiful into a set of instructions that have their own emergent and surprising results.
+
+This kind of work is very process oriented. First there is a question of whether a thing can be done. The presumption is always "probably", but then the task must be described in terms of how to approach representation in terms of processes.
+
+### Exploration: Tests
+
+![](images/pstearns/test_01.GIF)<br>
+This is the initial test mapping brightness to a topology and using that to roll balls to dark areas.
+
+![](images/pstearns/points.png)<br>
+Let's remove the image and see whether we can make out my face.
+
+![](images/pstearns/networks.png)<br>
+Drawing lines between points that are close, but not too close.
+
+![](images/pstearns/edges.png)<br>
+This didn't work out too well. Was using convolution to create dark edges, but points get stuck in the noise.
+
+
+
+
+## Wednesday March 20th
+
+### Image and PVectors
+
+I've begun exploring different approaches to generate force vectors based on images and pixel data.
+
+One of the biggest challenges in creative coding is figuring out how to make interesting and meaningful connections between abstract coding concepts and emotions or ideas. Sometimes you have a clear goal in mind with a very well defined path to executing and little opportunity to deviate from that path. Other times, your goals may be open ended and oriented to finding the expressive properties of a system.
+
+When you're building a system from scratch, as we are doing in this class, it's easy to get overwhelmed by the multitude of possibilities that we freeze. It's also easy to get stuck, not knowing how to proceed once you've reach a certain point. One way to overcome these stumbling blocks is to focus on only one possible way forward at a time.
+
+For a while now, I've been playing force driven particle systems and coupling them to other processes I use in my practice, such as pixel sorting or datamoshing. Once a particle system is coupled to an effect, it can become challenging to rethink how these particles are directed to move. There are a few options available:
+
+* Gravitational Attraction
+* Magnetic Fields
+* Flocking
+
+Flocking was my first introduction to complex force directed movement. Prior to this, I was working with gravitation and mass-spring systems. When dealing with datamoshing, the use of vectors based movement to spread pixels like a fluid, there were a few techniques I had left unexplored:
+
+* Creating a non-uniform force field from Image Brightness
+* Creating a non-uniform force field from Image Hue
+* Mapping to Optical Flow data
+
+I've recently made some progress on creating a non-uniform force field from image brightness. The concept behind translating image brightness into a force vector has to to with treating the brightness as a `z` coordinate perpendicular to the `x` and `y` pixel coordinates.
+
+![](images/pstearns/triangulation.png)
+
+At any given location on the image, three nearby points form a triangle. The plane containing these points approximates the slope of the image brightness at that location. The amount of force in the direction of that slope is a projection its normal vector onto x, y space.
+
+We can use this force to guide objects to appear to move from brighter regions of an image to darker ones. In the case of the example I've put together ([noiseNormalMoverInMotion.pde](https://github.com/pds-nyu-idm-cc/DM-GY-6063-Creative-Coding-Spring-2019-Stearns/blob/master/wk08/examples/overBreak/noiseNormalMoverInMotion/noiseNormalMoverInMotion.pde)), the greyscale image is generated with the `noise()` function. It uses perlin noise to create a random, non-uniform output in up to three dimensions. After specifying x and y inputs, changing the z input to continuously will alter the shape of the non-uniform force field.
+
+![](images/pstearns/topo.png)
+
+The next steps are to use a still image to provide the force field, swap that out with web camera input, and then add image controls for brightness and contrast.
+
+## Saturday March 17th
+
+### Hack the Box @ Hack Manhattan
+
+Today I hacked my first box on [Hack the Box](https://hackthebox.eu) with a crew of folks at the hacker/maker space, [Hack Manhattan](https://hackmanhattan.com/).
+
+Hack the Box is a safe place to learn and test out security hacking skills. There are servers setup with different virtual machines that members can log into over a VPN and try to gain access to. The boxes various challenges, most of which are based on real-world situations.
+
+The goal of each challenge is to get both user and root level access on a box. This is done by using various techniques that cover a range of different skill sets and knowledge sets. Points are awarded to hackers based on the level of access gained and the level of difficulty on the box.
+
+My first box was, netmon, a machine that was running an out of date and vulnerable version of a network monitoring service. The process of gaining access starts with enumerating the different services available on the box. Some have open ports for services like web-portals, FTP access, SSH access, or other services that can provide clues or access to the box.
+
+It was a huge learning experience, and it definitely helped to be working in the presence of a few more experienced hackers, folks who are professionals in IT and security for major international banks.
+
+No, hackers are not evil by nature. See this definition from the [Jargon File](http://www.catb.org/~esr/jargon/html/H/hacker.html).
+
+
+
+## Thursday March 14th
+
+### Ethical Hacking II: Network Discovery
+
+This was the final installment of a 4-module ethical hacking workshop series I led at Pioneer Works for folks with non-technical backgrounds. The topic of network discovery has to do with understanding what networks consist of, how they're put together, and how to discover what devices are connected and how their communication is managed.
+
+I became curious about the subject following Edward Snowden's disclosure of NSA spying operations. The idea that someone could "tap" into my web browsing activity was something I was vaguely aware of, but unable to fully grasp up until that point. I was an internet user, but more or less ignorant of how this worked on a technical level.
+
+Without knowing exactly how one could intercept internet traffic or what it looked like, what information could be obtained by it, I was in complete darkness as to how to prevent or detect it. I simply lacked the tools and the drive to clear the technical hurdles to gain deeper insight.
+
+This changed in the wake of the 2016 presidential race, when I started focusing my attention on the weaponization of internet technologies. In the process started from the bottom up. Learning networking by learning the tools that allow network administrators to gain visibility into their networks. These are widely available, many for free, allowing anyone with the slightest curiosity to explore and learn.
+
+Some of those tools are:
+
+* `tcpdump` - a packet capture tool that comes loaded on most operating systems
+* `ping` - a call and response tool used for troubleshooting network connections
+* `arp` - a tool for examining and editing Address Resolution Protocol or ARP tables
+* `nmap` - Network Mapper, an industry standard tool used to, well, map networks, amongst other things
+* `wireshark` - An industry standard packet capture and analysis tool.
+
+For this workshop I setup a lab to test these tools, consisting of:
+
+* An isolated wireless network
+* A machine hosting a half dozen Virtual Machines for scanning practice
+* Two ways to setup a Kali Linux system for performing scans and network auditing.
+
+A major shift in perspective that I hope to impart on the participants, is the idea that all of us are system administrators. Even if we don't have a WiFi router in our homes, or a laptop, our cellphones are networked devices. They contain sensitive data and need to be secured. The ability to control who has access to data and processes—the flow of information through a device or system—is the primary role of the sys admin.
+
+For those of us with our own home networks, this workshop provided a few tools and techniques for seeing what devices are on a network, what services they're running, and some techniques for identifying suspicious activity.
+
+## Sunday March 10th
 
 ### Automating File Transfers Between Raspberry Pis
 
@@ -30,15 +258,15 @@ So far the work has involved:
 * Writing a [bash](https://www.gnu.org/software/bash/) script that automatically downloads files from a connected device.
 
 
-## Thursday March
+## Thursday March 7th
 
 ### Ethical Hacking II: WiFi Attacks
 
 ![](images/pstearns/wifi-router.jpg)
 
-The last of my workshops at Pioneer Works started today, [Ethical Hacking II session 1: WiFi Attacks](https://github.com/phillipdavidstearns/Ethical-Hacking). There were 6 students from the previous classes in attendance, plus one newcomer who unfortunately didn't have prior experience with Linux and was unable to follow along.
+The last of my workshops at Pioneer Works started today, [Ethical Hacking II session 1: WiFi Attacks](https://github.com/phillipdavidstearns/Ethical-Hacking).
 
-Some of the attacks we covered included the WPS brute force and pixie dust attacks and offline brute force dictionary attacks against WPA and WPA2 security protocols. Most importantly, we discussed way in which these attacks can be defended against by changing router settings or by setting up secure passwords. 
+The attacks we covered included WPS brute force and pixie dust attacks as well as offline brute force dictionary attacks against WPA and WPA2 security protocols. Most importantly, we discussed way in which these attacks can be defended against by changing router settings or by setting up secure passwords. 
 
 In the case of WPS, if you can't disable to settings, and your device is vulnerable to either the pixie dust or brute force attacks, then you should probably consider upgrading your router. The WPA attacks we looked at involved brute forcing passwords offline, but this can be rendered pretty ineffective if you have good password habits.
 
@@ -48,7 +276,7 @@ I visited the [Lower East Side Ecology Center](https://www.lesecologycenter.org)
 
 Students who were first to pwning one of the routers in class got to take them home!
 
-## Sunday March 3th
+## Sunday March 3rd
 
 ### Creative Coding II - Pixel Sorting and Datamoshing
 
@@ -86,7 +314,7 @@ A snag that we ran into had to do with hardware compatibility issues on new MacB
 
 Looks like the second session is going to happen. I'm going to head down to the Lower Eastside ecology center to see if I can pickup any crackable WiFi routers ;)
 
-## Saturday February, 23rd
+## Saturday February 23rd
 
 This weekend I'm teaching a two-day intensive workshop on creative coding at [Pioneer Works](https://pioneerworks.org). I've posted those resources on my personal GitHub:
 
@@ -111,7 +339,7 @@ This was a quick crack and the problem, so the code can still be refined, as wel
 1. The colors in Bridget's work skew blue. Meaning I'd have to find a way to weight my random color selection to pick more blue hues.
 2. There's also a different statistical relationship between the colors are they appear than a simple random number generator can produce. Doing a brake down of each parallelogram, it's color, location on the screen and the colors of its neighbors might help me understand if there is an underlying pattern or whether the distribution of colors follows a "shape" that can be modelled with some other stochastic method.
 
-## Friday February, 22nd
+## Friday February 22nd
 
 I've been asked to help a creative studio generate ideas for a VR escape room experience based around the theme of cyber security.
 
@@ -131,7 +359,7 @@ Some themes we are considering exploring are:
 * Hijacked Autonomous Vehicle (in Space?)
 * Nuclear Meltdown
 
-## Monday February, 18th
+## Monday February 18th
 
 ![](images/pstearns/leak.png)
 
@@ -157,7 +385,7 @@ An easy task, would be to do basic statistical analysis and create a force direc
 
 [Spam Poetry](https://en.wikipedia.org/wiki/Spam_poetry) anyone?
 
-## Saturday February, 16th
+## Saturday February 16th
 
 ### Lock Picking @ NYC Resistor
 
@@ -177,7 +405,7 @@ Picking a lock is like security hacking in many ways. There's that rush of align
 
 Locks, like computers are all around us. We use them without a giving second thought to how they work. When I first started learning about what was between me and the Internet, a whole new world opened up. I can't look at a WiFi access point or locks in quite the same way again.
 
-## Tuesday February, 12th
+## Tuesday February 12th
 
 Today I went through GitHub hell...
 

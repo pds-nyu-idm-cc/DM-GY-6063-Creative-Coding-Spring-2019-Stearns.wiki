@@ -1,4 +1,22 @@
 # Wen Yu's Creative Coding Journal
+## Wednesday March, 20th
+Instead of building a real job simulator, today I thought about building a protype which also can convey the idea of simulator. I would like to build a bottle and try to use the image of crow to fill the stone into water in the bottle. It sounds like a traditional Chinese mythology called "Jingwei filling the sea". Here is some basic ideas.
+
+**Story of Jingwei**
+
+*"The Legend of Jingwei captures a moment of defiance in the face of impossible odds. A young girl drowns but re-emerges as Jingwei, a bird who’s determined to fill the Eastern Sea with twigs and pebbles. Despite ridicule from the sea, Jingwei stands boldly to complete her quest so others will not suffer her fate. "*
+
+**Images of Jingwei**
+
+![](images/wyu_images/jingwei.jpg)
+*designed by William Wu*
+
+![](images/wyu_images/jingwei2.jpg)
+
+
+## Saturday March, 9th
+Today, I tried to rethink about my project. Because I have found a project related to my idea. However, this project is about music visualization.
+
 ## Friday March, 8th
 After some days thinking, I get some ideas about my midterm project.
 ### Project Concept

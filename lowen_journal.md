@@ -1,3 +1,34 @@
+## Live Coding and Algoraves and Waltz Binaire
+### April 2
+
+I use to want to be a DJ but I lacked the commitment necessary to develop my craft. However, after doing research on algoraves and live coding, I think this is something I could do and do well. I am terrible at knowing what song to play next, but I can totally code and know how to make changes to reshape the result incrementally but still feel related and natural. I have never used Supercollider, Fluxus, ChucK, Impromptu or PureData but I also never used Processing before this semester started and I am getting pretty good. I think my DJ name would be DJ Lolo on the Stereo but I will workshop it.
+
+As for Waltz Binaire, which is a great play on the word binary and the waltz to show a dance between humans and technology, I feel in awe. People are so creative and this is a testament. The [Narciss](https://player.vimeo.com/video/273373088) project is absolutely stunning and I never would have thought to put an AI machine in front of a mirror. My first thought would be that it would explode as I watch too much television. Yet, this was eloquent and felt like I was seeing a creature gain consciousness. Absolutely amazing. My next trip to Berlin, I will totally check it out.
+
+[Presentation without a lot of words](https://www.canva.com/design/DADV_StxxZo/oTH05rxu7IvOvBLabQdjig/view?utm_content=DADV_StxxZo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
+
+[Presentation with a lot of words](https://www.canva.com/design/DADV-6jv5gE/RbD1EofLKzPRYgb9HCbVzQ/view?utm_content=DADV-6jv5gE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
+
+## Encouragement comes when you least expect it
+### March 26
+Whew. Today I had the worst headache ever. Maybe the pigtails I put in my hair today were too tight? Maybe my glasses were really starting to kill me from the bridge of my nose inward. Maybe my mind is just tired. Either way, my attention span in my EdTech course was virtually non-existent until Jan Plass began his guest lecture an hour in.
+
+I never heard of him and did not know he is the inaugural holder of the Paulette Goddard chair in Digital Media and Learning Sciences in Steinhardt or that he co-directs the Games for Learning Institute and is the founding director of the CREATE Consortium for Research and Evaluation of Advanced Technology in Education. I feel as though my course selection for this semester was specifically curated for what I needed to be exposed to in order to grow and truly work in this field digital media and child learning. He found his choir in me today as he preached a sermon I needed to hear (again).
+
+He shared his desgn process (below), which was great as you can always improve your own process. My includes lots of research and guess & checks. But what captivated me most was this formula to guide development:
+
+- Im developing a _____ (why?)
+- with the main feature ___ (why?)
+- in order to help people who are ______ (what are their characteristics?)
+- become better at _____ (how was this chosen?)
+
+He called it his logic model and I used my Letter Learner game as an example to share with the class. I soon learned that I technically did not make a game (games have points and goals to achieve, my Letter Learner generates images and plays sounds on key pressing). I learned the importance of media selection and how people over complicate things often by selecting new technologies just because they are new, or even a technology at all when physical/traditional mediums could be just as effective. I also learned that you are not recreating the wheel. There is research available on about everything with data available on its effectiveness. If a learning theory was disproven ten years ago, please don't think it will magically start working for you and your users.
+![Image of Jan Plass' design process](http://i66.tinypic.com/2lm5hzs.png)
+
+I felt pretty defeated today. I felt very tired. I also felt like this was all worth it though as I finalize Letter Learner and my first child learning experience. I want to do more research into what makes children learn the alphabet best and update the imagery to be more engaging as well as re-record th voice with my own. I have seen research on why a woman's voice is better for these kind of interactions (i.e. Siri) but I want to have real references and findings for each design choice I make. I also started working on a new interface for the home screen via Illustrator and vectors obtained from FreePik (below). It is going to be great. I feel it.
+
+![Image of new start screen draft with characters](http://i64.tinypic.com/1zmk1hk.jpg)
+
 ## The Development of Letter Learner
 ### March 12
 Everything happens for a reason but I feel as though I wasted valuable time on researching platformer games that could have been used to perfect my Letter Learner (copyright soon pending). I found that using vectors to draw the letters opposed to stock images would allow me more control over the coloring and patterns with user input . I know interactivity was a necessity to keep child engagement so redrawing the texture on repreated key presses seemed great. Children love [textures](https://www.modernmom.com/different-kinds-of-textures-for-children-123633.html) and I am thinking of them first. Next, I needed sound. 
@@ -113,6 +144,10 @@ ________
 # LAUREN OWEN
 ### 25 YEAR OLD WEB DEVELOPER & DIGITAL DESIGNER BASED IN NEW YORK CITY
 ### February 3
+<<<<<<< HEAD
+
+=======
+>>>>>>> 299d4a6015eb516325fbf3f6173b7e4f6598e3d6
 Born and raised in Lithonia, Georgia, I am a 2016 graduate of the Howard University School of Business where I received a BBA in Information Systems with honors. My courses set the ground work for my career in web development and my leadership in extracurricular activities, including Alpha Chapter Delta Sigma Theta Sorority, Incorporated, Campus Pals, and student council, laid the foundation for my goal to help organizations make bigger more effective impacts. I aspire to promote technology and innovation for individuals and companies, which I have begun work in as a volunteer Tech Education Teacher at Georgetown Day School, a freelance web developer, and the Web Design and Development Specialist for the National Headquarters of my sorority. I seek to move into higher education as a professor later in life in order to inspire young minds the same way my Information Systems faculty inspired me.
 Fast forward to 2019, and I have found my purpose. My love of boos and technology have found a way to coexist. A TED Talk on people with [multiple passions](https://www.ted.com/talks/emilie_wapnick_why_some_of_us_don_t_have_one_true_calling?language=en&utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare) inspired me to challenge myself to stop looking for a box I fit in and instead make the world my playing field. I want to learn more languages so I can disrupt the book industry in ways they never saw coming. I want to get more creative to I can write page turners for readers from child to adult levels. I want the piece of mind that comes with autonomy, and I won't stop until I get it.
 Very aggressive. I am aware. When you found your calling, you go for it and don't let anything stop you.

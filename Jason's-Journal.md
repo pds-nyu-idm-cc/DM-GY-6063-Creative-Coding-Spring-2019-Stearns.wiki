@@ -1,23 +1,39 @@
+# **March 25, 2019**
+Science Fair Demo-Day
+
+I received some really good feedback at the Science Fair Demo-Day for the paper prototype that I've developed.
+Here are some of the highlights of the insights collected:
+*FEELING is important
+*Bright colors should be associated and aligned to learning goals
+
+*She would’ve love to interact and try for herself
+*Explore on her own and see where she can go
+*Test the sound! 
+*It’s going to be an important ASPECT→ SOUND EFFECTS
+*POWER UP→ What is the level up like?
+
+*What are the different modes of PLAY?
+*Academic Skill Building
+*Play and explore artistic creations
+*Multiple player game→ 
+*Where are my friends? What are they doing?
+*Where are they hanging out?
+*Can we work together to achieve certain goals?
+
+
+# **March 15, 2019**
+Today is our first day of the Startup Bootcamp here at NYU. These workshops are designed for NYU startup teams to learn how to test the value of their ideas with their customers and partners. Currently, I'm testing my thesis, which is a game mechanic to develop literacy skills within a narrative-based learning platform.
+
+The Startup Bootcamp is the first stepping stone in my accelerator journey. Since my project and team were selected, we've been super busy interviewing potential early adopters and refining various aspects of the technology.
 
 # **Midterm Project**
-Submit your 1-page description of your project and begin work gathering materials, identifying examples from within Processing and online that might help you. When you discover something, when you have an idea, write a Journal Entry for it!
 
-I'd like to see at least 3 Project related posts concerning the above, plus Processing or P5.js sketches that have outlines and comments indicating how you are planning your project.
+For my mid-term project, I'm making an interaction display icon for a children's narrative-based learning game. The only difference between the experiences that I create versus the others in the marketplace is that I’m developing multisensory mechanics that afford users the opportunity to practice specific skills throughout an indexical story-building environment. In the case of my thesis, I’m working on a prototype for a literacy mechanic to help students with dyslexia practice reading and writing skills in a fictitious story world. Based on how well they complete certain tasks, they can advance the interactive plot and engage in more challenging concepts such as constructing multi-syllabic words or arranging words into parts of speech. All of these concepts could be modelled within an interactive narrative-based experience through the affordances of multi-sensory touch.
 
-* Let's take a moment to think about what we want to do, what we want to make. Is there a problem, whether technical, aesthetic, personal, social that you would like to work on using what we've learned so far. It doesn't have to be big, and it doesn't have to stray far from the two themes we keep coming back to: Game or Art. Write down at least 3 things you want to do, make, create.
-
-* Of the three ideas, let's share the most important one with the group. Identify how you might approach representing, researching/exploring or solving the problem, ask others for suggestions, offer suggestions.
-
-* Based on this feedback, try to simplify your formulation of the problem. What elements will you need to bring in. What research do you need to do. What materials do you need to gather. What techniques do you need to learn?
-
-Put together a 1-page write up describing your mid-term project based on the above.
-
-
+According to studies in neuroscience, multisensory learning is the ideal methodology to cognitive engage students with dyslexia because it stimulates both hemispheres of the brain. Since the production and comprehension of language functions are rooted in the left hemisphere of the brain, students with dyslexia could benefit from a methodology that supports literacy develop that encompass attributes from the right hemisphere of the brain. Storytelling, music awareness and 3-dimensional forms are some of the many different attributes of the right hemisphere, which makes reimagining conventional methods enticing. My thesis presents the idea of gamifying skill-building activities through the affordances of narrative-based gameplay with mechanics aligned to principles of literacy.
 
 # **March 12, 2019**
 Kenneth Noland was an American painter. He was one of the best-known American Color Field painters, which is a style of abstract painting that emerged in New York City during the 1940s and 1950s. It was inspired by European modernism and closely related to Abstract Expressionism. This particular style of painting is characterized by primarily by large fields of flat, solid, color spread across or stained into the canvas creating areas of unbroken surface and a fact picture plane. The movement places less emphasis on gesture, brushstrokes, and action in favor of an overall consistency of form and process. In color field painting, “color” is freed from objective context and becomes the subject in itself.
-
-In his 1961 circle canvas, Turnsole, he painted a point within several circles. 
 
 # **March 11, 2019**
 Cubism was a revolutionary style of modern art developed by Pablo Picasso and Georges Braques. It was the first style of abstract art, which evolved at the beginning of the 20th century in response to a world that was changing with unprecedented speed. Cubism was an attempt by artists to revitalize the tired traditions of Western art. The Cubists challenged conventional forms of representation, such as perspective, which had been the rule since the Italian Renaissance. Their aim was to develop a new way of seeing, which reflected the modern age.
@@ -30,6 +46,7 @@ When it came to drawing from African art, they were not interested in the spirit
 # **March 10, 2019**
 
 After a couple of hick-ups, I made a commitment to myself to become a better designer that’s capable of expressing my ideas through the Processing language.
+
 Due to an unforeseen family circumstance, I had time to really think through my progress and develop my weaknesses using time, reflection, AND dedication.
 
 

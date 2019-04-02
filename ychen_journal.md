@@ -1,5 +1,406 @@
 # Iris Chen's Creative Coding Journal
 
+## Sunday, March 31th
+
+### Journal 20: Midterm Update - "tails"
+
+Tried to fix the tails by changing the angle of moving particles! It was orignially ***noiseScale** which is 800. I changed it to ***10** and the tails are significantly reduced. However, the problem is that the particles also stopped re-appearing.
+
+```
+float angle = noise(position.x/noiseScale, position.y/noiseScale)*10;
+```
+
+No tails, but we don't get more particles. This is a screenshot after everything stopped running:
+
+![](images/ychen_images/midterm3_stop.png)
+
+#### 
+
+
+## Thursday, March 28th
+
+### Journal 19: Midterm Update - color
+
+Played with the color.
+
+```
+  void changeColor() {
+    if (mouseY > 0 && mouseY < height) {
+      pcolor = color (noise(mouseY/50,100)*300,noise(mouseX/50,200)*300,noise(mouseY/50,300)*255);
+    } else {
+    }
+  }
+```
+
+Got this.
+
+![](images/ychen_images/midterm3color.png)
+
+Will experiment more.
+
+
+## Wednesday, March 27th
+
+### Journal 18: Midterm Update - mini milestone
+
+So...I was really struggling with the arrays since my codes wouldn't show the multiple particles I was imagining. I felt like I didn't fully understand how arrays work so I went back to Daniel's videos ([arrays](https://www.youtube.com/watch?v=NptnmWvkbTw&list=PLRqwX-V7Uu6bO9RKxHObluh-aPgrrvb4a) & [class](https://www.youtube.com/watch?v=XwfOVFelLoo)). 
+
+I started with just 2 objects and followed along with Daniel's example. I was finally (finally) able to make them appear. See here:
+
+```
+int total = 2;
+int noiseScale = 800;
+float radius = 5;
+Particle p;
+
+Particle [] allparticles = new Particle[total];
+
+void setup() {
+  size (500, 500);
+  background (0);
+  frameRate(500);
+
+  allparticles[0] = new Particle();
+  allparticles[1] = new Particle();
+}
+
+void draw() {
+  allparticles[0].move();
+  allparticles[0].touchedEdge();
+  allparticles[0].display();
+
+  allparticles[1].move();
+  allparticles[1].touchedEdge();
+  allparticles[1].display();
+}
+
+class Particle {
+  PVector position;
+  PVector velocity;
+  PVector direction;
+  PVector acceleration;
+  float speed = 0.5;
+
+  Particle () {
+    float x = random(width);
+    float y = random(height);
+
+    acceleration = new PVector(0, 0);
+    velocity = new PVector (0, 0);
+    direction = new PVector(0, 0);
+    position = new PVector (x, y);
+  }
+
+  void move() {
+    float angle = noise(position.x/noiseScale, position.y/noiseScale)*noiseScale;
+    direction.x = cos(angle);
+    direction.y = sin(angle);
+    velocity = direction.copy();
+    velocity.mult(speed);
+    position.add(velocity);
+  }
+
+  void touchedEdge () {
+    if (position.x > width || position.x <0 || position.y > height || position.y <0) {
+      position.x = random (5, width);
+      position.y = random (5, height);
+    }
+  }
+
+  void display() {
+    noStroke();
+    smooth();
+    fill(255);
+    ellipse(position.x, position.y, radius, radius);
+  }
+}
+
+```
+
+And then I started adding for loops so I could have more particles...and it worked!! See here:
+
+```
+int total = 20;
+int noiseScale = 800;
+float radius;
+//Particle p;
+
+Particle [] allparticles = new Particle[total];
+
+void setup() {
+  size (500, 500);
+  background (0);
+  frameRate(500); //to speed up the movement
+
+  //for the size of the moving particle
+  for (int a = 0; a < total; a++) {
+    radius = map (a, 0, total, 1, 2);
+  }
+
+  //setting up multiple particles
+  for (int i=0; i <total; i++) {
+    allparticles[i] = new Particle();
+  }
+}
+
+void draw() {
+
+  allparticles[0].move();
+  allparticles[0].display();
+  allparticles[0].touchedEdge();
+
+  //allparticles[1].move();
+  //allparticles[1].display();
+  //allparticles[1].touchedEdge();
+  //background (0);
+}
+
+class Particle {
+  PVector position;
+  PVector velocity;
+  PVector direction;
+  PVector acceleration;
+  float speed = 0.5;
+
+  Particle () {
+    float x = random(width);
+    float y = random(height);
+
+    acceleration = new PVector(0, 0);
+    velocity = new PVector (0, 0);
+    direction = new PVector(0, 0);
+    position = new PVector (x, y);
+  }
+
+  void move() {
+    float angle = noise(position.x/noiseScale, position.y/noiseScale)*noiseScale;
+    direction.x = cos(angle);
+    direction.y = sin(angle);
+    velocity = direction.copy();
+    velocity.mult(speed);
+    position.add(velocity);
+  }
+
+  void touchedEdge () {
+    if (position.x > width || position.x <0 || position.y > height || position.y <0) {
+      position.x = random (10, width);
+      position.y = random (10, height);
+    }
+  }
+
+  void display() {
+    noStroke();
+    smooth();
+    fill(255);
+
+    ellipse(position.x, position.y, radius, radius);
+  }
+}
+
+```
+Here's the screenshot of the result:
+
+![](images/ychen_images/midterm3.png)
+
+I noticed that some of the paths overlap each other and that a lot of the original start points have this tail-like look—trying to figure out how to fix it.
+
+**What's next:**
+
+- Fix the "tails," if I can.
+- Change the colors of the particles. I also want to change the overall color as the mouse moves around.
+- Try to make the lines avoid the mouse as it moves/drags. I am still looking at the codes Che-yu helped me and working with the "related distance" he mentioned.
+
+
+## Monday, March 25th
+
+### Journal 17: Midterm Update
+
+It's been a while since I worked on the project because of spring break. Today I met with our GA Che-yu and asked about the particles system and noise. I don't know why but these two concepts (especially noise) are very abstract to me. 
+
+This is what I had so far trying to figure out the motion. No arrays yet.
+
+```
+float total = 100;
+float noiseScale = 800;
+float radius;
+Particle p;
+
+void setup() {
+  size (500, 500);
+  background (0);
+
+  p = new Particle(new PVector(random(width), random(height)));
+}
+
+void draw() {
+  noStroke();
+  smooth();
+  fill(255);
+  for (int i=0; i<total; i++) {
+
+    radius = map(i, 0, total, 2, 4);
+  }
+
+  p.move();
+  p.display();
+}
+
+class Particle {
+  PVector position;
+  PVector velocity;
+  PVector direction;
+  PVector acceleration;
+  float speed = 0.4;
+
+  Particle (PVector l) {
+    acceleration = new PVector(0, 0.05);
+    velocity = new PVector(random(-1, 1), random(-2, 0));
+    direction = new PVector(0, 1);
+    position = l.copy();
+  }
+
+  void move() {
+
+    //float angle = noise(time)*noiseScale;
+    float angle = noise(position.x/noiseScale, position.y/noiseScale)*noiseScale;
+    direction.x = cos(angle);
+    direction.y = sin(angle);
+    velocity = direction.copy();
+    velocity.mult(speed);
+    position.add(velocity);
+  }
+
+  void display() {
+    //fill(255,0,0);
+    ellipse(position.x, position.y, radius, radius);
+  }
+}
+```
+
+
+I originally wanted to add interaction—all the lines avoiding the mouse when it's moving on the screen. Che-yu showed me how to do it on p5.js. Essentially it's about creating the distance. I will still need to do that in Processing.
+
+```
+		let mouseVec = createVector(mouseX,mouseY);
+		let dd = p5.Vector.dist(mouseVec,this.pos);
+		if ( dd<300){
+			this.pos.add ( mouseVec.sub( this.pos ).normalize().mult(-100/dd) )
+		}
+		this.pos.add(this.vel);
+```
+
+But it turned out that once the lines avoid the mouse, it wouldn't go back to the original place. It actually looks very messy.
+
+![](images/ychen_images/movingfailed.png)
+
+
+
+## Friday, March 15th
+
+### Journal 16: Midterm Update 
+
+I tried to incoporate the idea of time += increment into making the moving lines/pattern (similar to [Junyi Zhou's Starry Night](https://www.openprocessing.org/sketch/577742)), but it didn't work.
+
+```
+float total = 100;
+float noiseScale = 800;
+
+Particle [] allp = new Particle[100];
+
+void setup(){
+  size (500,500);
+  background (21,8,50);
+  
+  for (int i=0; i<allp.length; i++){
+   allp [i]= new Particle();
+  }
+}
+
+void draw(){
+  
+  for (int i=0; i<allp.length; i++){
+    //p[i] = new Particle();
+    //Particle p = new Particle();
+    Particle p = allp[i];
+    p.move();
+    p.display();
+  }
+  //float radius = map(i,0,total,2,4);
+
+  //fill(69,33,124);
+  
+}
+
+class Particle{
+  PVector location= new PVector(0,0);
+  PVector velocity= new PVector(0,0);
+  PVector direction= new PVector(0,0);
+  
+  Particle (float x, float y){
+    //float x;
+    //float y;
+    //float x = location.x;
+    //float y = location.y;
+    location.x=x;
+    location.y=y;
+    //location =x;
+  }
+
+ 
+  void move(){
+    float time =0;
+    float increment = 0.01;
+    
+    time = time + increment;
+    
+    float angle = noise(time)*noiseScale;
+    location.x = cos(angle);
+    location.y = sin(angle);
+  }
+  
+  void display(){
+    stroke(0);
+    strokeWeight (2);
+    fill(127);  
+    ellipse(location.x, location.y, 12, 12);
+  }
+}
+```
+
+
+## Thursday, March 14th
+
+### Journal 15: Learning about noise
+
+Today I watched several Daniel Shiffman's videos trying to understand noise, map and more on arrays.
+
+After watching the tutorials, I think I (sort of) figure out what noise is and how it works. 
+
+```
+float t=0;
+float noiseScale = 400;
+
+void setup(){
+  size(600,400);
+  //background(0);
+  //frameRate(10);
+}
+
+void draw(){
+  background(0);
+  noStroke();
+  fill(255);
+  smooth();
+  
+  t=t+0.01; //time and increment
+  
+  float x = noise(t)*noiseScale;
+  //x = map(x,0,1,0,width)
+  ellipse(x,height/2,40,40);
+
+}
+```
+
 ## Tuesday, March 12th 
 
 ### Journal 14: Processing Libraries
