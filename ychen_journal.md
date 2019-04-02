@@ -1,5 +1,44 @@
 # Iris Chen's Creative Coding Journal
 
+## Sunday, March 31th
+
+### Journal 20: Midterm Update - "tails"
+
+Tried to fix the tails by changing the angle of moving particles! It was orignially ***noiseScale** which is 800. I changed it to ***10** and the tails are significantly reduced. However, the problem is that the particles also stopped re-appearing.
+
+```
+float angle = noise(position.x/noiseScale, position.y/noiseScale)*10;
+```
+
+No tails, but we don't get more particles. This is a screenshot after everything stopped running:
+
+![](images/ychen_images/midterm3_stop.png)
+
+#### 
+
+
+## Thursday, March 28th
+
+### Journal 19: Midterm Update - color
+
+Played with the color.
+
+```
+  void changeColor() {
+    if (mouseY > 0 && mouseY < height) {
+      pcolor = color (noise(mouseY/50,100)*300,noise(mouseX/50,200)*300,noise(mouseY/50,300)*255);
+    } else {
+    }
+  }
+```
+
+Got this.
+
+![](images/ychen_images/midterm3color.png)
+
+Will experiment more.
+
+
 ## Wednesday, March 27th
 
 ### Journal 18: Midterm Update - mini milestone
