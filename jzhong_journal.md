@@ -1,5 +1,71 @@
 # James's Creative Coding Journal
 
+## April 2
+
+### Complete project
+I managed to incorporate three patterns in my art, and let it run without the `backtround(0)` so when the song is over there will ba an image created using the song's data.
+
+### Unable to use Class
+I tried to translate the code from a for loop to a more object based structure, but it didn't work. I am going to use the old `for loop` just for the demonstration. And I will probably add some more feature to the code.
+
+I used array to create class for my 30 circles:
+
+```
+int qtyCircles = 30;
+Circle[] circles = new Circle[ qtyCircles ];
+
+void setup () {
+//circle array
+  for (int i = 0; i < circles.length; i++) {
+    circles[i] = new Circle(random(width), freq, beat);
+  }
+}
+
+void draw () {
+	for (int i = 0; i < circles.length; i++) {
+		for (int n = 0; n < fftLin.specSize(); n+=50) {
+   		freq = fftLin.getBand(n)+height/2;
+   		circles[i].display();
+   }
+   
+   
+   //circles[i].display();
+   if (detector.isOnset()) {
+   		circles[i].animation();
+   		}
+   }
+}
+
+
+```
+I have two problems: <br>
+
+First, I have not yet figure out the map to calculate what band should I get for each frequency. <br>
+
+* The `for loop` in the reference code uses the `.specSize()` as it's parameter to set the times that it will loop. At the same time, it also uses the index as a full frequency spectrum indicator that brings out the band that the program needs to visualize.
+
+* this means that when I translate it into a code-base object, I have to seperate them, as you can see my attempt at:
+
+	```
+	for (int i = 0; i < circles.length; i++) {
+	   for (int n = 0; n < fftLin.specSize(); n+=50) {
+	   freq = fftLin.getBand(n)+height/2;
+	   circles[i].display();
+	   }
+	``` 
+which obviously did not work. <br>
+I need to calculate the math to make it work and did not have time for that because I overestimated my math skills
+
+
+Second, the `circles.animation` function requires way more complicated coding than I expected.
+
+* I treated it as the easing part that we used in one of the class challenges, and my logic is that every time Minim detects a beat, it will make it bigger by 5 pixels in radius. I think what I had mistaken was the visualizer changes every frame while easing require several frames to work.
+
+## Mar 30
+### Getting it ready
+
+This week I have been working on the visualization project and it is going well. I decided to use minim to extract a `beat` parameter, which will then be assigned to the y-coordinate of my shapes.
+
 
 ## March 26
 ### Update on Midterm Project!
