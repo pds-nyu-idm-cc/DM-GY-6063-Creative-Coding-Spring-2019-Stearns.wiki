@@ -1,3 +1,17 @@
+## Friday 29 March
+
+### Work in progress:
+
+The rotate mode has only the option to change between degrees and radians. There's no rotate(CENTER) mode to specify from where to calculate the rotation.
+I am happily surprised to find out that p5js supports obj files. Unfortunately, the initial setup has to be made with translate and rotate X, Y, Z functions. Again, on a negative note, texture images applied to an obj file do not behave predictably. An obj file downloaded from poly.google.com with its texture file doesn't load and visualize as expected on p5js.  
+
+
+## Tuesday 26 March
+
+###BOSE AR workshop
+On Tuesday, I was invited to participate in a small workshop in collaboration with the NYU Game Center. The studio was set to allow us to play-test Bose's new audio AR Glasses. The Glasses have three sensors (accelerometer,  gyroscope, magnetometer), bluetooth, microphone and of course bose's very own mini-speakers. The audio comes out near the lobe that - unless is played at max volume - the wearer is the only person to hear it. The sensors can be used to set a virtual object in space and have an audio source coming from the virtual object. While wearing the glasses, you can walk around the sound source and have the audio in your ears move based on your position.  
+
+Overall they are an exciting piece of tech, designed and put to production in about nine months - as one of the engineers revealed. I wasn't overly happy with the audio quality - but it might have been because I was wearing a small size. Packed up with those sensors, they become an oversize tracking device - almost like a Fitbit. I feel that for my everyday needs - to substitute my earphones potentially - they would be too much. They can't be used with cinema audio systems or home theater systems, but I guess that will change soon. 
 ## Friday 22 March
 
 I had this planned for the past two months, and finally, a week before its final day, I was able to visit the exhibition about the future of transportation called 'The road ahead: reimagining mobility' at the Cooper Hewitt Museum.
