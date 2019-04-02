@@ -1,5 +1,67 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, April 2, 2019
+### Journal 13: Midterm project process documentation
+
+In this journal, I will document the process of my project-making for midterm.
+
+Firt of all, I had the idea of making an AR selfie app for my UX Design class, which aims to make something for real people in Dumbo, Brooklyn, and addresses on climate change issues.
+
+My plan was to make an AR selfie app for Dumbo visitors to engage them explore the area by collecting AR selfie stickers at different spots. The stickers will only be unlocked on site. When they took the selfie, the app will automatically generated a climate-change-themed poster, saying something like "This is how Dumbo look like in 80 years due to the sea level rising caused by climate change." The app will be part of the "Dumbo Selfie Challenge" social campaign, like the ice bucket challenge, to get viral on internet and make some changes to help protect our planet.
+
+Here is an early [prototype](https://www.youtube.com/watch?v=ECLqdp6bo70).
+
+After a series of user testing, I figured that to make the stickers collectable, I need to cooperate with a popular franchise, like PokemonGo. So I chose Spongebob. 2019 happens to be Spongebob's 20th anniversary, and the undersea animation is a perfect match for showing Dumbo undersea.
+
+![](https://www.latimes.com/resizer/AXYvPAjRRvcTEjMwTfzkxGBgHEM=/800x0/www.trbimg.com/img-5c623424/turbine/la-et-hc-spongebob-20th-best-year-ever-2019021-001)
+
+To make the selfie app prototype, I found Daniel Shiffman's workshop materials on [Face Detection](https://github.com/JudeXSYD/Face-It) in Processing.
+
+There was a lot to read and watch, since everything was brand new to me. I even thought about using a screenshot of myself as a background instead of live camera with facial detection functions to focus on all the techniques I have already learned before midterm.
+
+But, after a week of playing back and forth of the preset examples, I figured out how to add images to my face and change the size of image according to the depth between me and the camera.
+
+I tried out the traditional square to crop the face, the emoji (of course), and even Kim Jeong-eun's face.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3b870f9619aff702a8b6e/1554233484517/Square.gif?format=1500w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3b8ec71c10b120c1ed805/1554233588449/Frog.gif?format=1500w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3b935355e980001da6c15/1554233659387/kim.gif?format=1500w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3bbc839259b00013e47b9/1554234320321/spongeface.gif?format=1500w)
+
+To make the app more interactive, I made a group of bubbles with Array and PVector. The bubbles will respond to mouse clicks and feels like the real bobbles undersea.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3b9b3e4966b6d86aadae2/1554233792987/Bubbles.gif?format=1500w)
+
+Everything looks great until I was trying to put everything together. First of all, Processing crashes every time when I tried to import two libraries at the same time. I presented my work in class and got help with enlarging the program storage.
+
+Secondly, when I was finally able to put everything together, the facial detection functions won't show up on the screen. I tried multiple ways of rearranging the code, but neither way works. So I have to get some help from the teaching assistant.
+
+The TA was super helpful. He told me the problem was the difference between video size and openCV size. They must remain exactly the same. He also showed me how to use pushMatrix and popMatrix to properly frame the images.
+
+The TA also showed me how to make simple animations by using PVector to rotate the stickers.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3bb5feb393132c371af93/1554234215745/spinning+frog.gif?format=750w)
+
+In the final product, I didn't use the stickers to cover the user's face, but to let the characters from Spongebob to stand on the user's shoulder.
+
+During the coding process, I also had some problems with the math, since the video needs to be scaled twice (e.x scale(2);) and pixels need to be translated horizontally to the right. (e.x translate(-200,0);) When I was trying to make the buttons, I have to put in the numbers to try out whether they are properly lined.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3bc3853450acb87cefc45/1554234429465/Screen+Shot+2019-04-02+at+3.46.48+PM.png?format=2500w)
+
+I also confused myself a little bit with the function of mouseClick. I imagined this prototype will be put in use of a smartphone application, so I coded mouseClick for all the interaction. When I try to reset the screen with mousePressed, I forgot it was also used for push away bubbles. So I realized I need to make separate buttons for each function.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3be694e17b62b6db24601/1554235173574/final+bubbles.gif?format=750w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3be9108522972c58b8627/1554235036608/patrick+star.gif?format=750w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3beb49b747a3a1ae07fd3/1554235069177/spongebob.gif?format=750w)
+
+In the end, I am very satisfied with the final product. I fulfilled my goal of making an AR selfie prototype that can load vector images according to facial detection; the stickers can be switched with buttons; the bubbles are interactive with user's touch; the photos can be saved with the camera icon... Now, I am confident to use variables, arrays, classes, conditional statements, and code some sort of interaction, and even teach myself how to do things that I didn't learn from the class. I still could not believe I could reach this point only half way through the semester. Of course, there are still a lot to improve with the code structure and readability. For example, I could have created a class for the buttons, instead of coding one by one. I could have leave one more spot for reseting the screen with no stickers. Still, I am super satisfied with what I am capable of doing right now, and I am super looking forward to what I can do in the following few weeks.
+
+
 ## Tuesday, March 12, 2019
 ### Journal 12: Midterm Update-Face Detection
 
