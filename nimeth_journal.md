@@ -1,4 +1,4 @@
-
+![](images/nimeth_images/newyork.jpg)
 ## Progress 3/25
 
 Since my brushes were first created in illustrator I am having trouble changing the colors. I went to Che-Yu to see if he can help me find a solution. We were using the load and update pixels but when it changed the color it still had black in it. I think I'm going to get have to make a library up top with different colors and link them to different keys. I still want to make some ink splatter key. I think I'll use the same logic I used for the Jackson Pollock Machine and just adjust the size and color of the dots. 
