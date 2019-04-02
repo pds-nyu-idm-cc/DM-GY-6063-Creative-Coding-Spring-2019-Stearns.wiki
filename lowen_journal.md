@@ -1,4 +1,4 @@
-## LIVE CODING AND ALGORAVES AND WALTZ BINAIRE
+## Live Coding and Algoraves and Waltz Binaire
 ### April 2
 
 I use to want to be a DJ but I lacked the commitment necessary to develop my craft. However, after doing research on algoraves and live coding, I think this is something I could do and do well. I am terrible at knowing what song to play next, but I can totally code and know how to make changes to reshape the result incrementally but still feel related and natural. I have never used Supercollider, Fluxus, ChucK, Impromptu or PureData but I also never used Processing before this semester started and I am getting pretty good. I think my DJ name would be DJ Lolo on the Stereo but I will workshop it.
