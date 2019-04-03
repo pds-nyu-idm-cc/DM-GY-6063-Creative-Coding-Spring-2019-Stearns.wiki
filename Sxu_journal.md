@@ -1,6 +1,31 @@
 #Silu Xu
 
 -
+##APRIL 4th-wk8
+###1.
+The process of doing this midterm project is more like painting than coding. I did the animation first and then finding the right sound. At first, I realized that it is not that easy to do animation in coding comparing to After Effect, and there is not much effect you can make. The final effect I imagined before was the animation happening for a while and then left a trail on the background. Then I found that for the animation to happen, I need to refresh the background every time or the the shape would leave every trail it makes while moving, but by doing that I cannot save the overall look of the painting. Thus, I decided to refresh the background only when the first key is pressed. 
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/wk8 2.png)refresh background
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/wk8 3.png)without refresh
+
+
+It took me a lot of time testing out what animation effect I can add to the painting and make everything look harmonious. The colour combination was inspired by the film colour tone in Wes Anderson’s  The Grand Budapest Hotel.
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/wk8 1.png)
+
+When I reached the fifth key, the whole picture became messy and distracting, since there were too much going on. Therefore I went back changing the scale of each animation, making a distinction between a major one and a minor one. 
+
+
+###2.
+One of the weird problems I encountered was the key buttons change their place once I pressed them. This only happened when I pressed the key “S” and “D”. They dragged the whole key button level up, while, when I clicked other keys, the original key buttons showed up. It took me a long time to find out the problems was I used “rectMode(CENTER);”. The coordinate system was changed completely by this, so the buttons were drawn according to another coordinate system.
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/wk8 4.png)
+
+Moreover, since I did not draw too many keys, I think using chords should be more easy to play with then single keys. The sound file I found online was either low quality or too short, so I played them in music software and export every single file.
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/wk8 5.png)
+
+
 ##March 12th-wk6
 ###1.
 ![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 2019-03-12 下午5.37.25.png)
