@@ -1,5 +1,25 @@
 # Iris Chen's Creative Coding Journal
 
+## Sunday, April 7th
+
+### Journal 21: Final Project Brainstorm
+
+In the past couple days I've been thinking what I want to do for the final project. I know that I want to build on the midterm—using particles and creating a flowing pattern—but I don't know what direction I want to take. 
+
+I was browsing some of the sites I usually get my inspiration from, and found an installation named **Waves of Light** by [teamLab](https://www.teamlab.art/). It's a 3D simulation of running water inspired by Japanese painting. 
+
+**Waves of Light**
+![](images/ychen_images/waves.jpeg)
+
+[See the video here](https://www.teamlab.art/w/waves-of-light/).
+
+This is a large installtion done by teamLab. I couldn't find any information on what programs they use. But they very briefly explain the creation of this piece:
+
+> The movement of waves in water is simulated in a computer-generated three-dimensional space. The water is expressed as a continuous body after calculating the interactions of hundreds of thousands of particles. To visualize the waves, the behavior of the particles of the water was then extracted and lines were drawn in relation to the movement of the particles. The wave created in a 3-D space is then turned into an artwork in accordance with what teamLab refers to as ultrasubjective space.
+
+Creating this simulation is definitely too complicated for me as of now, but I was thinking to turn my midterm project into a flowing pattern that's in a three-dimensional space. Perhaps adding some texture. Or perhaps I could also add a background music—some kind of white noise of water—to complement the visual.
+
+
 ## Sunday, March 31th
 
 ### Journal 20: Midterm Update - "tails"
