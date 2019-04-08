@@ -1,4 +1,17 @@
+## Refection 4/1
+
+I ran into a lot of problems while coding this drawing machine, but I am happy with the final product. Once I figured out how to load the brushes in and get the pushMatrix/ popMatrix to work it was simple to modify. The one problem that I still can not figure out is how to make the color change with load pixels. I think I was just not sure where to place it into the code. But even when I was working on it with Che-Yu, all the pixels were not changing color. Even though I could not figure it out this project was a great learning experience. 
+
 ![](images/nimeth_images/newyork.jpg)
+
+
+## Progress 3/30
+
+Over this weekend I tried a few different ways to try to make the brushes change colors. I went back to the way Che-Yu showed me, but it still wasn't working the way that I wanted it too. I know I should have reached out earlier to fix this problem. I think it has to do with using a png instead of building the brush directly in processing. 
+
+In the end, I just ended up creating three more png brushes in illustrator and changed the color their before loading it into processing. I achieved the look that I was going for with this method but I know it is not the most efficient way of coding and it is annoying if I want to change the color.
+
+
 ## Progress 3/25
 
 Since my brushes were first created in illustrator I am having trouble changing the colors. I went to Che-Yu to see if he can help me find a solution. We were using the load and update pixels but when it changed the color it still had black in it. I think I'm going to get have to make a library up top with different colors and link them to different keys. I still want to make some ink splatter key. I think I'll use the same logic I used for the Jackson Pollock Machine and just adjust the size and color of the dots. 
