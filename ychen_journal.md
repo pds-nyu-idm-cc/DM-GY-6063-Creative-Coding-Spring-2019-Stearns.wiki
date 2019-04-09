@@ -1,5 +1,18 @@
 # Iris Chen's Creative Coding Journal
 
+## Monday, April 8th
+
+### Journal 22: Final Project Brainstorm
+
+For the final project, I want to add some texture to my midterm project as well as sound/background noise. 
+
+Today I looked up some examples that have some sort of 3D effects.
+
+- [Dream Space Rain](https://www.openprocessing.org/sketch/378708) by Konstantin Makhmutov
+- [Wandering in Space](https://www.openprocessing.org/sketch/492680) by R.M
+
+
+
 ## Sunday, April 7th
 
 ### Journal 21: Final Project Brainstorm
