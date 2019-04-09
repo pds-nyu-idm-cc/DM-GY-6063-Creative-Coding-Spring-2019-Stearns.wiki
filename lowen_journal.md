@@ -1,3 +1,10 @@
+## Go DJ, that's my DJ
+### April 9
+
+I am going to live out one of my many dreams and become a DJ. DJ LoLo is the front runner but still workshopping my name. Sonic Pi will be my tool of choice as I figure out how to create the music I like to listen to when I go to clubs, usually a fusion of hip hop, R&B, dancehall, afro beats, and pop. I think I should be  able to at least 15 minutes for my set where my screen will be projected and I will have corresponding visuals. How will I do the visuals? I am not sure yet but I will figure out a way to make it interconnected and generate based on the variables of my Sonic Pi coding. I can see myself at music festivals or technology conference finale parties if it all goes well.
+
+Check out a hip hop live coding video [here](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwjZqdTe1sPhAhWJmeAKHdaRAKQQwqsBMAB6BAgJEAQ&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DURRrYq3d82Q&usg=AOvVaw0OKAgWXVwD6MjJQIZhzfx1)!
+
 ## Live Coding and Algoraves and Waltz Binaire
 ### April 2
 
