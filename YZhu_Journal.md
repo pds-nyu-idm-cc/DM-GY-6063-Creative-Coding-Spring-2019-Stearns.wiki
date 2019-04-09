@@ -3,7 +3,7 @@
 ## Tuesday, April 9, 2019
 ### Jouranl 15: Thoughts on Final Project
 
-For Final project, I want to keep explore on the live camera interaction artwork with Computer Vision and P5JS. I want to show my capability of creative coding in use of conditional loops, arrays, PVector, images, and imported libraries.
+For Final project, I want to keep exploring the live camera interaction artwork with Computer Vision and P5JS. I want to show my capability of creative coding in use of conditional loops, arrays, PVector, images, and imported libraries.
 
 Here are some of my ideas for final project, I will eventually pick one from the list below:
 
