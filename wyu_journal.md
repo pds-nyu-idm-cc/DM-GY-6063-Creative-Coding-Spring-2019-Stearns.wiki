@@ -1,5 +1,38 @@
 # Wen Yu's Creative Coding Journal
 
+## Friday April, 5th
+Today I have a more specific idea about what I want to. Instead of doing a realistic artwork, I prefer to present something more abstract with particles. To be more specific, in my previous work, I always try to make some scenario which based on reality, such as the birdstone and the button. But this time I would like to further my practice of the eat fish, which are built by bubbles to present the true fish. 
+
+### Inspirations
+
+
+![](images/wyu_images/particles.png)
+
+[link](https://www.openprocessing.org/sketch/678253)
+
+It inspires me of using different types of particles rather than just ellipse to present the artwork.
+
+___
+
+
+![](images/wyu_images/particles2.png)
+
+[link](https://www.openprocessing.org/sketch/672320)
+
+It inspires me of using nodes to present something like constellation. And I start to wonder whether I can use particles like rectangles to present it.
+
+But, I still need to solve the main problem: what actually I want to present or convey? I just know what kind of form I would like to use.
+
+:(sad about it
+
+
+
+
+## Wednesday April, 3rd
+Today I spend a long time in deciding my final project. To be honest, it is hard for me to find what I want to do. I would like to use particles to produce creative products, but which kind of form to present them still need time to think. I appreciated some artworks in Openprocesss, and I found nodes are really cool. The problem is that I still need to find what I want to present in my project rather than only nodes.
+
+
+
 ## Thursday March, 28th
 After having the chart with Stearns, I got some structure ideas about my project. His advice is really helpful and what's more, the code he gave me as example really provide me with specific way to build my bird and stone functions. I would like to use the game mode to present the idea of jingwei, and bcz my previous project is only presenting the bird, which is hard for others to understand it. Game structure is a good way to present a story. Thanks to Stearns' help, I feel great to continue to build my prototype of the story.
 
