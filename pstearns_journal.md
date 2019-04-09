@@ -1,5 +1,81 @@
 # Phillip's Creative Coding Journal
 
+## April 9th
+
+### UNSTAGRAM @ ON CANAL
+
+![](images/pstearns/unstagram.png)
+
+**What:** The premiere of a new video work by Phillip David Stearns<br>
+**Where:** Wallplay's ON CANAL project | 312-322B Canal St. NY, NY<br>
+**When:** April 11th, 2019 (opening @ 6:30) - Mid May
+
+## April 7th
+
+### Installation Day for Tauba Auerbach
+
+Progress on this project has been good. I was stuck on a motion control issue involving rotary encoders and feedback. Basically, the gear head motors Tauba selected were right for the job, but if we were to run them directly from the controller board using only pulse width modulation (PWM) for speed control, then at slower speeds, they would not have enough torque and would slip. The motors are equipped with rotary encoders that output a quadrature signal; two 50% duty cycle square waves, 90 degrees out of phase. This signal can be used to determine the position, direction, and by extension, speed of the motor.
+
+The flaw was in my approach, thinking that speed would be the factor I wanted to control. Speed should have had some relationship to the power, which is represented by number sent to the controller board to set the PWM driving the motion of the motors. Attempts to measure position and then control power to set the speed resulted in wild oscillations, overshoots an fault messages from the controller board (over current).
+
+The solution was to solve precise positioning of the motor. If I could have the motor reliably move, stop, and hold on a position, then speed would be a factor of how frequently and by how much I adjust the target position. This was achieved by making power proportional to the distance from target and speed dependent on position. Position was key and came down to this:
+
+```
+float distance = (m1NextPos - m1PosComp); // calculate the distance between current position and target
+m1Power = ease(m1Power, constrain(powerScalar * distance, -200, 200), powerEasing); // calculate and ease to  new power setting
+if ((abs(m1Power) < powerCutoff) && (abs(m1Speed) < speedCutoff) ) { 
+	m1Power = 0; // if the motor is close enough to the target, kill power to prevent whining and oscillation
+}
+md.setM1Speed(m1Power); // apply power settings to motor
+stopM1OnFault(); // if something goes wrong (over current) stop!
+```
+
+## April 6th
+
+### Hack The Box @ Hack Manhattan
+
+We are still working on the same box but made some good progress. The credentials we found from the previous session eventually got us into the database, but we had to choose the right too and the right options for it to work. I had worked on this box a bit during the time between teaching and working with Tauba but found most of that time was spent learning how to navigate the database.
+
+As it turns out, the database contents were totally useless. The next step was to use access to the database to setup a scenario that would allow us to capture credentials. With three of us all working on the problem, we were able to retrieve newer shinier credentials. By the end of the day, I managed to use these to get a user privilege shell.
+
+Nest step: root!
+
+## Saturday March 30th
+
+### Hack The Box @ Hack Manhattan
+
+Meeting up against with the crew at Hack Manhattan for my third box. This box is a bit more difficult than the previous two and offers an entirely different attack surface. A quick scan reveals a file sharing service, and database and possible remote admin tool.
+
+We spent a good 4 hours enumerating the services and puling together clues. We still don't have user access to the system yet.
+
+Some of the tools we used:
+
+* Impacket python library
+* nmap
+* smbclient
+* rpcclient
+* metasploit
+* libre office
+
+We found some credentials and know that our next step is to access the database, but haven't found the right tool for the job.
+
+## Wednesday March 27th
+
+### Motion Control for Tauba Auerbach
+
+A favorite artist of mine, [Tauba Auerbach](http://www.taubaauerbach.com/), recently reached out about working on a piece for an exhibition planned for April 12th at the Artist's Institute. If you're not familiar with her work, you should really check it out. I may have even posted it as inspiration or used some of her images in past lectures.
+
+![](images/pstearns/tauba.png)
+
+The piece is simple, involving two motors and a peristaltic pump to coat a suspended from made with steel cable with bubble soap and to gently part those cables to form a membrane. I've done very basic work with motion control in the past, but not quite in this context, so it'll be challenging and exciting. Many firsts for all involved as this is Tauba's first robotic/kinetic sculpture (if you don't count the giant pipe organ!).
+
+The tools I'll be using are:
+
+* [Arduino UNO v3](https://www.pololu.com/product/2191)
+* [Gear Head Motors](https://www.pololu.com/product/2827)
+* [Dual G2 Arduino Shield](https://www.pololu.com/product/2517)
+* [Peristaltic pump](https://www.amazon.com/gp/product/B071F46P44/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+
 ## Sunday March 24th
 
 ### Hack The Box @ Hack Manhattan
