@@ -1,7 +1,26 @@
 #Silu Xu
 
 -
-##APRIL 4th-wk8
+##APRIL 9th-wk10
+###1.
+I really like this painting "a Sunday afternoon on the island of La Grande Jatte" by Seurat. It led to a controversial debate about the pointillist technique at that time. I like the way pointillist technique sketch the contours of a vague yet meticulous way. You can’t see anything if you step too close, but every dots make sense and compose into a large picture together. I think the charm of pixel art is to take a step back and enjoy the overall effect. I am thinking to write a particular drawing style to reproduce some famous artwork in the past.  
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/default.jpg)
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/f4007deb-311a-460c-a879-1a480aa91954_car_7x5.gif)
+pixel art animations by DIEGO SANCHES
+
+
+###2.
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/4196249502_75735c26c6_b.jpg)
+
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/4249374525_7eac5175e3_o.png)
+Those images are made by the stippling algorithm artist robert Hodgin writes. The stippling algorithm changes the loaded image into dot patterns. 
+
+
+
+[http://roberthodgin.com/stippling/]()
+
+##APRIL 4th-wk9
 ###1.
 The process of doing this midterm project is more like painting than coding. I did the animation first and then finding the right sound. At first, I realized that it is not that easy to do animation in coding comparing to After Effect, and there is not much effect you can make. The final effect I imagined before was the animation happening for a while and then left a trail on the background. Then I found that for the animation to happen, I need to refresh the background every time or the the shape would leave every trail it makes while moving, but by doing that I cannot save the overall look of the painting. Thus, I decided to refresh the background only when the first key is pressed. 
 
