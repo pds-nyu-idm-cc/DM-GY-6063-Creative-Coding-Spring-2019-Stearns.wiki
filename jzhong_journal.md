@@ -1,5 +1,17 @@
 # James's Creative Coding Journal
 
+## April 9
+
+### Round Table + Final project idea
+For the final project, I am making a live visual design tool based on the audio visualizer I made for the MidTerm. As a musician and an employee of an event venue, I realized that a lot of indie artists and bands have limited resources. Spending all their time and efforts on making their music good, they would not be able to make their visuals. My product (name still pending) allows the musicians to create live graphics using their music. With a few changes in the codes, they will be able to design a background visual display to compensate their music.
+
+The applications of this tool will not be limited to background graphics in live music performances. It can be used to automate light settings, creating mood/atmosphere in cafes and bars, or even homes with smart appliances. 
+
+To transform from my mid-term project to the final, I will need to redesign the program as a utility instead of a piece of art. I am going to make the graphics more subtle so that they will be more suited as background visuals. I am going to add more patterns/screens, as well as  interactive controls, so that the users can switch back and forth and tweak settings on-the-fly. And lastly, althought I haven't had an idea how should I approch this, I plan to make the program live music compatible. Currently, it only support audio file which can be imported, opened, and analyzed before executing it. But if I would be successful with this creation, I will make it compatible with programs such as the Sonic Pi, or even LiveStage.
+
+I got the inspiration from last weeks research presentation, in which the programmers DJ'ed and coded graphics at the same time. I am essentially making a more approachable version of it and will only require a little coding (or no coding) techniques.
+
+
 ## April 2
 
 ### Complete project
