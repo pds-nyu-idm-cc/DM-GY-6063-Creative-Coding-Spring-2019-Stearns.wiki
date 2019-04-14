@@ -1,3 +1,49 @@
+## Go DJ, that's my DJ
+### April 9
+
+I am going to live out one of my many dreams and become a DJ. DJ LoLo is the front runner but still workshopping my name. Sonic Pi will be my tool of choice as I figure out how to create the music I like to listen to when I go to clubs, usually a fusion of hip hop, R&B, dancehall, afro beats, and pop. I think I should be  able to at least 15 minutes for my set where my screen will be projected and I will have corresponding visuals. How will I do the visuals? I am not sure yet but I will figure out a way to make it interconnected and generate based on the variables of my Sonic Pi coding. I can see myself at music festivals or technology conference finale parties if it all goes well.
+
+Check out a hip hop live coding video [here](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwjZqdTe1sPhAhWJmeAKHdaRAKQQwqsBMAB6BAgJEAQ&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DURRrYq3d82Q&usg=AOvVaw0OKAgWXVwD6MjJQIZhzfx1)!
+
+## Live Coding and Algoraves and Waltz Binaire
+### April 2
+
+I use to want to be a DJ but I lacked the commitment necessary to develop my craft. However, after doing research on algoraves and live coding, I think this is something I could do and do well. I am terrible at knowing what song to play next, but I can totally code and know how to make changes to reshape the result incrementally but still feel related and natural. I have never used Supercollider, Fluxus, ChucK, Impromptu or PureData but I also never used Processing before this semester started and I am getting pretty good. I think my DJ name would be DJ Lolo on the Stereo but I will workshop it.
+
+As for Waltz Binaire, which is a great play on the word binary and the waltz to show a dance between humans and technology, I feel in awe. People are so creative and this is a testament. The [Narciss](https://player.vimeo.com/video/273373088) project is absolutely stunning and I never would have thought to put an AI machine in front of a mirror. My first thought would be that it would explode as I watch too much television. Yet, this was eloquent and felt like I was seeing a creature gain consciousness. Absolutely amazing. My next trip to Berlin, I will totally check it out.
+
+[Presentation without a lot of words](https://www.canva.com/design/DADV_StxxZo/oTH05rxu7IvOvBLabQdjig/view?utm_content=DADV_StxxZo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
+
+[Presentation with a lot of words](https://www.canva.com/design/DADV-6jv5gE/RbD1EofLKzPRYgb9HCbVzQ/view?utm_content=DADV-6jv5gE&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
+
+## Letter Learner lives! (but in a different way)
+### April 1
+
+Goodness. I make such high expectations for myself without considering constraints such as time and sleep. I wanted to change the world with Letter Learner but I didn't realize a week is not enough time. It is okay. I still love myself for all that I am and all that I am not. So what happened? I was able to change the letters to images with creatures who have corresponding names. The vector files were procured from Freepik with whom I have a premium account. Then I made the home screen more user friendly including a logo and some of the characters appearing on the screen. I also added some background music to make it extra kid friendly. 
+
+I am satisfied with the final result but I know there is always room for improvement. A great professor once told me make sure its done over perfect. Technically this has been done for a month.
+
+
+## Encouragement comes when you least expect it
+### March 26
+Whew. Today I had the worst headache ever. Maybe the pigtails I put in my hair today were too tight? Maybe my glasses were really starting to kill me from the bridge of my nose inward. Maybe my mind is just tired. Either way, my attention span in my EdTech course was virtually non-existent until Jan Plass began his guest lecture an hour in.
+
+I never heard of him and did not know he is the inaugural holder of the Paulette Goddard chair in Digital Media and Learning Sciences in Steinhardt or that he co-directs the Games for Learning Institute and is the founding director of the CREATE Consortium for Research and Evaluation of Advanced Technology in Education. I feel as though my course selection for this semester was specifically curated for what I needed to be exposed to in order to grow and truly work in this field digital media and child learning. He found his choir in me today as he preached a sermon I needed to hear (again).
+
+He shared his desgn process (below), which was great as you can always improve your own process. My includes lots of research and guess & checks. But what captivated me most was this formula to guide development:
+
+- Im developing a _____ (why?)
+- with the main feature ___ (why?)
+- in order to help people who are ______ (what are their characteristics?)
+- become better at _____ (how was this chosen?)
+
+He called it his logic model and I used my Letter Learner game as an example to share with the class. I soon learned that I technically did not make a game (games have points and goals to achieve, my Letter Learner generates images and plays sounds on key pressing). I learned the importance of media selection and how people over complicate things often by selecting new technologies just because they are new, or even a technology at all when physical/traditional mediums could be just as effective. I also learned that you are not recreating the wheel. There is research available on about everything with data available on its effectiveness. If a learning theory was disproven ten years ago, please don't think it will magically start working for you and your users.
+![Image of Jan Plass' design process](http://i66.tinypic.com/2lm5hzs.png)
+
+I felt pretty defeated today. I felt very tired. I also felt like this was all worth it though as I finalize Letter Learner and my first child learning experience. I want to do more research into what makes children learn the alphabet best and update the imagery to be more engaging as well as re-record th voice with my own. I have seen research on why a woman's voice is better for these kind of interactions (i.e. Siri) but I want to have real references and findings for each design choice I make. I also started working on a new interface for the home screen via Illustrator and vectors obtained from FreePik (below). It is going to be great. I feel it.
+
+![Image of new start screen draft with characters](http://i64.tinypic.com/1zmk1hk.jpg)
+
 ## The Development of Letter Learner
 ### March 12
 Everything happens for a reason but I feel as though I wasted valuable time on researching platformer games that could have been used to perfect my Letter Learner (copyright soon pending). I found that using vectors to draw the letters opposed to stock images would allow me more control over the coloring and patterns with user input . I know interactivity was a necessity to keep child engagement so redrawing the texture on repreated key presses seemed great. Children love [textures](https://www.modernmom.com/different-kinds-of-textures-for-children-123633.html) and I am thinking of them first. Next, I needed sound. 

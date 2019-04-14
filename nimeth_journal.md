@@ -1,3 +1,30 @@
+## Refection 4/1
+
+I ran into a lot of problems while coding this drawing machine, but I am happy with the final product. Once I figured out how to load the brushes in and get the pushMatrix/ popMatrix to work it was simple to modify. The one problem that I still can not figure out is how to make the color change with load pixels. I think I was just not sure where to place it into the code. But even when I was working on it with Che-Yu, all the pixels were not changing color. Even though I could not figure it out this project was a great learning experience. 
+
+![](images/nimeth_images/newyork.jpg)
+
+
+## Progress 3/30
+
+Over this weekend I tried a few different ways to try to make the brushes change colors. I went back to the way Che-Yu showed me, but it still wasn't working the way that I wanted it too. I know I should have reached out earlier to fix this problem. I think it has to do with using a png instead of building the brush directly in processing. 
+
+In the end, I just ended up creating three more png brushes in illustrator and changed the color their before loading it into processing. I achieved the look that I was going for with this method but I know it is not the most efficient way of coding and it is annoying if I want to change the color.
+
+
+## Progress 3/25
+
+Since my brushes were first created in illustrator I am having trouble changing the colors. I went to Che-Yu to see if he can help me find a solution. We were using the load and update pixels but when it changed the color it still had black in it. I think I'm going to get have to make a library up top with different colors and link them to different keys. I still want to make some ink splatter key. I think I'll use the same logic I used for the Jackson Pollock Machine and just adjust the size and color of the dots. 
+
+![](images/nimeth_images/picture1.jpg)
+
+
+## Getting the brush styles right 3/21
+
+Over spring break I was testing out different brush styles. At first, I thought all of the brushes looked the same but then I started to change the height and widths. That's when I started to see the different styles more clearly. I also figure out how to make the screen full size and created a key to "erase" the drawing by pressing 'e'. I wasn't sure how to figure out the key for delete but I'm still looking into it! This is the progress that I made so far.
+
+![](images/nimeth_images/pricture2.jpg)
+
 ## Progress 3/12
 
 Yesterday I went to see Che-Yu Wu (our TA) and we talked through how to start to program the different brushes. In the examples that we went through we used the moused pressed function to make the start drawing different line and he taught me if-else statements to change to different brushes. I'm trying to take what we talked about yesterday and apply svg images to create a variety of brush strokes. 

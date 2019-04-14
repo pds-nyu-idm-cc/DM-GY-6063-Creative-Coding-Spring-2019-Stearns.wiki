@@ -1,5 +1,227 @@
 # Phillip's Creative Coding Journal
 
+## April 9th
+
+### UNSTAGRAM @ ON CANAL
+
+![](images/pstearns/unstagram.png)
+
+**What:** The premiere of a new video work by Phillip David Stearns<br>
+**Where:** Wallplay's ON CANAL project | 312-322B Canal St. NY, NY<br>
+**When:** April 11th, 2019 (opening @ 6:30) - Mid May
+
+## April 7th
+
+### Installation Day for Tauba Auerbach
+
+Progress on this project has been good. I was stuck on a motion control issue involving rotary encoders and feedback. Basically, the gear head motors Tauba selected were right for the job, but if we were to run them directly from the controller board using only pulse width modulation (PWM) for speed control, then at slower speeds, they would not have enough torque and would slip. The motors are equipped with rotary encoders that output a quadrature signal; two 50% duty cycle square waves, 90 degrees out of phase. This signal can be used to determine the position, direction, and by extension, speed of the motor.
+
+The flaw was in my approach, thinking that speed would be the factor I wanted to control. Speed should have had some relationship to the power, which is represented by number sent to the controller board to set the PWM driving the motion of the motors. Attempts to measure position and then control power to set the speed resulted in wild oscillations, overshoots an fault messages from the controller board (over current).
+
+The solution was to solve precise positioning of the motor. If I could have the motor reliably move, stop, and hold on a position, then speed would be a factor of how frequently and by how much I adjust the target position. This was achieved by making power proportional to the distance from target and speed dependent on position. Position was key and came down to this:
+
+```
+float distance = (m1NextPos - m1PosComp); // calculate the distance between current position and target
+m1Power = ease(m1Power, constrain(powerScalar * distance, -200, 200), powerEasing); // calculate and ease to  new power setting
+if ((abs(m1Power) < powerCutoff) && (abs(m1Speed) < speedCutoff) ) { 
+	m1Power = 0; // if the motor is close enough to the target, kill power to prevent whining and oscillation
+}
+md.setM1Speed(m1Power); // apply power settings to motor
+stopM1OnFault(); // if something goes wrong (over current) stop!
+```
+
+## April 6th
+
+### Hack The Box @ Hack Manhattan
+
+We are still working on the same box but made some good progress. The credentials we found from the previous session eventually got us into the database, but we had to choose the right too and the right options for it to work. I had worked on this box a bit during the time between teaching and working with Tauba but found most of that time was spent learning how to navigate the database.
+
+As it turns out, the database contents were totally useless. The next step was to use access to the database to setup a scenario that would allow us to capture credentials. With three of us all working on the problem, we were able to retrieve newer shinier credentials. By the end of the day, I managed to use these to get a user privilege shell.
+
+Nest step: root!
+
+## Saturday March 30th
+
+### Hack The Box @ Hack Manhattan
+
+Meeting up against with the crew at Hack Manhattan for my third box. This box is a bit more difficult than the previous two and offers an entirely different attack surface. A quick scan reveals a file sharing service, and database and possible remote admin tool.
+
+We spent a good 4 hours enumerating the services and puling together clues. We still don't have user access to the system yet.
+
+Some of the tools we used:
+
+* Impacket python library
+* nmap
+* smbclient
+* rpcclient
+* metasploit
+* libre office
+
+We found some credentials and know that our next step is to access the database, but haven't found the right tool for the job.
+
+## Wednesday March 27th
+
+### Motion Control for Tauba Auerbach
+
+A favorite artist of mine, [Tauba Auerbach](http://www.taubaauerbach.com/), recently reached out about working on a piece for an exhibition planned for April 12th at the Artist's Institute. If you're not familiar with her work, you should really check it out. I may have even posted it as inspiration or used some of her images in past lectures.
+
+![](images/pstearns/tauba.png)
+
+The piece is simple, involving two motors and a peristaltic pump to coat a suspended from made with steel cable with bubble soap and to gently part those cables to form a membrane. I've done very basic work with motion control in the past, but not quite in this context, so it'll be challenging and exciting. Many firsts for all involved as this is Tauba's first robotic/kinetic sculpture (if you don't count the giant pipe organ!).
+
+The tools I'll be using are:
+
+* [Arduino UNO v3](https://www.pololu.com/product/2191)
+* [Gear Head Motors](https://www.pololu.com/product/2827)
+* [Dual G2 Arduino Shield](https://www.pololu.com/product/2517)
+* [Peristaltic pump](https://www.amazon.com/gp/product/B071F46P44/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+
+## Sunday March 24th
+
+### Hack The Box @ Hack Manhattan
+
+This weekend I met up with a member of Hack Manhattan to take on the next Hack the Box challenge. This time it was just the two of us, with little to no experience either building or breaking web apps and this box was all about real world vulnerabilities in web apps.
+
+Though rated as easy, it was tough to get the initial foothold into the system. As usual, it seemed like a.) there was more than one way to hack the box, b.) there were loads of red herrings, especially if you didn't know what to look for. My coding experience in Processing and P5.js, didn't really get me too far at all. It was my prior experience tinkering with Python that really came in handy, though you really had to have some familiarity with PHP, JavaScript, API requests, Python, and C++.
+
+Some of the tools I used in the challenge:
+
+* Nmap (Network Mapper)
+* Firefox running foxyproxy + web developer tools
+* BURP Suite
+* Python
+* gcc compiler
+* msfvenom - metasploit payload generator
+
+It looked like one of the last vulnerabilities could be exploited using metasploit. Al though I have gotten comfortable enough with the metasploit console for recond and initial exploitation, I had never worked with meterpreter sessions before so I gave that a shot. I managed to start a reverse shell on the box, open a session in metasploit and upgrade it to a meterpreter session, but wasn't able to do anything with it. Still have a lot to learn there.
+
+Hack the Box has a policy about not publishing hints or specifics about the boxes until they're retired, so I can't really get much more into it than this.
+
+## Friday March 22nd
+
+### This is Joe...
+
+![Insert Picture of Joe Here](images/ptearns/joe.png)<br>
+Name changed to protect identity.
+
+Joe, or Joe's brother, left an old hard drive of their's in a publicly accessible e-waste recycling deposit. This wouldn't be a problem if the drive had been properly erased before being disposed of.
+
+### Don't Be Like Joe!
+
+![](images/pstearns/drive.jpg)
+
+What was on Joe's drive? Thankfully not anything beyond 2012, but still, there was a lot that Joe left exposed by not properly erasing his drives before disposing of them. Yes, I looked. Being naturally curious, I poked around, but I wasn't looking for nudie photos (I didn't find any. Joe is a respectful gentleman). I was after information that a.) would allow someone to steal Joe's identity, b.) information that would give a motivated individual access to Joe's passwords at other places, like work.
+
+Here are some keys items I want to focus on:
+
+* Scans of IDs: Passport, Driver's License...
+* Tax Forms
+* Apple Keychain
+
+### Identity Theft
+
+Tax documents have a lot of personal information, from past addresses, places of employment, income, social security number and possibly personal information about spouses, property ownership or investments.
+
+For malicious actors, someone else's personal data is a ticket to doing other more nefarious things. An ex of mine had her identity stolen and had to go through additional screening (private interview and identity verification) whenever returning from an international trip. A minor inconvenience, but this all illustrates a bigger point:
+
+Your identity is valuable and you should protect it.
+
+### Credentials
+
+Leaving your credentials accessible to malicious actors or choosing weak passwords is literally giving someone else the ability to take over your online identity, not only to impersonate you, but to possibly block you from your social media accounts and wipe out all of your activity on accessible platforms.
+
+What's that? Everything is safe because you store it in your keychain? Well... it's only as safe as your password is strong.
+
+### Cracking the Safe
+
+I'm known for advocating for the use of a password manager and sometimes get asked why I don't just use the Apple Keychain. The number one reason is that they're vulnerable to brute force attacks.
+
+Brute force attacks involve using a program to try out a lot of different password combinations until one works. The code to do this is readily available online. I found a python script [here](https://github.com/ziman/keychain-bruteforce).
+
+Python come installed on most MACs so setting up to use this is simple, even if you've never used the terminal before. Hint: these steps involve running commands in terminal.
+
+1. Press `command+spacebar` and type `terminal`, press enter when Terminal.app is selected.
+2. You need `git`. Not sure if you have it? Run `git --version`. If get a "command not found", checkout this [installation guide]().
+3. Change to a directory to clone `keychain-bruteforce`. Something like `cd /usr/local/opt` is good.
+4. Clone the repository: `git clone https://github.com/ziman/keychain-bruteforce.git`
+5. Change to the cloned directory: `cd keychain-bruteforce`
+6. Run `python bruteforce.py` to run the script and you should get the following output:
+
+```
+usage: bruteforce.py [-h] -w WORDLIST [keychain]
+```
+
+You need to supply the path to the wordlist and the keychain file. There's a way to generate ta wordlist using the `mkwordlist.py`, but I opted for using a well known list of plaintext passwords exposed in the hack of RockYou.com ([checkout the story behind RockYou](https://darknetdiaries.com/episode/33/)).
+
+In the end, the command I ran looked like this:
+
+```
+python /bruteforce_threaded.py -w rockyou.txt login.keychain
+```
+
+And off it went! The RockYou list has over 14 million passwords. You should never use these passwords as they're as good as not having one. So how long was it going to take my laptop to crunch through all 14 million? As written, 7-8 days. A while but I could just leave a dedicated computer running this program and if the password is in the list, it would find it.
+
+But I'm impatient and lazy, and had enough experience with python that I wrote a version of the script that utilizes the CPU better through a technique called multi-threading
+
+![](images/pstearns/python_brute_forcer.png)
+
+So did I find it? Yes... in just under 8 minutes... and guess what it was...
+
+![](images/pstearns/nice_password_bro.png)
+
+But did it actually work? Can we unlock the keychain with this? Let's try it out on the gmail account entry.
+
+![](images/pstearns/gmail.png)
+
+Nope. This did not disappoint. Not. One. Bit. Joe has a great sense of humor, but downright... poopy password habits.
+
+OK so now we're getting to the lessons learned:
+
+1. Securely erase your media before recycling. Ideally though, you should encrypt your data with a strong password in the event of theft or misplacement.
+2. Use a password manager. No, not keychain, not a plaintext file with all your easily brute forceable [permutations](https://github.com/madglory/permute_wordlist). Something like LastPass or 1Password.
+3. Use Two Factor Authentication wherever you can and all the time. This will ensure that if someone does get a hold of your credentials, that they'll have to clear another hurdle and you should setup your accounts to receive an alert when this activity is detected.
+
+Has your email address been involved in a breech? Are your passwords exposed? Find out the answers to these questions and more at [Have I Been Pwned](https://haveibeenpwned.com/)
+
+## Thursday March 21st
+
+### Interactive Display for Harrison and Star
+
+I'm doing some preliminary research for a potential project with Harrison and Star. The project is to create an interactive display that captures peoples' portraits in a network graph. It would be presented on a large screen in a conference and simple to interact with.
+
+So far I've been exploring ways of causing particles to gravitate to regions of an image, directly applying some of the ideas in the previous post to live camera feed. The first step is to get the video into processing, then convert it to grey scale and make the dark region pull nearby particles toward them.
+
+### Setup: Gathering Materials
+
+I installed the Processing foundation's **video** library to import my web camera's video stream into my sketches. The idea being that I'd convert the image to greyscale and use the brightness as the force field to move points around. After that I'd work to see how well the system created a sense of a face or shapes as particles, then as network graphics.
+
+We covered libraries just before break, but didn't really go over it in detail. I've put together a guide so that you can import libraries to give you access to extended features to explore and integrate into your projects. Check out the [Library quick guide]().
+
+### Process: Chasing ideas
+
+My process starts with a question or an idea. This particular project started as a prompt from a prospective client to create an interactive work that doubles as a photo booth, in the style of another artist.
+
+Generally when I do client work, as long as it isn't too close to my art practice, I'm able to keep things separate and they each fulfill me in different ways. I'm drawn to the challenges of translating something that is visually beautiful into a set of instructions that have their own emergent and surprising results.
+
+This kind of work is very process oriented. First there is a question of whether a thing can be done. The presumption is always "probably", but then the task must be described in terms of how to approach representation in terms of processes.
+
+### Exploration: Tests
+
+![](images/pstearns/test_01.GIF)<br>
+This is the initial test mapping brightness to a topology and using that to roll balls to dark areas.
+
+![](images/pstearns/points.png)<br>
+Let's remove the image and see whether we can make out my face.
+
+![](images/pstearns/networks.png)<br>
+Drawing lines between points that are close, but not too close.
+
+![](images/pstearns/edges.png)<br>
+This didn't work out too well. Was using convolution to create dark edges, but points get stuck in the noise.
+
+
+
+
 ## Wednesday March 20th
 
 ### Image and PVectors

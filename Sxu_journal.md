@@ -1,13 +1,56 @@
-#Silu Xu
+# Silu Xu
 
--
-##March 12th-wk6
-###1.
+## APRIL 9th-wk9
+### 1.
+I really like this painting "a Sunday afternoon on the island of La Grande Jatte" by Seurat. It led to a controversial debate about the pointillist technique at that time. I like the way pointillist technique sketch the contours of a vague yet meticulous way. You can’t see anything if you step too close, but every dots make sense and compose into a large picture together. I think the charm of pixel art is to take a step back and enjoy the overall effect. I am thinking to write a particular drawing style to reproduce some famous artwork in the past.  
+![](images/SXu-images/default.jpg)
+
+![](images/SXu-images/f4007deb-311a-460c-a879-1a480aa91954_car_7x5.gif)
+pixel art animations by DIEGO SANCHES
+
+
+### 2.
+![](images/SXu-images/4196249502_75735c26c6_b.jpg)
+
+![](images/SXu-images/4249374525_7eac5175e3_o.png)
+Those images are made by the stippling algorithm artist robert Hodgin writes. The stippling algorithm changes the loaded image into dot patterns. 
+
+
+
+[http://roberthodgin.com/stippling/]()
+
+## APRIL 2th-wk8
+### 1.
+The process of doing this midterm project is more like painting than coding. I did the animation first and then finding the right sound. At first, I realized that it is not that easy to do animation in coding comparing to After Effect, and there is not much effect you can make. The final effect I imagined before was the animation happening for a while and then left a trail on the background. Then I found that for the animation to happen, I need to refresh the background every time or the the shape would leave every trail it makes while moving, but by doing that I cannot save the overall look of the painting. Thus, I decided to refresh the background only when the first key is pressed. 
+
+![](images/SXu-images/wk8 2.png)refresh background
+
+![](images/SXu-images/wk8 3.png)without refresh
+
+
+It took me a lot of time testing out what animation effect I can add to the painting and make everything look harmonious. The colour combination was inspired by the film colour tone in Wes Anderson’s  The Grand Budapest Hotel.
+![](images/SXu-images/wk8 1.png)
+
+When I reached the fifth key, the whole picture became messy and distracting, since there were too much going on. Therefore I went back changing the scale of each animation, making a distinction between a major one and a minor one. 
+
+
+### 2.
+One of the weird problems I encountered was the key buttons change their place once I pressed them. This only happened when I pressed the key “S” and “D”. They dragged the whole key button level up, while, when I clicked other keys, the original key buttons showed up. It took me a long time to find out the problems was I used “rectMode(CENTER);”. The coordinate system was changed completely by this, so the buttons were drawn according to another coordinate system.
+
+![](images/SXu-images/wk8 4.png)
+
+Moreover, since I did not draw too many keys, I think using chords should be more easy to play with then single keys. The sound file I found online was either low quality or too short, so I played them in music software and export every single file.
+
+![](images/SXu-images/wk8 5.png)
+
+
+## March 12th-wk6
+### 1.
 ![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 2019-03-12 下午5.37.25.png)
 
 I suddenly have the idea that, instead of choosing from the real keyboard and drawing keyboard on screen, why don't we combined them? The user can choose either using physical keyboard or mouse sliding to create a sequence of sound. 
 
-###2.
+### 2.
 
 I do some research on music simulator, and there is a lot going on already. One of the simulator call “sampulator” inspired me for its simplicity. It does not add a single sound like other ones. To help music beginner makes good music in a short time, some of the sounds that a single button generate actually contain a sequence of sound, a chord. It also adds human voice on the bottom line of keys. Maybe I can use some sound other than a single instrument one too! even nature sound!
 
@@ -17,7 +60,7 @@ I do some research on music simulator, and there is a lot going on already. One 
 
 
 
-##March 7th-Midterm project description
+## March 7th-Midterm project description
 Experience:
 
 My project idea is to create a keyboard that you can make sound music and visual music at the same time. When you press a key, it will generate a single sound and an animated shape showing on screen. I might use the piano’s sound. There are different shapes and animation connected to each key. The shapes will pop up randomly at every corner. I have not decided to relate to the real key on a computer keyboard or draw the keys as buttons on the screen. If they are on screen, I will choose “move the mouse above it to trigger it” instead of  “click on it.” since that might add more fluency on the playing. 
@@ -41,11 +84,11 @@ I think coding bring more possibilities for existing classic musical instruments
 
 
 
-##March 5th-wk5
-###1.assignment
+## March 5th-wk5
+### 1.assignment
 I see Rafael Rozendaal's "intotime" work, and that inspire me to do a art that you can click everywhere.I came from a south part where it is always warm, so recent weeks are the time that I see most of the snow in my life. 
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/giphy.gif
+![](images/SXu-images/giphy.gif
 )
 
 I decided to draw snow-like practicles on screen. Since this assignment was focus on button, I tried to add another button on the screen to change the snow particles or have other functions. However, I didn't find a way to keep both mousepressed function :"cliker everywhere to show snow" and "click a button area," not sure If we can do that. I found that p5js can directly add a "button" without defining that area. Wish I can do that lol.
@@ -53,8 +96,8 @@ I decided to draw snow-like practicles on screen. Since this assignment was focu
 Then, I switched from mousepressed to keypressed, and added color change to the snow. The snow looked like confetti from the sky in holiday event. However, some weird twinkle effect showed once the particle come, and I didn't find a solvent for that. 
 
 
-###Lillian Schwartz
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/large_Schwartz_Screen_Shot_2018-09-20_at_6.59.29_PM.png)
+### Lillian Schwartz
+![](images/SXu-images/large_Schwartz_Screen_Shot_2018-09-20_at_6.59.29_PM.png)
 Lillian Schwartz, Newtonian I, 1978
 
 Lillian F. Schwartz is an American artist considered a pioneer of computer-mediated art.
@@ -67,63 +110,63 @@ She uses New pixel-editing techniques to extend the psychology of perception.
 
 
 
-##February 26th-wk4
-###1. Inspiration
+## February 26th-wk4
+### 1. Inspiration
 
 Since the first step of the assignment is trying to reproduce an artist’s style, the first artist who has a strong personal style that came to my mind is Andy Warhol. As a significant person in pop art, he is famous for creating screen-printing identical images many times, each has a slight difference. And he gives different colour combinations for the same image. All of his style characteristics seem to fit for computer art. 
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/165969.jpg)
+![](images/SXu-images/165969.jpg)
 [https://whitney.org/collection/works/3253]()
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/Coke_4-1353447993m.jpg)
+![](images/SXu-images/Coke_4-1353447993m.jpg)
 
-###2. Assignment
+### 2. Assignment
 
 This week, after watching many tutorials and got the help from TA, I finally have some sense of the structure and logic of coding. 
 A challenge I am facing is the learning pace is too fast for me. Not only I don't know how to use a new method but also I am not sure what can it do. 
 
 To imitate Andy Warhol's style, my first idea was to put in an image and change the colour, hue, and etc. I liked the blue coke bottle piece I saw at the Whitney Museum, so I want to reproduce that.  Then I noticed that it was difficult to find the exact area of the bottle, so I decided to draw a bottle-like shape as a compromise. I wrote my drawing machine with a for loop to draw the image, but we need to use recursion. It can achieve the same function but the logic is different. That was the most challenage I faced. 
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 3.png)
+![](images/SXu-images/屏幕快照 3.png)
 
 
 
-##February 19th-wk3
+## February 19th-wk3
 
-###1.Discovery
+### 1.Discovery
 
 I went to The Forbidden City this summer and the museum is trying to do creative work base on traditional Chinese culture and cultural relic. One work they exhibited was a wall high of a touch screen that displays some famous porcelains existing in the museum right now.  
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/catchpic_a_a3_a33b2074429e12d521adc12379011a70.png)
+![](images/SXu-images/catchpic_a_a3_a33b2074429e12d521adc12379011a70.png)
 
 People can get a close look at the details, turn them around, and make a combination of those porcelains. This artwork gives ordinary people a chance to closely interact with those valuable objects.
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/f44d30758a0c1b4801a530.jpg)
+![](images/SXu-images/f44d30758a0c1b4801a530.jpg)
 
-###2.Assignment
+### 2.Assignment
 
 This week I had a hard time finding what game I can do with my little coding experience. In the end, I did a snake game but I didn’t successfully draw a real snake and control its tail. Instead, I replaced the snake with the little ball I made the last time. One of the major challenage I met was how to make the ball detect the object (the food in snake game). After asking for help from others, I ended up bringing up the range that the ball detects things, so the object is easier to be detected. Another challenge I didn’t manage to solve is to actually end the game. I think I might need to add another “if” condition. 
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 .png)
+![](images/SXu-images/屏幕快照 .png)
 
 
 
-##February 12th-wk2
+## February 12th-wk2
 
-###1.Discovery
+### 1.Discovery
 I went to see Whitney Museum this week and it opened a new "programing art" exhibition. One of the art installations, called Conserving Nam June Paik’s Fin de Siècle II, 1989, was really eye-catching.  
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/IMG_7880.jpg)
+![](images/SXu-images/IMG_7880.jpg)
 
 It consist of a lot of small and large TV, and they together becomes a huge screen. In the middle part, it often works together to show a large image, and the little ones aside shows a smaller version of the image of other image. I stood there for a really long time and I did see any recurring image. I am not sure the images that is chosen in the middle are a random decides or pre-arrange. I like video art and I hope I could understand the behind method of this piece through the class getting deeper. 
 
-###2.Challenge yourself
+### 2.Challenge yourself
 Before this class, I can’t really separate coding with software that already exists. Now I know that those convenient software tools are constructed by coding too. While I learn to draw a picture with programming by drawing each line one by one, I miss drawing software like photoshop and illustrator so much. Therefore, I am curious that how can we make a button that does not just generate something, but also can let the user do something else on that base? Like a drawing pen, when the user clicks the pen button, he can draw with the pen. Basically, you link a function to a button. I hope I can learn that someday and make my own software!
 
 
 
-##February 5th-wk1
-###About me
+## February 5th-wk1
+### About me
 
 Hi! I am Silu Xu. I lived in Shenzhen, China for the past 18 years, and I had my undergrad in UCSD for four years. I studied communication and film study, so my works include visual arts, documentary, journalism. I have no CS background and my media work are mostly one-way communication. Therefore, I am interested in how coding can make interaction and enable more possibility of media. 
 
@@ -132,10 +175,10 @@ One of the projects I love is the Penguins Mirror.
 
 The Penguins Mirror is an interactive mirror constructed with 450 stuffed penguins atop rotating motors. The artist Daniel Rozin also makes several similar rotating interactive installation like fur mirror, wooden mirror. I find really interesting that coding change the way a mirror can be. 
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 2019-02-26 下午5.27.10.png)
+![](images/SXu-images/屏幕快照 2019-02-26 下午5.27.10.png)
 
 
-###Inspiration
+### Inspiration
 Since I am interested in films and I have studied films before, I spend most of my leisure time on films. I have inspired by lots of films, which I am not just talking about film settings or plots, but also any elements. I tried to combine lots of film elements in my work. Also, I am fascinated about traditional culture, especially Chinese and Japanese culture. I like to recreate old things or put in traditional components in my work. When I am doing a project, I talk to my friends and go to the museum too. 
 
 The idea of Impressionism extend my vision a lot. It makes me understand the magic and charming of changing, distorting, and recreating the original exact things, and also the different hamlets vary in each person’s eyes. 

@@ -1,3 +1,128 @@
+## Friday 29 March
+
+### Work in progress:
+
+The rotate mode has only the option to change between degrees and radians. There's no rotate(CENTER) mode to specify from where to calculate the rotation.
+I am happily surprised to find out that p5js supports obj files. Unfortunately, the initial setup has to be made with translate and rotate X, Y, Z functions. Again, on a negative note, texture images applied to an obj file do not behave predictably. An obj file downloaded from poly.google.com with its texture file doesn't load and visualize as expected on p5js.  
+
+
+## Tuesday 26 March
+
+###BOSE AR workshop
+On Tuesday, I was invited to participate in a small workshop in collaboration with the NYU Game Center. The studio was set to allow us to play-test Bose's new audio AR Glasses. The Glasses have three sensors (accelerometer,  gyroscope, magnetometer), bluetooth, microphone and of course bose's very own mini-speakers. The audio comes out near the lobe that - unless is played at max volume - the wearer is the only person to hear it. The sensors can be used to set a virtual object in space and have an audio source coming from the virtual object. While wearing the glasses, you can walk around the sound source and have the audio in your ears move based on your position.  
+
+Overall they are an exciting piece of tech, designed and put to production in about nine months - as one of the engineers revealed. I wasn't overly happy with the audio quality - but it might have been because I was wearing a small size. Packed up with those sensors, they become an oversize tracking device - almost like a Fitbit. I feel that for my everyday needs - to substitute my earphones potentially - they would be too much. They can't be used with cinema audio systems or home theater systems, but I guess that will change soon. 
+## Friday 22 March
+
+I had this planned for the past two months, and finally, a week before its final day, I was able to visit the exhibition about the future of transportation called 'The road ahead: reimagining mobility' at the Cooper Hewitt Museum.
+
+The experience I remember more vividly is one an installation that simulates primarily with sound with some visual aid, how a city street sounds differently depending on its primary users. The simulation goes through 3 different scenarios and always fades back to the current time, and it reimagines a section of the 5th Avenue between 91st and 89st.  
+
+Essentially, the installation simulates the answer to three different 'what if' questions: 
+- what if the primary users of this street are automated devices, zipping people and packages to deliver along, how would it sound to a bystander and what is the interaction between pedestrians, passengers and goods. 
+- what if the road is taken over by pedestrians and cyclist, what sounds and how people would feel walking alongside it.
+- the third scenario illustrates what the purpose of the road is doing now and what are the effects of living, walking, breathing next to a busy traffic artery. 
+
+Something else that captured my interest was the Ultrahaptics Sensory Interface. A relatively small device that pushed air in its proximity to simulate a physical device when a hand moves in front of or above it. To me, that represented the line between technology and magic and how that impression is easy to achieve when looking to a simple black box.
+
+![Ultrahaptics sensory interface](https://images.collection.cooperhewitt.org/344816_b57a500fdcd68a17_b.jpg)
+> [Ultrahaptics, from the Cooper Hewitt museum](http://cprhw.tt/o/4wUreD/)
+
+
+Finally, the experience in the museum was enhanced by a pen device. This allows every visitor to save an object, video, etc., available in the museum and re-visit it online by visiting the museum website and a code that is available on the museum ticket. Although the technology doesn't appear to be perfect - it failed to save a few objects for me - I enjoyed the idea and being part of an experiment that hopefully more museums around the world will follow. The experience and the thoughts that were inspired and generated during the visit can also be retrieved once you're far away from it. 
+
+
+## Wednesday 20 March
+
+I might have missed something, but I've spent quite some time trying to execute the visualization of two lines in the main loop, attempting to visualize the second in relation to the first. That is once the first line reaches e.g., `y=-30`, show the second line. That works well the first time only, because obviously once the second line movement has started, it gets interrupted once the first line value is less than -30. 
+
+The solution would be to create two independent loops that,  keep the distance between each other, disappear independently once they reach the bottom of the canvas and restart their position to -300, that is the far edge of the ground.
+
+Progress so far not great:
+- I have created an array filled with values ranging from -300 to 300 to replicate the main `draw()` loop.
+- I can execute each loop independently by creating an `if` statement for each line and these can move freely from each other.
+- Unfortunately, I need to start the second, when the first is at a specific `y`. So I'm not sure if I'm closer or further away from the solution.  
+- Additionally, when the `if` statement resets, the lines appear overlapped to each other in the center of the screen, assuming they're getting `y = 0`, not entirely sure why.
+
+
+![](images/dpinna_images/three_lines.png)
+
+
+
+## Tuesday 19 March
+
+Inspired by the new perspective that the `rotateX` has brought to the table, I decided to play some more and see whether I could obtain some movement. I remember playing - or rather being scared looking at - Wolfstein 3D in my 286 computer when I was a child in the very early 90s. Later on, I've discovered that the game was groundbreaking for being one of the first to call themselves 3D with actually simply simulating the three-dimensional environment by merely introducing a perspective that was in sync with the main character movement.
+
+If the closer grid could resemble this 80s style format:
+![](https://i.ytimg.com/vi/Qc7VEJjqaGo/maxresdefault.jpg)
+
+I wanted to see whether I could add some movement, and later on, possibly I could add a 3D object, say a plane that user controlled.
+In the beginning, I tried to introduce movement with some lines that move from the far edge of the grid to the forefront. By keeping the grid active below, I discovered that the size of a line is equal to `width`, but it starts at `-width\2` and ends at `width/2` thus achieving a centered perspective.  
+
+![](images/dpinna_images/ground_and_line.png)
+
+
+## Monday 18 March
+This week I've started playing with P5js and WebGL. The first (unexpected) change was the shift in the coordinate system. Why surprising? By merely adding 'WebGL' to the createCanvas function the changes are radical and yet loading a simple canvas doesn't communicate that change. 
+So, aside from the addition of the z-axis, what surprised me the most was moving the center of the axis to the middle of the screen. Thus the (0,0) - actually (0,0,0) - coordinates no longer are in the top left corner of the screen, but right in the middle of your canvas. 
+
+The new challenge when drawing objects and in general operating with a 3D canvas is starting to think in a three-dimensional space. Now, pen&paper sketches are longer to draw and takes some practice to align hand sketch to the p5js one. The first experiment I attempted to complete was to bring a cube to life and the attempt to place the 'opening doors' experiment in one of the cube's faces. 
+
+I got sidetracked once I started playing with the `rotateX` function. To help me understand how the new grid function, I generated an actual grid system with two simple for-loops.
+
+![](images/dpinna_images/grid\ from\ 0,0,0\ only.png) 
+> Grid from `0,0,0`
+> 
+> This is generated by starting the foor loop at `0.0`
+
+![](images/dpinna_images/grid-flat.png) 
+> Flat grid
+>
+> Generated by starting the loop at `-width`
+
+![RotateX-grid](images/dpinna_images/rotateX-grid.png)
+> Grid rotated by `rotateX(PI / 4)`
+
+## Saturday 16 March
+
+When I first moved to New York, I experienced one of the first challenges that, I believe, characterize this city: its subway system. There are pros and cons to the way it functions, but it is undoubtedly one of the less friendly to the non-expert commuters. 
+
+To attempt to familiarize me with this new system, after boarding a few trains in the wrong direction and or entering stations on the wrong side, I browsed for how-tos and shortly afterward I reached the explanation of the history of the NY subway. Was it maybe the way it developed that made it so unfriendly and different between its different corners?
+
+Without too much effort then, I reached a curious designer who made himself known, among other things, thanks to his contribution to the NY Subway map: Massimo Vignelli. After a few hours, I forgot what the original task I set myself to do, and I started watching the last biographic documentary about his works - and his wife's ones - [Design is One](https://designisonefilm.com). 
+
+It was particularly amusing hearing his description of his design of the map of NY subway: "line it's the line, the dot is the station, no dot no station." As the [NYT reports](https://www.nytimes.com/2012/08/06/arts/design/the-subway-map-that-rattled-new-yorkers.html), this simplicity and the choice of colors weren't particularly appreciated by a good chunk of the NY subway riders. 
+
+![](https://www.designboom.com/tools/WPro/images/12b/map2.jpg)
+> New York City subway diagram, 2008 by vignelli associates, 2008 - retrieved on [designboom.com](https://www.designboom.com/design/nyc-subway-diagram-2008-by-massimo-vignelli-for-mens-vogue/)
+ 
+ 
+
+His map reminded me of a small game it was under development a few years ago by two developers (and brothers) based in NZ, Peter and Robert Curry. Their award -winning game follows the growth of a city and the player has to attempt to create a sustainable and efficient subway system, with variable limits, etc. Their simple design, their map and the way the animation (and sound!) are delivered make for quite an entertaining game. Re-discovering the game made me appreciate some more the simple design used to create the game maps and reconnect once again with the simple principle: "line it's the line, the dot is the station, no dot no station."
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Mini_Metro_screenshot_0.png/1024px-Mini_Metro_screenshot_0.png)
+> Dinosaur Polo Club (Mini Metro developers) - [Mini Metro press kit](http://dinopoloclub.com/press/sheet.php?p=mini_metro)
+
+## Friday 15 March
+
+I often spend some time thinking about the life span of whatever object we create or purchase - either as individuals or collectively. More often then not, I tend to gravitate around a book about Dieter Rams' works and his design principles. 
+
+Rams became worldwide famous for his designs at Braun and his collaboration with Vitsoe. Looking at his final products and his sketches, what is clear to me is that Rams spent a considerable amount of time thinking about the long term impact of each component. This thinking is then revealed by the way these components are composed together to form a final object - say a radio. The choice of the materials, the consistency of the details - e.g., red dot for the off position - apart from making a great coffee table book, they reveal possibly the secret to how to craft an object in the post-industrial age that could last for generations. ![](https://braundesigns.files.wordpress.com/2009/03/braun03dailyicon.jpg)
+
+I believe this radio - the Braun T-1000 - is the best example of how simple designs, symmetry and smart usage of spaces can be used to craft an object. The hope is then if the components hold - the radio remains easy to use for many years, and requires a manual only for the most complex functions, but certainly not for discovering how to turn it on, for example. 
+
+
+## Thursday 14 March
+
+A few days ago, during a class-brainstorming/sharing session, I suggested an old application to a fellow student: Polar. This application was created in 2012 by the designer [Luke Wroblewski](lukew.com). This is a simple app designed to create polls and surveys - usually offering a binary choice - and that's pretty much it. However, the app itself, albeit old, is a collection of small design gems that makes it unique. At the beginning of mobile apps development, there was already a full offering of mobile interfaces and applications. What team at Polar did was to polish their app and document it in a way that they created an accessible collection of best UX patterns to be adopted in every future app to come. They surely did not invent most of the design patterns that they list, but they collected them in a single application.
+
+Together with Instagram, they pioneered the Just in Time actions, offering quick movements on the screen to suggest what's next and avoiding showing items that were either irrelevant or distracting in every each moment. They provided the ability to 'show' your password while you're typing it. They adopted consistent patterns across the different features - e.g., re-using the UI for a binary choice in every possible corner of their app. And the list goes on. 
+
+![](images/dpinna_images/polar.png)
+
+Polar as an app disappeared after Google acquired it in 2014. Luke's design acumen was recognized by G., and he is now Product Director. A little example of a good designer, distinguished for his talent and passion.
+
+
 ## March 10
 
 ### Open the door, close the door
