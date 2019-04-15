@@ -1,5 +1,41 @@
 # Iris Chen's Creative Coding Journal
 
+## Sunday, April 14th
+
+### Journal 23: Pixels
+
+I've been watching Daniel's videos on [pixels](https://www.youtube.com/watch?v=j-ZLDEnhT3Q&list=PLRqwX-V7Uu6YB9x6f23CBftiyx0u_5sO9&index=5) and I really want to re-create the "shimmering" effect he did for his example on the assignemnt this week.
+
+Shimmering effect:
+
+```
+PImage img;
+
+void setup() {
+  size(640, 360);
+  img = loadImage("redboat.JPG");
+}
+
+//shimmering ish
+void draw() {
+  for (int i = 0; i<100; i++) {
+    float x = random(width);
+    float y = random(height);
+    color c = img.get(int(x), int(y));
+    fill(c, 20);
+    noStroke();
+    ellipse(x, y, 16, 16);
+  }
+}
+
+```
+A quick screengrab of it:
+
+![](images/ychen_images/shimmering.png)
+
+However, I wasn't able to add it to the assignment—strill trying to figure out in what function I should put this.
+
+
 ## Monday, April 8th
 
 ### Journal 22: Final Project Brainstorm
