@@ -1,3 +1,14 @@
+## Emotion and stress 4/5
+
+While surfing the web, I found a cool article that I want to base my final project on. There was research that was done that Stockholm citizens are the most stressed in Sweden because of commuting. They made an algorithm that uses open data to analyze the current mode of people throughout the day.
+
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia-assets-01.thedrum.com%2Fcache%2Fimages%2Fthedrum-prod%2Fs3-news-tmp-145694-emotional_art_gallery_-_image_2_1--default--1280.jpg&imgrefurl=https%3A%2F%2Fwww.thedrum.com%2Fnews%2F2019%2F03%2F07%2Fclear-channel-transforms-stockholm-metro-emotion-triggered-art-exhibition&docid=yC2rWQgho5bJwM&tbnid=WmAmAhCk0gW_wM%3A&vet=1&w=1280&h=720&bih=734&biw=1165&ved=0ahUKEwirv4uwz9XhAhWOneAKHcHlCyMQMwhAKAAwAA&iact=c&ictx=1)
+
+I think this is also very relevant for New York City. I want to make an app that you can pull up on your phone which can analyze your facial expression. Base on the user's facial expression, the app can pick a piece of art and music that could help calm, relax, energize or help them deal with how they are feeling. 
+
+[check it out!](https://www.emotionalartgallery.com/)
+
+
 ## Refection 4/1
 
 I ran into a lot of problems while coding this drawing machine, but I am happy with the final product. Once I figured out how to load the brushes in and get the pushMatrix/ popMatrix to work it was simple to modify. The one problem that I still can not figure out is how to make the color change with load pixels. I think I was just not sure where to place it into the code. But even when I was working on it with Che-Yu, all the pixels were not changing color. Even though I could not figure it out this project was a great learning experience. 
