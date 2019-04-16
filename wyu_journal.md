@@ -1,5 +1,11 @@
 # Wen Yu's Creative Coding Journal
 
+## Friday April, 12th
+Pixel sorting is so difficult for me to understand!!!! I spent a whole day in watching Daniel's video and just know the function of`set()` and `get()` . I feel so terrible about arraylist of pixels.
+So I started to learn from the example from Philps. But I still get a lot of problems in finding the logic of the structure.
+But I made some excise:
+![](images/wyu_images/particles.png)
+
 ## Friday April, 5th
 Today I have a more specific idea about what I want to. Instead of doing a realistic artwork, I prefer to present something more abstract with particles. To be more specific, in my previous work, I always try to make some scenario which based on reality, such as the birdstone and the button. But this time I would like to further my practice of the eat fish, which are built by bubbles to present the true fish. 
 
