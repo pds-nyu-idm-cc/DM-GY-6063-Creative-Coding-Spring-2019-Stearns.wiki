@@ -1,3 +1,21 @@
+# **April 16, 2019**
+I accept 100% responsibility for my success and shortcomings
+
+# **April 12, 2019**
+Lunch with Remi
+
+# **April 10, 2019**
+Meeting at Cooper Union
+
+# **April 9, 2019**
+Summer LaunchPad Interview
+
+# **April 5, 2019**
+Visiting a elementary school in Red Hook
+
+# **March 29, 2019**
+StartUp Boot Camp
+
 # **March 25, 2019**
 Science Fair Demo-Day
 
