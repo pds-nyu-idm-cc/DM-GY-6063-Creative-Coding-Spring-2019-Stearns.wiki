@@ -1,5 +1,34 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, April 16, 2019
+### Journal 17: I turned myself into a gorilla!
+
+I really enjoy the final assignment of pixel sorting and image manipulation. I made a mouse-triggered interactive mirror (I used still image of myself instead of live camera, so not exactly a mirror) to turn myself into a gorilla. According to the requirement, I used pixel sorting, filter() to invert the image, brightness() to dissolve the image and saturation() to make it exaggerated.
+
+The result turns out good! I can show the process of my face turning into a monster. Swipe left will show my original face and moving right will turn into the gorilla. Pressing “s” key can also save the screenshot.
+![](https://i.imgur.com/irXmjHf.gif)
+
+I have already been thinking about using a lot of headshots to create a horror music video! Probably I will make one for Gorillaz’s song. Super excited!
+![](https://static.stereogum.com/uploads/2014/07/01bff2a9-608x547.jpg) 
+
+## Monday, April 15, 2019
+### Journal 16: Inspirations
+
+As I mentioned earlier in my journals, I work and live few blocks away from the [Coolture Impact](https://www.cooltureimpact.com/), an interactive public art platform at Port Authority Terminal. 
+
+One of the interactive artwork featured recently is Stardust Wishes. It offers visitors a unique experience of this emerging art form. By moving, dancing, waving, or pointing, visitors create their own spectacular light show. Whether shooting holiday fireworks across the massive screen, effortlessly creating swirls of kaleidoscopic colors with a wave of the hand, or swaying an abstract deco cityscape of light, they are essential participants in a unique artistic experience.
+
+![](http://noirflux.com/wp-content/uploads/2019/02/MVI_2551.MP4.00_04_17_43.Still002.jpg)
+
+Stardust Wishes also offers the visitor the opportunity to see and capture themselves through the magic of Stardust Me!, a unique selfie photo booth that will capture their image surrounded by fantastic effects and actually incorporate themselves within the artwork.
+
+The last time I mentioned about the project, I still have no idea how it was made, or whether the motion was detected by Leap Motion or any other form of fancy motion detection cameras.
+
+Now, after playing around with computer vision, I think it’s possible for me to recreate something like it.
+
+I was watching [Daniel’s tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) on computer vision, and I was able to find some very cool code to play around with the idea of motion tracking, color tracking, and pixel sorting. I want to keep explore the possibility of creating interactive art using the combination of these three. I also want to learn how to export the project into large resolutions to be projected on a wall, like the Coolture Impact projects.
+
+
 ## Tuesday, April 9, 2019
 ### Jouranl 15: Thoughts on Final Project
 
