@@ -9,9 +9,16 @@ Meeting at Cooper Union
 
 # **April 9, 2019**
 Summer LaunchPad Interview
+Today was a glorious day! The Summer LaunchPad interview was AMAZING! 
 
 # **April 5, 2019**
-Visiting a elementary school in Red Hook
+Visiting an elementary school in Red Hook, Brooklyn
+
+The purpose of my visit to P.S.676 was to observe my target audience for the prototype that I'm developing.
+
+As an entrepreneur, I think its important to understand the needs of my end-users and be able to create solutions that solve their needs while providing tremendous added value.
+
+To bring this back to creative coding, its hard for me to separate what I'm pursuing professionally from the course requirements and expectations. If this makes sense, I have a difficult time thinking outside of my intentions to build narrative-based games.    
 
 # **March 29, 2019**
 StartUp Boot Camp
