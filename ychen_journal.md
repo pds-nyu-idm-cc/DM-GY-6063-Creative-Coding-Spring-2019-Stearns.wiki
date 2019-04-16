@@ -1,5 +1,57 @@
 # Iris Chen's Creative Coding Journal
 
+## Monday, April 15th
+
+### Journal 24: Video export
+
+Today I tried to export somework using the video export library available on Processing.org. However, the ffmpeg file didn't work at all which also prevented me from actually exporting. 
+
+```
+VideoExport error: Ffmpeg failed. Study /Users/yuantingchen/Documents/Processing/libraries/VideoExport/examples/interactive/ffmpeg.txt for more details.
+
+```
+I tried unzipping the ffmpeg file following the instructions but there was no application set to open it.
+
+However, I was able to find Daniel's tutorial on [How to render Processing sketch as a movie](https://www.youtube.com/watch?v=G2hI9XL6oyk&t=18s) and successfully made a quicktime video. The sketch I saved is the pixels exercise with the shimemring effect I mentioned in the previous journal. Also submitted in this week's homework folder!
+
+This method works, but I feel like it's taking a lot of space with all the output images and the video file. Would the video export library be more convenient? 
+
+## Sunday, April 14th
+
+### Journal 23: Pixels
+
+I've been watching Daniel's videos on [pixels](https://www.youtube.com/watch?v=j-ZLDEnhT3Q&list=PLRqwX-V7Uu6YB9x6f23CBftiyx0u_5sO9&index=5) and I really want to re-create the "shimmering" effect he did for his example on the assignemnt this week.
+
+Shimmering effect:
+
+```
+PImage img;
+
+void setup() {
+  size(640, 360);
+  img = loadImage("redboat.JPG");
+}
+
+//shimmering ish
+void draw() {
+  for (int i = 0; i<100; i++) {
+    float x = random(width);
+    float y = random(height);
+    color c = img.get(int(x), int(y));
+    fill(c, 20);
+    noStroke();
+    ellipse(x, y, 16, 16);
+  }
+}
+
+```
+A quick screengrab of it:
+
+![](images/ychen_images/shimmering.png)
+
+However, I wasn't able to add it to the assignment—strill trying to figure out in what function I should put this.
+
+
 ## Monday, April 8th
 
 ### Journal 22: Final Project Brainstorm
