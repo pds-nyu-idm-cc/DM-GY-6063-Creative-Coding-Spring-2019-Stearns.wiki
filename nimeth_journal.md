@@ -1,8 +1,17 @@
+## Final Project 4/6
+
+
+Big Picture
+
+I want to create an app or an interactive panel that users can walk by and the art will change in real time based on the emotions the camera is picking up
+
+What I am focusing on
+
+Since I definitely will not have time to develop a project like this I am going to break this down into parts. I think I can use some of the code I already made for the brushes. What I am going to focus on is get the artwork correct by making it look like watercolor images that continuously move across the panel until it fades out. The user will mouse click and draw a line (or whatever they want) once it is released it will keep moving. 
+
 ## Emotion and stress 4/5
 
 While surfing the web, I found a cool article that I want to base my final project on. There was research that was done that Stockholm citizens are the most stressed in Sweden because of commuting. They made an algorithm that uses open data to analyze the current mode of people throughout the day.
-
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia-assets-01.thedrum.com%2Fcache%2Fimages%2Fthedrum-prod%2Fs3-news-tmp-145694-emotional_art_gallery_-_image_2_1--default--1280.jpg&imgrefurl=https%3A%2F%2Fwww.thedrum.com%2Fnews%2F2019%2F03%2F07%2Fclear-channel-transforms-stockholm-metro-emotion-triggered-art-exhibition&docid=yC2rWQgho5bJwM&tbnid=WmAmAhCk0gW_wM%3A&vet=1&w=1280&h=720&bih=734&biw=1165&ved=0ahUKEwirv4uwz9XhAhWOneAKHcHlCyMQMwhAKAAwAA&iact=c&ictx=1)
 
 I think this is also very relevant for New York City. I want to make an app that you can pull up on your phone which can analyze your facial expression. Base on the user's facial expression, the app can pick a piece of art and music that could help calm, relax, energize or help them deal with how they are feeling. 
 
