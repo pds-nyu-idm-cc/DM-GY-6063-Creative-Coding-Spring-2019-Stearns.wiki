@@ -1,5 +1,62 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, April 16, 2019
+### Journal 17: I turned myself into a gorilla!
+
+I really enjoy the final assignment of pixel sorting and image manipulation. I made a mouse-triggered interactive mirror (I used still image of myself instead of live camera, so not exactly a mirror) to turn myself into a gorilla. According to the requirement, I used pixel sorting, filter() to invert the image, brightness() to dissolve the image and saturation() to make it exaggerated.
+
+The result turns out good! I can show the process of my face turning into a monster. Swipe left will show my original face and moving right will turn into the gorilla. Pressing “s” key can also save the screenshot.
+![](https://i.imgur.com/irXmjHf.gif)
+
+I have already been thinking about using a lot of headshots to create a horror music video! Probably I will make one for Gorillaz’s song. Super excited!
+![](https://static.stereogum.com/uploads/2014/07/01bff2a9-608x547.jpg) 
+
+## Monday, April 15, 2019
+### Journal 16: Inspirations
+
+As I mentioned earlier in my journals, I work and live few blocks away from the [Coolture Impact](https://www.cooltureimpact.com/), an interactive public art platform at Port Authority Terminal. 
+
+One of the interactive artwork featured recently is Stardust Wishes. It offers visitors a unique experience of this emerging art form. By moving, dancing, waving, or pointing, visitors create their own spectacular light show. Whether shooting holiday fireworks across the massive screen, effortlessly creating swirls of kaleidoscopic colors with a wave of the hand, or swaying an abstract deco cityscape of light, they are essential participants in a unique artistic experience.
+
+![](http://noirflux.com/wp-content/uploads/2019/02/MVI_2551.MP4.00_04_17_43.Still002.jpg)
+
+Stardust Wishes also offers the visitor the opportunity to see and capture themselves through the magic of Stardust Me!, a unique selfie photo booth that will capture their image surrounded by fantastic effects and actually incorporate themselves within the artwork.
+
+The last time I mentioned about the project, I still have no idea how it was made, or whether the motion was detected by Leap Motion or any other form of fancy motion detection cameras.
+
+Now, after playing around with computer vision, I think it’s possible for me to recreate something like it.
+
+I was watching [Daniel’s tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) on computer vision, and I was able to find some very cool code to play around with the idea of motion tracking, color tracking, and pixel sorting. I want to keep explore the possibility of creating interactive art using the combination of these three. I also want to learn how to export the project into large resolutions to be projected on a wall, like the Coolture Impact projects.
+
+
+## Tuesday, April 9, 2019
+### Jouranl 15: Thoughts on Final Project
+
+For Final project, I want to keep exploring the live camera interaction artwork with Computer Vision and P5JS. I want to show my capability of creative coding in use of conditional loops, arrays, PVector, images, and imported libraries.
+
+Here are some of my ideas for final project, I will eventually pick one from the list below:
+
+1. For my UX design class, I want to keep exploring the possibility of interactive selfie stickers. I want to be able to animate images and sound.
+
+2. As an amateur musician, I want to try out audio visualization to create VJ templates for future live concert and music videos. Maybe the audio library and Computer Vision library can be working together? I suppose that’s going to take a lot of computer storage.
+
+3. As a multimedia journalist, I want to create an interactive data visualization for an upcoming report on the increasing challenge for foreign students to get an H-1B work visa in the US. I have the visa-related data from last year, and I want to visually show how many applicants have been experiencing hurdles during the process.
+
+I also want to know how to export the Processing works to website and mobile devices for prototyping.
+
+## Monday, April 8, 2019
+### Jouranl 14: Inspiration
+
+I have been browsing other’s interactive artwork and tried to get inspired for the final project. I was searching “camera motion” on OpenProcessing, and here are some of interesting projects that I found:
+
+This is [Camera motion](https://www.openprocessing.org/sketch/434623) to MSA by Tim Groote. The live camera images are transformed into rainbow color particles and fog which looks pretty cool. Tim coded in Javascript, and I was able to copy the code to P5JS web editor.
+
+[This one](https://www.openprocessing.org/sketch/433957) is also coded by Tim Croote. The dots are all over the screen, and camera movement will transform dots into lines. Again, it’s coded in Javascript and can be recreated in P5JS web editor.
+
+However, I found many examples found on OpenProcessing cannot work while my browser keeps popping up “Uncaught TypeError: Failed to execute 'createObjectURL' on 'URL': No function was found that matched the signature provided”. I tried to copy the code to the P5JS editor, but it still doesn’t work.
+
+I also found Daniel Shiffman’s [tutorial videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) on Computer Vision. I was watching these videos for my midterm project, and I still need to look into his Blob examples.
+
 ## Tuesday, April 2, 2019
 ### Journal 13: Midterm project process documentation
 
