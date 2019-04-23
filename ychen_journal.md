@@ -1,5 +1,13 @@
 # Iris Chen's Creative Coding Journal
 
+## Monday, April 22nd
+
+### Journal 25: Final Project Progress - Flocking
+
+I've been sick in the past couple of weeks so I didn't have much time to work on the final project. However, I started watching Daniel's videos on [flocking and steering behaviors](https://www.youtube.com/watch?v=JIz2L4tn5kM&list=PLRqwX-V7Uu6YHt0dtyf4uiw8tKOxQLvlW) after getting feedback from the pitch presentation. 
+
+I was also looking at the [flocking](https://processing.org/examples/flocking.html) example on Processing and noticed that it's using an arraylist, which I am not familiar with. In the next two or three days I will try to work on the flocking example and use it in my sketch.
+
 ## Monday, April 15th
 
 ### Journal 24: Video export
