@@ -1,5 +1,35 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, April 23, 2019
+### Journal 19: Final project update: Color Tracking
+
+I have been watching Daniel’s tutorial on Computer Vision and played around with the [Blob Detection](https://www.youtube.com/watch?v=h8tk0hmWB44&list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8&index=5&t=0s) example. 
+
+It’s built on pixel [motion detection and color tracking](https://www.youtube.com/watch?v=nCVZHROb_dE&list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8&index=5). 
+
+The source code is [here](https://github.com/CodingTrain/website/tree/master/Tutorials/Processing/11_video). 
+
+So, the blob was created under an Arraylist, and using the keys can decrease or increase the distance of threshold. The cold went through all the screens to look for the pixels that match the color we pointed, and then a square blob will pop up on the similar color. When blobs are close to each other, they merge into a bigger blob. I added a PVector to show the pixels in the blob, and it looks like x-ray photo.
+
+Here is a screenshot of the update on my final project:
+![](images/yzhu_images/1.jpg)
+![](images/yzhu_images/2.jpg)
+(Blobs merge into each other when the distance of threshold is close.)
+
+I think it’s a very good start for me to explore the design of a cooler blob which can turn user into something else on the screen. For example, I can try to conduct an art piece to let people realize how they are often captured on security camera; or what it looks like with obesity; or how human relationships can build up a community to construct a bigger picture.
+
+I can probably add one more Arraylist for another PVector that responds to the merge of blobs. For example when the blobs collide it sparks.
+
+
+## Monday, April 22, 2019
+### Journal 18: Inspiration: Microsoft Kinect
+
+Except the computer vision that I have been exploring, I also found Daniel Shiffman’s tutorials on [Kinect and Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZMlWHdcy8hAGDy6IaoxUKf). 
+
+This playlist covers how to use the Microsoft Kinect depth sensor (both version 1 and version 2). At present, the videos cover how to work with the raw depth data using Processing.  It also covers skeleton tracking with the Microsoft SDK on windows, as well as how to work with the Kinect in p5.js.
+
+Sadly, I don’t own a Microsoft Kinect depth sensor, so I can’t really run the result to see how it looks like. But, I think so far it’s good for me to learn more about the pixels. As far as I understand, the Kinect works on detecting pixels and pixel sorting to map out the depth of images.
+
 ## Tuesday, April 16, 2019
 ### Journal 17: I turned myself into a gorilla!
 
