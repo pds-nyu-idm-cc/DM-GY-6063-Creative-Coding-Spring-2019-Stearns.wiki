@@ -1,5 +1,11 @@
+# **April 23, 2019**
+I accept 100% responsibility for my success and shortcomings-
+My difficulty with coding is probably due to my shortcomings in physics
+
 # **April 16, 2019**
-I accept 100% responsibility for my success and shortcomings
+I accept 100% responsibility for my success and shortcomings...I got accepted into the Summer Sprint but I'm struggling writing the code for my classwork and homework assignments. Although I've been receiving help from the TA, the concepts aren't sticking because I haven't developed fluency in the Processing language.
+
+On another note, I've submit my sketches to Remi who is going to create some mock ups so my team can begin to work on the demo for the Summer Launch Pad program. I'm extremely excited about
 
 # **April 12, 2019**
 Lunch with Remi
