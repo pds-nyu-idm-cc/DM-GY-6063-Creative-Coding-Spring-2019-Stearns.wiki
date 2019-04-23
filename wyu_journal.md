@@ -1,13 +1,18 @@
 # Wen Yu's Creative Coding Journal
 ## Sunday April, 14th
-Tod
+
+Today I tried to combine the pixelsorting with datamoshing. But I have a problem about pixelsorting. After I appreciate the coding of Philps, it troubles me that it is hard for to change the structure from it. I mean, pixelsorting's basic method if I want to use in my project is Philp's example. So I do not know how to change this method and use the almost the same code, and I try to add more functions to it and get the totally different result. 
+There is the exercise:
+
+![](images/wyu_images/111.png)
+![](images/wyu_images/milkyway.jpg)
 
 
-## Friday April, 12nd
+## Friday April, 12th
 Pixel sorting is so difficult for me to understand!!!! I spent a whole day in watching Daniel's video and just know the function of`set()` and `get()` . I feel so terrible about arraylist of pixels.
 So I started to learn from the example from Philps. But I still get a lot of problems in finding the logic of the structure.
 
-But I made some excises based on what I learn from videos:
+But I made some excises based on what I learned from videos:
 
 ![](images/wyu_images/screenshot.png)
 ![](images/wyu_images/1.png)
