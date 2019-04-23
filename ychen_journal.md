@@ -2,11 +2,42 @@
 
 ## Monday, April 22nd
 
+### Journal 26: Some examples
+
+In the meantime, I saw these two examples on Open Processing that illustrate waves and texture without using arraylist. Will check these out as well.
+
+* [Waves Fork But Now In Techicolor](https://www.openprocessing.org/sketch/698411) by Amarithecat
+* [waves_fullscreen](https://www.openprocessing.org/sketch/689194) by Markus Ope
+
 ### Journal 25: Final Project Progress - Flocking
 
 I've been sick in the past couple of weeks so I didn't have much time to work on the final project. However, I started watching Daniel's videos on [flocking and steering behaviors](https://www.youtube.com/watch?v=JIz2L4tn5kM&list=PLRqwX-V7Uu6YHt0dtyf4uiw8tKOxQLvlW) after getting feedback from the pitch presentation. 
 
-I was also looking at the [flocking](https://processing.org/examples/flocking.html) example on Processing and noticed that it's using an arraylist, which I am not familiar with. In the next two or three days I will try to work on the flocking example and use it in my sketch.
+I was also looking at the [flocking](https://processing.org/examples/flocking.html) example on Processing and noticed that it's using an arraylist, which I am not familiar with. It also starts to get a bit confusing when applyForce comes in.
+
+```
+  void applyForce(PVector force) {
+    // We could add mass here if we want A = F / M
+    acceleration.add(force);
+  }
+
+  // We accumulate a new acceleration each time based on three rules
+  void flock(ArrayList<Boid> boids) {
+    PVector sep = separate(boids);   // Separation
+    PVector ali = align(boids);      // Alignment
+    PVector coh = cohesion(boids);   // Cohesion
+    // Arbitrarily weight these forces
+    sep.mult(1.5);
+    ali.mult(1.0);
+    coh.mult(1.0);
+    // Add the force vectors to acceleration
+    applyForce(sep);
+    applyForce(ali);
+    applyForce(coh);
+  }
+```
+
+In the next couple of days I will try to work on the flocking example and use it in my sketch.
 
 ## Monday, April 15th
 
