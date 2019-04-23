@@ -5,7 +5,7 @@ My favorite trait is my resourcefulness. I adamantly believe that everything can
 
 Once I found that video, I found this one too: https://www.youtube.com/watch?v=nepm_IOR02M&feature=youtu.be. Someone else figured it out just as well as shared their code! What does this mean? I have the basis for my connection between the two softwares. In testing, I see that the  Open Sound Control (OSC) library is vital for making the sync to live coding. Check. I also see that I will be using minim again. Cool. Most importantly, I see that there is a receive port that is how the OSC functions. My processing code (int recvPort = 5000;) must have the same port as Sonic Pi (use_osc '127.0.0.1',5000) to work and the shapes should have variables that will fluctuate with your music's settings. Aesthetically, Sonic Pi must be sent to transparent (and dark for the best effect) to really create the experience that will truly generate music and the corresponding visuals. Now that I know how to do it, I can continue practicing my sound generating skills and figure out the shapes and lines I want to generate and the code to match.
 
-
+My amazing reference: [rbn1tube](https://rbnrpi.wordpress.com/2017/09/20/a-visualiser-for-sonic-pi-3/)
 ![Image of me playing with the system](http://i66.tinypic.com/5b7b53.png)
 
 
