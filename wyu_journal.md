@@ -1,4 +1,51 @@
 # Wen Yu's Creative Coding Journal
+
+## Sunday April, 22th
+Today, when I continued to try the excerice in Daniel's video, it inspires me of my style of the game I want to make.
+
+### *My exercise*
+
+![](images/wyu_images/contour.png)
+
+I really like it when the picture only has it contour and the contrast between white and black gives me the sense of minimalist.
+It encourages me to change my game into black and white with its contour of my bird, sea and seashore.
+Also, it looks like traditional Chinese painting style of Ink wash painting. Only with the change of lines it can present the movement in a really simple way.
+
+###*The Swords*
+
+![](images/wyu_images/jianshuo.gif)
+
+This is a game called *The Swords* I found in Apple Store which uses the style of Ink wash painting. It really conveys my desire of using minimal style to create my game. However, the problem is how to create those kind of brush and how to make them change and appear more fluent. 
+
+It looks like brush and may be `Class()` and `Arraylist()` can make the objects in the gif. But, how to make it move fluently? I guess I need to ask for some advice to make it.
+Now, I have the protype of the game which I made in midterm, and the idea of background and style of the game. What I still need is to add movement in background and sea. 
+
+
+## Firday April, 20th
+My goal is to make a minimal style game, however, the problem for me now is how to make the game seems more fluent and use lines to represent the background.
+
+For exampe
+
+* Althrough this game looks a little *simple*, but it do use simple shapes and colors to produce the background and functions
+* I mean, it gives me a *fluent experience* when I operated this game
+*  And the background changes and moves with the movement of the cube, which really inspire me the *movement of background* in my game
+*  In other words, I could try to make my background move with the bird in my game, which can present the feeling of movement in the game and make the game operate more fluent.
+![](images/wyu_images/game.png)
+[link](https://www.openprocessing.org/sketch/702172)
+
+* This is a different work
+* The elements and shapes in this game are same pixel style
+* The background moves with the bird
+* It has completed START and END page
+* Using background song
+
+![](images/wyu_images/flappy bird.png)
+
+
+[link](https://www.openprocessing.org/sketch/701945)
+
+I guess I still need to decide the shapes I would like to use in my game.
+
 ## Sunday April, 14th
 Today I tried to combine the pixelsorting with datamoshing. But I have a problem about pixelsorting. After I appreciate the coding of Philps, it troubles me that it is hard for to change the structure from it. I mean, pixelsorting's basic method if I want to use in my project is Philp's example. So I do not know how to change this method and use the almost the same code, and I try to add more functions to it and get the totally different result. 
 There is the exercise:
