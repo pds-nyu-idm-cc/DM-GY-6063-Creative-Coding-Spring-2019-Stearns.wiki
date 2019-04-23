@@ -1,5 +1,143 @@
 # James's Creative Coding Journal
 
+## April 23
+### Update on Final Project
+The final project is due about three weeks from now. However, I have not actually started it yet. The reason is that I wanted to figure out all the "tools" I would need before I start--which I believe I did.
+
+I went to the TA yesterday to go over `Class`, `ArrayList`, `for () loop`, `PVector`, etc.
+
+I made a scketch in processing and played around with the said concepts. 
+
+* This is a new trick.<br>We can simply new another PVector to give the movement a direction:
+
+in the draw function:
+
+```
+PVector delta = p.pos.copy().sub(new PVector(mouseX,mouseY));
+    if (!mousePressed) {
+      delta.mult(-1);
+    }
+    delta.normalize();
+    delta.mult(0.1);
+    p.vel.add(delta);
+```
+
+* While using ArrayList, you can simply add any number of entities to the ArrayList without specifying it first. So I just put this in setup(): `particles = new ArrayList<Particle>();`
+This way the number of particles will change according to the for loop:
+
+```
+for (int i=0; i<50; i++) {
+    particles.add(new Particle(
+      new PVector(random(width), random(height)), 
+      new PVector(random(-2, 2), random(-2, 2))
+      )
+      );
+  }
+```
+
+Here is the whole program:
+
+```
+Particle p1, p2;
+ArrayList<Particle> particles;
+void setup() {
+  size(1000, 1000);
+  particles = new ArrayList<Particle>();
+
+  p1 = new Particle(new PVector(100, 100), new PVector(1, 1));
+  p2 = new Particle(new PVector(900, 900), new PVector(-1, -1));
+  //particles.add(p1);
+  //particles.add(p2);
+  //particles.add(new Particle(new PVector(500,500), new PVector(-2,-2)));
+
+  for (int i=0; i<50; i++) {
+    particles.add(new Particle(
+      new PVector(random(width), random(height)), 
+      new PVector(random(-2, 2), random(-2, 2))
+      )
+      );
+  }
+}
+
+void draw() {
+  //background(0);
+  fill(0,10);
+  rect(0,0,width,height);
+  if (mousePressed) {
+
+    particles.add(new Particle(
+      new PVector(mouseX, mouseY), 
+      new PVector(random(-2, 2), random(-2, 2))
+      )
+      );
+  }
+  for (Particle p : particles) {
+    
+    PVector delta = p.pos.copy().sub(new PVector(mouseX,mouseY));
+    if (!mousePressed) {
+      delta.mult(-1);
+    }
+    delta.normalize();
+    delta.mult(0.1);
+    p.vel.add(delta);
+    
+    p.update();
+    p.draw();
+  }
+}
+
+class Particle {
+  float x, y;
+  PVector pos,vel,acc;
+  float r;
+  color c;
+  
+  Particle(PVector _p, PVector _v) {
+    pos = _p;
+    vel = _v;
+    acc = new PVector(0,0);
+    r = random(10,50);
+    c = color(random(255),random(255),random(255));
+  }
+  void update(){
+    vel.add(acc);
+    pos.add(vel);
+    //vel.add(new PVector(sin(frameCount/10.),sin(frameCount/10.)));
+    vel.mult(0.99);
+    if (pos.x<0 || pos.x>width){
+      vel.x=-vel.x;
+    }
+    if (pos.y<0 || pos.y>height){
+      vel.y=-vel.y;
+      pos.y=height;
+    }
+  }
+  void draw() {
+    fill(c);
+    noStroke();
+    ellipse(pos.x, pos.y, r, r);
+  }
+}
+```
+
+Next step, I will start altering my midterm project into class. During the process, I will alter my graphic designs and make the program more suitable for either a keyboard control or a GUI. After that, I will use minim's `audioIn()` to get a live input from my computer. I will probably need to plug my audio interface in and patch the I/O so the computer can listen to its own sound. Alternatively, I can fire up my old laptop and do SonicPi there. So I'll make a 2-computer setup--which is also pretty cool.
+  
+
+## April 19th
+### Today I learned about Mapping 
+I highyl recommend going to one of the study session with Che-Yu. I went on Friday and I felt that I learned a lot. We went over some basic functions and commends, and Che-Yu used openProcessing instead of Processing. OpenProcessing is very handy when you want to check on your sketch very quickly, but I like Processing's debugging which is more visualized.
+
+Anyways, one new thing I learned was the map(); commend. Che-Yu recommended using it in a for loop. For example, when you use `for (int i=0, i < 5; i++);`, we are used to making the `int i` go like: 1,2,3,4. But when we need to put i in the for loop, sometimes it requires larger numbers, especially when we use it as pixels. Here is where `map();` comes in handy.
+
+I tried using it with array:
+
+```
+for(int i = 0; i<count; I++) {
+	rs[i]=map(i,0,count-1,50,100);
+	}
+```
+What `map();` does in this example is that it takes the int i from 0 to count
+
 ## April 9
 
 ### Round Table + Final project idea
