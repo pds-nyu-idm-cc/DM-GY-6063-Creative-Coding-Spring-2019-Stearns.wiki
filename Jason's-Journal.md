@@ -1,17 +1,15 @@
 # **April 23, 2019**
 I accept 100% responsibility for my success and shortcomings-
-My difficulty with coding is probably due to my shortcomings in physics
+My difficulty with coding is probably due to my lack of foundational knowledge in physics and/or calculus but I'm thriving in developing my business thesis. I remember some of the concepts but it's been such a long time. To illustrate my frustrations, I conceptually understand the inner workings of an idea, but its a challenge attempting to execute it despite the semester long study. Am I willing to give up? Not really BUT I have to focus on learning as much as I can in order to apply it to my startup journey. At best, I'll be able to articulate my ideas clearly to my developers and direct my energy towards business strategy, partnerships, and fundraising. 
 
 # **April 16, 2019**
-I accept 100% responsibility for my success and shortcomings...I got accepted into the Summer Sprint but I'm struggling writing the code for my classwork and homework assignments. Although I've been receiving help from the TA, the concepts aren't sticking because I haven't developed fluency in the Processing language.
+I accept 100% responsibility for my success and shortcomings-
+I got accepted into the Summer Sprint but I'm struggling writing code for my classwork and homework assignments. Although I've been receiving help from the TA, the concepts aren't sticking because I haven't developed fluency in Processing.
 
-On another note, I've submit my sketches to Remi who is going to create some mock ups so my team can begin to work on the demo for the Summer Launch Pad program. I'm extremely excited about
-
-# **April 12, 2019**
-Lunch with Remi
+On another note, I've submit my sketches to my 3D modeler who is creating some mock ups for my team to begin working on the demo for the Summer Launch Pad program. I'm extremely excited about the progress we've made thus far.
 
 # **April 10, 2019**
-Meeting at Cooper Union
+I was invited to Cooper Union to serve as a guest judge for their upcoming Saturday STEM program. 
 
 # **April 9, 2019**
 Summer LaunchPad Interview
