@@ -1,13 +1,90 @@
+## Journal 20 April 23
+
+
+Also studying this reference that Che-Yu shared has been helping me catch up things where I was feeling lost
+
+(https://www.cs.bham.ac.uk/~cxp291/ri/processing_cheat_sheet_english.pdf
+
+Recap Che Yu's Lesson:
+Agenda --classes
+Group
+Live coding 
+Concept 
+Demos
+Next steps
+
+
+
+
+## Journal 19 April 20
+
+Since my first class (which was the second class of the semester) I have been figuring out how to teach myself code.  It was very difficult to get caught up in the beginning because:
+1. I missed the first class
+2. I didn't realize there was a text book for the class until after I started, and had to wait a few extra days till i got the book
+3. I then had to catch up on like 8 YouTube videos and figure out how to do the HW assignments.  I thought it was more important that I tried testing the concepts and code in the book and videos, but felt a lot of pressure to show finished work in class.  I don't think the feedback from those sessions helped me understand how to improve my code-writing abilities.  I also felt like whenever I tried to express that I needed help, the response I got almost made it worse and made me feel more discouraged and confused. 
+
+So I found two coding tutors who could explain how to code.  
+
+Lesson 1 (4/20:  What is an array?)
+
+I know what an array is in theory, but not enough to have an idea how to begin writing or structuring one in coding language.  When I asked this question to my tutor, he began by asking me if I knew how to use an array.  I knew an array had something to do with Particle Systems (i tried watching Daniel Shifman's videos 10 times, but am just not used to teaching myself through YouTube lectures, especially when I'm not sure how they relate to what we do in the class.)
+I did however remember the example that Daniel Shifman referenced, which was the first CGI scene in a hollywood movie (the name is on my fingertips, but i'm not going to break my flow to google it now), which showed debris flying off of an exploding planet. I know that arrays are made up of classes.  And I think that arrays help define a function that can be applied to an infinite amount of objects while also creating random or distinct functions for different objects.  I know that for my music video midterm, I used an array to create arc rotations that correlated to an index valued defined by "player position."
+
+The tutor helped me understand for loops better, while explaining the code that makes an array do what it does, and more importantly HOW TO USE IT.  
+
+
+
+## Journal 18 April 16
+I was thinking about the Final project.  I wanted to make some kind of tool that would help me re-activate my social network, like an "interactive invitation" that I can send out through my mailing list and embed on my Wix or Squarespace website.  Ten years ago, when Facebook was new and I was young and more enthusiastic, I had much success creating content campaigns and events as a community organizer and then as a social media consultant.  I think I was using the platform in an innovative way, and for better or worse, developed a distinct voice.  I believe that distinct voice led to high levels of engagement (based off of my data analysis and tracking).  I wonder what a wireframe of an interactive invitation/email collector/ membership organizing tool would even look like?
+
+Again, I will avoid being tempted to go down that rabbit hole, and just stick to something practical that builds off of my midterm code, so that I can actually focus on learning concepts in a modular way over the next few weeks.
+
+## Journal 17 April 15
+I am glad that there will be a few refresher sessions with Che-Yu.  It is hard to think about making things, as well as learning new concepts in coding, as well as refreshing my math and physics.  The more the semester goes on, I do feel as though I am understanding "coding" on a very general level.  I would love to dive deeper into theory, logic systems, practice drills, and specific applications of code in apps that impact social behavior.  I wonder what other departments at NYU offer theoretical courses on coding next semester?
+
+## Journal 16 April 8
+I recently read about coding video for research in another class.  It was interesting to learn about the process of coding video manually to test for specific research or design variables.  We also learned about face recognition software and other new tools that help speed up and enhance this process.  I was tempted to play around with this for my Final, since it would be useful.  But it's probably beyond the scope of this class, and I would rather use the time I have to focus on really understanding the minim music video I made for the midterm, and thinking about how I can iterate off of that.
+
+## Journal 15 April 5
+I am interested in how people are using code for research, data collection ,and social media tools.  I'm not sure where to begin to look for examples that are outside of art and exhibits, but more for practical purposes.  
+
+## Journal 14 April 1
+I want to learn how to create classes for my music video code.  I want to play around to create a storyboard that relates to "player position."   
+
+I wish we had more time to work at our own pace in class.  It would be good to have a few minutes to work with another student to figure out mutual problems.  I hope to learn more but staying focused on the idea of coding music videos, or songwriting/composing algorithms, and computational filmmaking. Or by tackling bite-size lessons each week that relate to the lesson from the previous week.  
+
+https://www.filmindependent.org/blog/hacking-film-exactly-computational-filmmaking-mean/ 
+
+## Journal 13 March 30
+I thought this blog post was interesting, because I have been thinking about how creative coding and self-led learning requires a process.  
+
+“Anyone Can Code” https://prolost.com/
+
+No, they can’t. Not just anyone can make an app. Exhibit A: People don’t.
+
+That first iMac did ship with AppleScript, a well-intentioned, if misguided attempt to dress up code as plain English. OS X shipped with a terminal app that could run bash and Python.
+
+Scripting is powerful, and significantly less intimidating than coding an app. But scripting is still coding, and most people find writing code intimidating, becuase it has nothing to do with their creative work.
+
+No normal people ever used these tools to make their computer-centric work easier. Building apps, large or small, became exclusively the domain of programers. A rift was starting to form between computer users and the super-users who could repurpose the computer to do their will.
+
+Xcode is how you make iOS apps, and it’s about as anyone-friendly as an Apollo capsule.
+Xcode is how you make iOS apps, and it’s about as anyone-friendly as an Apollo capsule.
+
+Programing is great, but it’s not using a hammer to build a jig. It’s using a hammer-factory to build a hammer. When the tool-making tools don’t look anything like the work-making-tools, the worker is disempowered. Unless your work is making code, coding isn’t tinkering.
+
+Computers from 1998 to the present day have disempowered their users by not shipping with simple, easy-to-use tools for tinkering.
+
 ## Journal 12 March 25
 I started working with this AI-driven video app called Trash.  It is making me think about how we understand templates for audio-visual story telling, especially using mobile devices as capturing as well as sharing tools.  I wonder how my ventures into coding music videos might (or might not) have some kind of overlapping frameworking of thinking about the relationship between sound and video.
 
-##Journal 11 March 19
+## Journal 11 March 19
 
 I played around with the minim library.  There is a lot to learn, but I started playing around with the basic functions that I kind of understand (color) and circle.  The circle didn't do what I expected.  That's because it's important to understand the buffersize & play position variable thing.  I'm only beginning to grasp the idea of plotting the frequencies as x,y coordinates on the canvas.
 
 I am beginning to feel like this is a starting point for me to play around with and learn more about coding, since I can see myself uploading tracks that I make and playing around with the potential of audio visualization for my art.  I hope to be able to clarify my process and collaboration skills throughout this class, so I can understand the complexities of working with sound in processing.
 
-##Journal 10 March 11
+## Journal 10 March 11
 
 Usually journaling and expressing myself is super helpful in self-learning and research, but this whole github thing makes me feel handicapped. But I am determined not to get stuck.  Just the very thought of how frustrating it's going to be to upload this journal distracts me from reading and thinking.
 
@@ -28,7 +105,7 @@ Here's my plan:
 3. Think about how I want to represent the sound in color, shapes, motion. 
 4. I already have a tutor (my baby brother who is so smart and can deal with my passionate personality) on call to help me as I work, so I don't get stuck and waste time
 
-##Journal 9 March 6
+## Journal 9 March 6
 
 It was helpful to brainstorm my idea in class.  I was amazed by the feedback I got.  My brain is probably oversaturated with complex abstract ideas that usually perplex or irritate people, but being able to share ideas with my peers was helpful both practically and emotionally. 
 
@@ -56,7 +133,7 @@ I read this description for an internship at IDEO, a place where I think I'd lik
 Is this what we are supposed to be learning in class?  everything either sames too vague or too specific.  I hope that I would feel more confident about my 
 experience building simple, interactive, coded prototypes using HTML and Javascript, and more importantly why that would help in a team that's prototyping and creating strategies and digital products with IDEO. 
 
-##Journal 7
+## Journal 7
 
 I read this article about a guy who taught himself how to code. https://www.ideo.com/blog/how-i-taught-myself-to-code-in-3d. What is clear to me , is that most people learn new skills because they have an idea that they are passionate about, which allows them to fixate enough to obsessively try to figure out different approaches for problem-solving for achieving their vision.  I definitely feel like I have many clear and well-researched ideas, but need to develop better tools and systems for bringing these ideas to life through prototyping, feedback, processes, and collaborators who reinforce the focus. 
 
@@ -66,19 +143,19 @@ I still need to figure out how to use arrays.  I missed part of last class, and 
 
 I hope these journals upload!
 
-##Journal 5
+## Journal 5
 
 I am interested in how interaction works.  I am interested in how coding provides frameworks for data.  I have to catch up on reading
 
-##Journal 4
+## Journal 4
 
 I finally submitted my simple game homework.  I experimented with conditional statements and motion.  I want to play around more with colors changing but I guess I should move on the next homework.  I have to figure out how to set a variable for score. 
 
-##Journal 3
+## Journal 3
 
 We decided to create a navigation game that would teach kids how to explore the boroughs of NYC.  We are creating a prototype for a game that would be like Carmen Sandiego / PokemonGO but would encourage people in different local neighborhoods to explore museums, parks, local businesses, community spaces in an engaging way. 
 
-##Journal 2
+## Journal 2
 
 I was really excited to write about a project that I'm developing for Engineering Week at the New York Hall of Science. But I still don't undestand how journaling on Github works. It took me a long time to get to this page, and I'm not even sure if it's correct. And i forgot what I wanted to write about.
 
@@ -88,7 +165,7 @@ The idea is to create a game that helps young New Yorkers map out how to get aro
 
 
 
-##Journal 1
+## Journal 1
 Welcome to the Roo-s-Journal wiki!
 
 Hello! I'm Roo, and I am an artist & researcher, who is going through a bit of identity crisis. I started off as a social media consultant for social innovation start-ups in 2009. My most exciting project to date was creating a role for myself at The Music Building, a 12-story building in Times Square dedicated to and informally run by musicians since 1979. I was hired to create their Facebook page, and turned the opportunity into a 4-year project where I researched how musicians and artists use social media to collaborate, produce, and promote their work. I ran a physical studio space (an essential requirement to my creative process) where I experimented with building a sharing economy platform for the members of The MB. I wanted to turn our community into a DIY production house, where the talented artists who inhabited this space could pool resources and ideas to quickly create high-quality videos & social media content that engaged fans and highlighted the magic that happens behind the scenes in a digital-era punk rock studio (this was all before FB live existed). Some key highlights from this era were amazing parties (and beautiful photos) that were documented on our Facebook page (which hit over 10,000 fans though now no one cares about all this content), 50+ installments of a YouTube web series about the state of music in NYC (we interviewed NYC musicians and influencers about how gentrification, technology, politics has transformed the city over the past 20 years and joining NEW INC in their first year, to work actually developing an app that could manage and monetize creative communities (www.withfriends.co). Here's consulting website: www.bettercommunity.biz
@@ -104,12 +181,4 @@ I hope that learning the basics of coding will somehow help tell my story better
 I also wish I could create a kickass business proposal for how "Withfriends.co" could create a monetizable membership program for The Music Building community... since the data I collected during that time played a huge role in designing the platform. I need help telling my story and pitching ideas and solutions that build off of my research and analysis of the NYC creative/entrepreneurial community.
 
 I remember being really inspired by Bjork and her "Biophilia" project from 2011 or so. I see a lot of art and music and sometimes I see cool things here and there, but rarely remember the names of the artist because they sound very generic/homogenous to me, and i guess i wish society did a better job of cultivating concepts that come through collective consciousness, rather than attributing them to individuals who never truly are the "first" "the best" or "the most" of anything.
-
-
-
-
-
-
-
-
 
