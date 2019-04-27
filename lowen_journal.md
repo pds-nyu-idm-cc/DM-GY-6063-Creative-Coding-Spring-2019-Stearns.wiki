@@ -1,3 +1,23 @@
+## Encouragement comes when you least expect it
+### March 26
+Whew. Today I had the worst headache ever. Maybe the pigtails I put in my hair today were too tight? Maybe my glasses were really starting to kill me from the bridge of my nose inward. Maybe my mind is just tired. Either way, my attention span in my EdTech course was virtually non-existent until Jan Plass began his guest lecture an hour in.
+
+I never heard of him and did not know he is the inaugural holder of the Paulette Goddard chair in Digital Media and Learning Sciences in Steinhardt or that he co-directs the Games for Learning Institute and is the founding director of the CREATE Consortium for Research and Evaluation of Advanced Technology in Education. I feel as though my course selection for this semester was specifically curated for what I needed to be exposed to in order to grow and truly work in this field digital media and child learning. He found his choir in me today as he preached a sermon I needed to hear (again).
+
+He shared his desgn process (below), which was great as you can always improve your own process. My includes lots of research and guess & checks. But what captivated me most was this formula to guide development:
+
+- Im developing a _____ (why?)
+- with the main feature ___ (why?)
+- in order to help people who are ______ (what are their characteristics?)
+- become better at _____ (how was this chosen?)
+
+He called it his logic model and I used my Letter Learner game as an example to share with the class. I soon learned that I technically did not make a game (games have points and goals to achieve, my Letter Learner generates images and plays sounds on key pressing). I learned the importance of media selection and how people over complicate things often by selecting new technologies just because they are new, or even a technology at all when physical/traditional mediums could be just as effective. I also learned that you are not recreating the wheel. There is research available on about everything with data available on its effectiveness. If a learning theory was disproven ten years ago, please don't think it will magically start working for you and your users.
+![Image of Jan Plass' design process](http://i66.tinypic.com/2lm5hzs.png)
+
+I felt pretty defeated today. I felt very tired. I also felt like this was all worth it though as I finalize Letter Learner and my first child learning experience. I want to do more research into what makes children learn the alphabet best and update the imagery to be more engaging as well as re-record th voice with my own. I have seen research on why a woman's voice is better for these kind of interactions (i.e. Siri) but I want to have real references and findings for each design choice I make. I also started working on a new interface for the home screen via Illustrator and vectors obtained from FreePik (below). It is going to be great. I feel it.
+
+![Image of new start screen draft with characters](http://i64.tinypic.com/1zmk1hk.jpg)
+
 ## The Development of Letter Learner
 ### March 12
 Everything happens for a reason but I feel as though I wasted valuable time on researching platformer games that could have been used to perfect my Letter Learner (copyright soon pending). I found that using vectors to draw the letters opposed to stock images would allow me more control over the coloring and patterns with user input . I know interactivity was a necessity to keep child engagement so redrawing the texture on repreated key presses seemed great. Children love [textures](https://www.modernmom.com/different-kinds-of-textures-for-children-123633.html) and I am thinking of them first. Next, I needed sound. 

@@ -1,5 +1,195 @@
 # Iris Chen's Creative Coding Journal
 
+## Monday, March 25th
+
+### Journal 17: Midterm Update
+
+It's been a while since I worked on the project because of spring break. Today I met with our GA Che-yu and asked about the particles system and noise. I don't know why but these two concepts (especially noise) are very abstract to me. 
+
+This is what I had so far trying to figure out the motion. No arrays yet.
+
+```
+float total = 100;
+float noiseScale = 800;
+float radius;
+Particle p;
+
+void setup() {
+  size (500, 500);
+  background (0);
+
+  p = new Particle(new PVector(random(width), random(height)));
+}
+
+void draw() {
+  noStroke();
+  smooth();
+  fill(255);
+  for (int i=0; i<total; i++) {
+
+    radius = map(i, 0, total, 2, 4);
+  }
+
+  p.move();
+  p.display();
+}
+
+class Particle {
+  PVector position;
+  PVector velocity;
+  PVector direction;
+  PVector acceleration;
+  float speed = 0.4;
+
+  Particle (PVector l) {
+    acceleration = new PVector(0, 0.05);
+    velocity = new PVector(random(-1, 1), random(-2, 0));
+    direction = new PVector(0, 1);
+    position = l.copy();
+  }
+
+  void move() {
+
+    //float angle = noise(time)*noiseScale;
+    float angle = noise(position.x/noiseScale, position.y/noiseScale)*noiseScale;
+    direction.x = cos(angle);
+    direction.y = sin(angle);
+    velocity = direction.copy();
+    velocity.mult(speed);
+    position.add(velocity);
+  }
+
+  void display() {
+    //fill(255,0,0);
+    ellipse(position.x, position.y, radius, radius);
+  }
+}
+```
+
+
+I originally wanted to add interaction—all the lines avoiding the mouse when it's moving on the screen. Che-yu showed me how to do it on p5.js. Essentially it's about creating the distance. I will still need to do that in Processing.
+
+```
+		let mouseVec = createVector(mouseX,mouseY);
+		let dd = p5.Vector.dist(mouseVec,this.pos);
+		if ( dd<300){
+			this.pos.add ( mouseVec.sub( this.pos ).normalize().mult(-100/dd) )
+		}
+		this.pos.add(this.vel);
+```
+
+But it turned out that once the lines avoid the mouse, it wouldn't go back to the original place. It actually looks very messy.
+
+![](images/ychen_images/movingfailed.png)
+
+
+
+## Friday, March 15th
+
+### Journal 16: Midterm Update 
+
+I tried to incoporate the idea of time += increment into making the moving lines/pattern (similar to [Junyi Zhou's Starry Night](https://www.openprocessing.org/sketch/577742)), but it didn't work.
+
+```
+float total = 100;
+float noiseScale = 800;
+
+Particle [] allp = new Particle[100];
+
+void setup(){
+  size (500,500);
+  background (21,8,50);
+  
+  for (int i=0; i<allp.length; i++){
+   allp [i]= new Particle();
+  }
+}
+
+void draw(){
+  
+  for (int i=0; i<allp.length; i++){
+    //p[i] = new Particle();
+    //Particle p = new Particle();
+    Particle p = allp[i];
+    p.move();
+    p.display();
+  }
+  //float radius = map(i,0,total,2,4);
+
+  //fill(69,33,124);
+  
+}
+
+class Particle{
+  PVector location= new PVector(0,0);
+  PVector velocity= new PVector(0,0);
+  PVector direction= new PVector(0,0);
+  
+  Particle (float x, float y){
+    //float x;
+    //float y;
+    //float x = location.x;
+    //float y = location.y;
+    location.x=x;
+    location.y=y;
+    //location =x;
+  }
+
+ 
+  void move(){
+    float time =0;
+    float increment = 0.01;
+    
+    time = time + increment;
+    
+    float angle = noise(time)*noiseScale;
+    location.x = cos(angle);
+    location.y = sin(angle);
+  }
+  
+  void display(){
+    stroke(0);
+    strokeWeight (2);
+    fill(127);  
+    ellipse(location.x, location.y, 12, 12);
+  }
+}
+```
+
+
+## Thursday, March 14th
+
+### Journal 15: Learning about noise
+
+Today I watched several Daniel Shiffman's videos trying to understand noise, map and more on arrays.
+
+After watching the tutorials, I think I (sort of) figure out what noise is and how it works. 
+
+```
+float t=0;
+float noiseScale = 400;
+
+void setup(){
+  size(600,400);
+  //background(0);
+  //frameRate(10);
+}
+
+void draw(){
+  background(0);
+  noStroke();
+  fill(255);
+  smooth();
+  
+  t=t+0.01; //time and increment
+  
+  float x = noise(t)*noiseScale;
+  //x = map(x,0,1,0,width)
+  ellipse(x,height/2,40,40);
+
+}
+```
+
 ## Tuesday, March 12th 
 
 ### Journal 14: Processing Libraries
