@@ -1,3 +1,32 @@
+# **April 23, 2019**
+I accept 100% responsibility for my success and shortcomings-
+My difficulty with coding is probably due to my lack of foundational knowledge in physics and/or calculus but I'm thriving in developing my business thesis. I remember some of the concepts but it's been such a long time. To illustrate my frustrations, I conceptually understand the inner workings of an idea, but its a challenge attempting to execute it despite the semester long study. Am I willing to give up? Not really BUT I have to focus on learning as much as I can in order to apply it to my startup journey. At best, I'll be able to articulate my ideas clearly to my developers and direct my energy towards business strategy, partnerships, and fundraising. 
+
+# **April 16, 2019**
+I accept 100% responsibility for my success and shortcomings-
+I got accepted into the Summer Sprint but I'm struggling writing code for my classwork and homework assignments. Although I've been receiving help from the TA, the concepts aren't sticking because I haven't developed fluency in Processing.
+
+On another note, I've submit my sketches to my 3D modeler who is creating some mock ups for my team to begin working on the demo for the Summer Launch Pad program. I'm extremely excited about the progress we've made thus far.
+
+# **April 10, 2019**
+I was invited to Cooper Union to serve as a guest judge for their upcoming Saturday STEM program. 
+
+# **April 9, 2019**
+Summer LaunchPad Interview
+Today was a glorious day! The Summer LaunchPad interview was AMAZING! 
+
+# **April 5, 2019**
+Visiting an elementary school in Red Hook, Brooklyn
+
+The purpose of my visit to P.S.676 was to observe my target audience for the prototype that I'm developing.
+
+As an entrepreneur, I think its important to understand the needs of my end-users and be able to create solutions that solve their needs while providing tremendous added value.
+
+To bring this back to creative coding, its hard for me to separate what I'm pursuing professionally from the course requirements and expectations. If this makes sense, I have a difficult time thinking outside of my intentions to build narrative-based games.    
+
+# **March 29, 2019**
+StartUp Boot Camp
+
 # **March 25, 2019**
 Science Fair Demo-Day
 

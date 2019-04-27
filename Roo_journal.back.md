@@ -1,5 +1,11 @@
-##Journal 11 March 12
-I am trying to get help, try try again
+## Journal 12 March 25
+I started working with this AI-driven video app called Trash.  It is making me think about how we understand templates for audio-visual story telling, especially using mobile devices as capturing as well as sharing tools.  I wonder how my ventures into coding music videos might (or might not) have some kind of overlapping frameworking of thinking about the relationship between sound and video.
+
+##Journal 11 March 19
+
+I played around with the minim library.  There is a lot to learn, but I started playing around with the basic functions that I kind of understand (color) and circle.  The circle didn't do what I expected.  That's because it's important to understand the buffersize & play position variable thing.  I'm only beginning to grasp the idea of plotting the frequencies as x,y coordinates on the canvas.
+
+I am beginning to feel like this is a starting point for me to play around with and learn more about coding, since I can see myself uploading tracks that I make and playing around with the potential of audio visualization for my art.  I hope to be able to clarify my process and collaboration skills throughout this class, so I can understand the complexities of working with sound in processing.
 
 ##Journal 10 March 11
 

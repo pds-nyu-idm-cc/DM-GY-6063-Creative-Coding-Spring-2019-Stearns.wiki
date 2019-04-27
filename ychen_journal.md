@@ -1,5 +1,340 @@
 # Iris Chen's Creative Coding Journal
 
+## Monday, April 22nd
+
+### Journal 26: Some examples
+
+In the meantime, I saw these two examples on Open Processing that illustrate waves and texture without using arraylist. Will check these out as well.
+
+* [Waves Fork But Now In Techicolor](https://www.openprocessing.org/sketch/698411) by Amarithecat
+* [waves_fullscreen](https://www.openprocessing.org/sketch/689194) by Markus Ope
+
+### Journal 25: Final Project Progress - Flocking
+
+I've been sick in the past couple of weeks so I didn't have much time to work on the final project. However, I started watching Daniel's videos on [flocking and steering behaviors](https://www.youtube.com/watch?v=JIz2L4tn5kM&list=PLRqwX-V7Uu6YHt0dtyf4uiw8tKOxQLvlW) after getting feedback from the pitch presentation. 
+
+I was also looking at the [flocking](https://processing.org/examples/flocking.html) example on Processing and noticed that it's using an arraylist, which I am not familiar with. It also starts to get a bit confusing when applyForce comes in.
+
+```
+  void applyForce(PVector force) {
+    // We could add mass here if we want A = F / M
+    acceleration.add(force);
+  }
+
+  // We accumulate a new acceleration each time based on three rules
+  void flock(ArrayList<Boid> boids) {
+    PVector sep = separate(boids);   // Separation
+    PVector ali = align(boids);      // Alignment
+    PVector coh = cohesion(boids);   // Cohesion
+    // Arbitrarily weight these forces
+    sep.mult(1.5);
+    ali.mult(1.0);
+    coh.mult(1.0);
+    // Add the force vectors to acceleration
+    applyForce(sep);
+    applyForce(ali);
+    applyForce(coh);
+  }
+```
+
+In the next couple of days I will try to work on the flocking example and use it in my sketch.
+
+## Monday, April 15th
+
+### Journal 24: Video export
+
+Today I tried to export somework using the video export library available on Processing.org. However, the ffmpeg file didn't work at all which also prevented me from actually exporting. 
+
+```
+VideoExport error: Ffmpeg failed. Study /Users/yuantingchen/Documents/Processing/libraries/VideoExport/examples/interactive/ffmpeg.txt for more details.
+
+```
+I tried unzipping the ffmpeg file following the instructions but there was no application set to open it.
+
+However, I was able to find Daniel's tutorial on [How to render Processing sketch as a movie](https://www.youtube.com/watch?v=G2hI9XL6oyk&t=18s) and successfully made a quicktime video. The sketch I saved is the pixels exercise with the shimemring effect I mentioned in the previous journal. Also submitted in this week's homework folder!
+
+This method works, but I feel like it's taking a lot of space with all the output images and the video file. Would the video export library be more convenient? 
+
+## Sunday, April 14th
+
+### Journal 23: Pixels
+
+I've been watching Daniel's videos on [pixels](https://www.youtube.com/watch?v=j-ZLDEnhT3Q&list=PLRqwX-V7Uu6YB9x6f23CBftiyx0u_5sO9&index=5) and I really want to re-create the "shimmering" effect he did for his example on the assignemnt this week.
+
+Shimmering effect:
+
+```
+PImage img;
+
+void setup() {
+  size(640, 360);
+  img = loadImage("redboat.JPG");
+}
+
+//shimmering ish
+void draw() {
+  for (int i = 0; i<100; i++) {
+    float x = random(width);
+    float y = random(height);
+    color c = img.get(int(x), int(y));
+    fill(c, 20);
+    noStroke();
+    ellipse(x, y, 16, 16);
+  }
+}
+
+```
+A quick screengrab of it:
+
+![](images/ychen_images/shimmering.png)
+
+However, I wasn't able to add it to the assignment—strill trying to figure out in what function I should put this.
+
+
+## Monday, April 8th
+
+### Journal 22: Final Project Brainstorm
+
+For the final project, I want to add some texture to my midterm project as well as sound/background noise. 
+
+Today I looked up some examples that have some sort of 3D effects.
+
+- [Dream Space Rain](https://www.openprocessing.org/sketch/378708) by Konstantin Makhmutov
+- [Wandering in Space](https://www.openprocessing.org/sketch/492680) by R.M
+
+
+
+## Sunday, April 7th
+
+### Journal 21: Final Project Brainstorm
+
+In the past couple days I've been thinking what I want to do for the final project. I know that I want to build on the midterm—using particles and creating a flowing pattern—but I don't know what direction I want to take. 
+
+I was browsing some of the sites I usually get my inspiration from, and found an installation named **Waves of Light** by [teamLab](https://www.teamlab.art/). It's a 3D simulation of running water inspired by Japanese painting. 
+
+**Waves of Light**
+![](images/ychen_images/waves.jpeg)
+
+[See the video here](https://www.teamlab.art/w/waves-of-light/).
+
+This is a large installtion done by teamLab. I couldn't find any information on what programs they use. But they very briefly explain the creation of this piece:
+
+> The movement of waves in water is simulated in a computer-generated three-dimensional space. The water is expressed as a continuous body after calculating the interactions of hundreds of thousands of particles. To visualize the waves, the behavior of the particles of the water was then extracted and lines were drawn in relation to the movement of the particles. The wave created in a 3-D space is then turned into an artwork in accordance with what teamLab refers to as ultrasubjective space.
+
+Creating this simulation is definitely too complicated for me as of now, but I was thinking to turn my midterm project into a flowing pattern that's in a three-dimensional space. Perhaps adding some texture. Or perhaps I could also add a background music—some kind of white noise of water—to complement the visual.
+
+
+## Sunday, March 31th
+
+### Journal 20: Midterm Update - "tails"
+
+Tried to fix the tails by changing the angle of moving particles! It was orignially ***noiseScale** which is 800. I changed it to ***10** and the tails are significantly reduced. However, the problem is that the particles also stopped re-appearing.
+
+```
+float angle = noise(position.x/noiseScale, position.y/noiseScale)*10;
+```
+
+No tails, but we don't get more particles. This is a screenshot after everything stopped running:
+
+![](images/ychen_images/midterm3_stop.png)
+
+#### 
+
+
+## Thursday, March 28th
+
+### Journal 19: Midterm Update - color
+
+Played with the color.
+
+```
+  void changeColor() {
+    if (mouseY > 0 && mouseY < height) {
+      pcolor = color (noise(mouseY/50,100)*300,noise(mouseX/50,200)*300,noise(mouseY/50,300)*255);
+    } else {
+    }
+  }
+```
+
+Got this.
+
+![](images/ychen_images/midterm3color.png)
+
+Will experiment more.
+
+
+## Wednesday, March 27th
+
+### Journal 18: Midterm Update - mini milestone
+
+So...I was really struggling with the arrays since my codes wouldn't show the multiple particles I was imagining. I felt like I didn't fully understand how arrays work so I went back to Daniel's videos ([arrays](https://www.youtube.com/watch?v=NptnmWvkbTw&list=PLRqwX-V7Uu6bO9RKxHObluh-aPgrrvb4a) & [class](https://www.youtube.com/watch?v=XwfOVFelLoo)). 
+
+I started with just 2 objects and followed along with Daniel's example. I was finally (finally) able to make them appear. See here:
+
+```
+int total = 2;
+int noiseScale = 800;
+float radius = 5;
+Particle p;
+
+Particle [] allparticles = new Particle[total];
+
+void setup() {
+  size (500, 500);
+  background (0);
+  frameRate(500);
+
+  allparticles[0] = new Particle();
+  allparticles[1] = new Particle();
+}
+
+void draw() {
+  allparticles[0].move();
+  allparticles[0].touchedEdge();
+  allparticles[0].display();
+
+  allparticles[1].move();
+  allparticles[1].touchedEdge();
+  allparticles[1].display();
+}
+
+class Particle {
+  PVector position;
+  PVector velocity;
+  PVector direction;
+  PVector acceleration;
+  float speed = 0.5;
+
+  Particle () {
+    float x = random(width);
+    float y = random(height);
+
+    acceleration = new PVector(0, 0);
+    velocity = new PVector (0, 0);
+    direction = new PVector(0, 0);
+    position = new PVector (x, y);
+  }
+
+  void move() {
+    float angle = noise(position.x/noiseScale, position.y/noiseScale)*noiseScale;
+    direction.x = cos(angle);
+    direction.y = sin(angle);
+    velocity = direction.copy();
+    velocity.mult(speed);
+    position.add(velocity);
+  }
+
+  void touchedEdge () {
+    if (position.x > width || position.x <0 || position.y > height || position.y <0) {
+      position.x = random (5, width);
+      position.y = random (5, height);
+    }
+  }
+
+  void display() {
+    noStroke();
+    smooth();
+    fill(255);
+    ellipse(position.x, position.y, radius, radius);
+  }
+}
+
+```
+
+And then I started adding for loops so I could have more particles...and it worked!! See here:
+
+```
+int total = 20;
+int noiseScale = 800;
+float radius;
+//Particle p;
+
+Particle [] allparticles = new Particle[total];
+
+void setup() {
+  size (500, 500);
+  background (0);
+  frameRate(500); //to speed up the movement
+
+  //for the size of the moving particle
+  for (int a = 0; a < total; a++) {
+    radius = map (a, 0, total, 1, 2);
+  }
+
+  //setting up multiple particles
+  for (int i=0; i <total; i++) {
+    allparticles[i] = new Particle();
+  }
+}
+
+void draw() {
+
+  allparticles[0].move();
+  allparticles[0].display();
+  allparticles[0].touchedEdge();
+
+  //allparticles[1].move();
+  //allparticles[1].display();
+  //allparticles[1].touchedEdge();
+  //background (0);
+}
+
+class Particle {
+  PVector position;
+  PVector velocity;
+  PVector direction;
+  PVector acceleration;
+  float speed = 0.5;
+
+  Particle () {
+    float x = random(width);
+    float y = random(height);
+
+    acceleration = new PVector(0, 0);
+    velocity = new PVector (0, 0);
+    direction = new PVector(0, 0);
+    position = new PVector (x, y);
+  }
+
+  void move() {
+    float angle = noise(position.x/noiseScale, position.y/noiseScale)*noiseScale;
+    direction.x = cos(angle);
+    direction.y = sin(angle);
+    velocity = direction.copy();
+    velocity.mult(speed);
+    position.add(velocity);
+  }
+
+  void touchedEdge () {
+    if (position.x > width || position.x <0 || position.y > height || position.y <0) {
+      position.x = random (10, width);
+      position.y = random (10, height);
+    }
+  }
+
+  void display() {
+    noStroke();
+    smooth();
+    fill(255);
+
+    ellipse(position.x, position.y, radius, radius);
+  }
+}
+
+```
+Here's the screenshot of the result:
+
+![](images/ychen_images/midterm3.png)
+
+I noticed that some of the paths overlap each other and that a lot of the original start points have this tail-like look—trying to figure out how to fix it.
+
+**What's next:**
+
+- Fix the "tails," if I can.
+- Change the colors of the particles. I also want to change the overall color as the mouse moves around.
+- Try to make the lines avoid the mouse as it moves/drags. I am still looking at the codes Che-yu helped me and working with the "related distance" he mentioned.
+
+
 ## Monday, March 25th
 
 ### Journal 17: Midterm Update

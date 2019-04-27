@@ -1,5 +1,154 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, April 23, 2019
+### Journal 19: Final project update: Color Tracking
+
+I have been watching Daniel’s tutorial on Computer Vision and played around with the [Blob Detection](https://www.youtube.com/watch?v=h8tk0hmWB44&list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8&index=5&t=0s) example. 
+
+It’s built on pixel [motion detection and color tracking](https://www.youtube.com/watch?v=nCVZHROb_dE&list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8&index=5). 
+
+The source code is [here](https://github.com/CodingTrain/website/tree/master/Tutorials/Processing/11_video). 
+
+So, the blob was created under an Arraylist, and using the keys can decrease or increase the distance of threshold. The cold went through all the screens to look for the pixels that match the color we pointed, and then a square blob will pop up on the similar color. When blobs are close to each other, they merge into a bigger blob. I added a PVector to show the pixels in the blob, and it looks like x-ray photo.
+
+Here is a screenshot of the update on my final project:
+![](images/yzhu_images/1.jpg)
+![](images/yzhu_images/2.jpg)
+(Blobs merge into each other when the distance of threshold is close.)
+
+I think it’s a very good start for me to explore the design of a cooler blob which can turn user into something else on the screen. For example, I can try to conduct an art piece to let people realize how they are often captured on security camera; or what it looks like with obesity; or how human relationships can build up a community to construct a bigger picture.
+
+I can probably add one more Arraylist for another PVector that responds to the merge of blobs. For example when the blobs collide it sparks.
+
+
+## Monday, April 22, 2019
+### Journal 18: Inspiration: Microsoft Kinect
+
+Except the computer vision that I have been exploring, I also found Daniel Shiffman’s tutorials on [Kinect and Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZMlWHdcy8hAGDy6IaoxUKf). 
+
+This playlist covers how to use the Microsoft Kinect depth sensor (both version 1 and version 2). At present, the videos cover how to work with the raw depth data using Processing.  It also covers skeleton tracking with the Microsoft SDK on windows, as well as how to work with the Kinect in p5.js.
+
+Sadly, I don’t own a Microsoft Kinect depth sensor, so I can’t really run the result to see how it looks like. But, I think so far it’s good for me to learn more about the pixels. As far as I understand, the Kinect works on detecting pixels and pixel sorting to map out the depth of images.
+
+## Tuesday, April 16, 2019
+### Journal 17: I turned myself into a gorilla!
+
+I really enjoy the final assignment of pixel sorting and image manipulation. I made a mouse-triggered interactive mirror (I used still image of myself instead of live camera, so not exactly a mirror) to turn myself into a gorilla. According to the requirement, I used pixel sorting, filter() to invert the image, brightness() to dissolve the image and saturation() to make it exaggerated.
+
+The result turns out good! I can show the process of my face turning into a monster. Swipe left will show my original face and moving right will turn into the gorilla. Pressing “s” key can also save the screenshot.
+![](https://i.imgur.com/irXmjHf.gif)
+
+I have already been thinking about using a lot of headshots to create a horror music video! Probably I will make one for Gorillaz’s song. Super excited!
+![](https://static.stereogum.com/uploads/2014/07/01bff2a9-608x547.jpg) 
+
+## Monday, April 15, 2019
+### Journal 16: Inspirations
+
+As I mentioned earlier in my journals, I work and live few blocks away from the [Coolture Impact](https://www.cooltureimpact.com/), an interactive public art platform at Port Authority Terminal. 
+
+One of the interactive artwork featured recently is Stardust Wishes. It offers visitors a unique experience of this emerging art form. By moving, dancing, waving, or pointing, visitors create their own spectacular light show. Whether shooting holiday fireworks across the massive screen, effortlessly creating swirls of kaleidoscopic colors with a wave of the hand, or swaying an abstract deco cityscape of light, they are essential participants in a unique artistic experience.
+
+![](http://noirflux.com/wp-content/uploads/2019/02/MVI_2551.MP4.00_04_17_43.Still002.jpg)
+
+Stardust Wishes also offers the visitor the opportunity to see and capture themselves through the magic of Stardust Me!, a unique selfie photo booth that will capture their image surrounded by fantastic effects and actually incorporate themselves within the artwork.
+
+The last time I mentioned about the project, I still have no idea how it was made, or whether the motion was detected by Leap Motion or any other form of fancy motion detection cameras.
+
+Now, after playing around with computer vision, I think it’s possible for me to recreate something like it.
+
+I was watching [Daniel’s tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) on computer vision, and I was able to find some very cool code to play around with the idea of motion tracking, color tracking, and pixel sorting. I want to keep explore the possibility of creating interactive art using the combination of these three. I also want to learn how to export the project into large resolutions to be projected on a wall, like the Coolture Impact projects.
+
+
+## Tuesday, April 9, 2019
+### Jouranl 15: Thoughts on Final Project
+
+For Final project, I want to keep exploring the live camera interaction artwork with Computer Vision and P5JS. I want to show my capability of creative coding in use of conditional loops, arrays, PVector, images, and imported libraries.
+
+Here are some of my ideas for final project, I will eventually pick one from the list below:
+
+1. For my UX design class, I want to keep exploring the possibility of interactive selfie stickers. I want to be able to animate images and sound.
+
+2. As an amateur musician, I want to try out audio visualization to create VJ templates for future live concert and music videos. Maybe the audio library and Computer Vision library can be working together? I suppose that’s going to take a lot of computer storage.
+
+3. As a multimedia journalist, I want to create an interactive data visualization for an upcoming report on the increasing challenge for foreign students to get an H-1B work visa in the US. I have the visa-related data from last year, and I want to visually show how many applicants have been experiencing hurdles during the process.
+
+I also want to know how to export the Processing works to website and mobile devices for prototyping.
+
+## Monday, April 8, 2019
+### Jouranl 14: Inspiration
+
+I have been browsing other’s interactive artwork and tried to get inspired for the final project. I was searching “camera motion” on OpenProcessing, and here are some of interesting projects that I found:
+
+This is [Camera motion](https://www.openprocessing.org/sketch/434623) to MSA by Tim Groote. The live camera images are transformed into rainbow color particles and fog which looks pretty cool. Tim coded in Javascript, and I was able to copy the code to P5JS web editor.
+
+[This one](https://www.openprocessing.org/sketch/433957) is also coded by Tim Croote. The dots are all over the screen, and camera movement will transform dots into lines. Again, it’s coded in Javascript and can be recreated in P5JS web editor.
+
+However, I found many examples found on OpenProcessing cannot work while my browser keeps popping up “Uncaught TypeError: Failed to execute 'createObjectURL' on 'URL': No function was found that matched the signature provided”. I tried to copy the code to the P5JS editor, but it still doesn’t work.
+
+I also found Daniel Shiffman’s [tutorial videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) on Computer Vision. I was watching these videos for my midterm project, and I still need to look into his Blob examples.
+
+## Tuesday, April 2, 2019
+### Journal 13: Midterm project process documentation
+
+In this journal, I will document the process of my project-making for midterm.
+
+Firt of all, I had the idea of making an AR selfie app for my UX Design class, which aims to make something for real people in Dumbo, Brooklyn, and addresses on climate change issues.
+
+My plan was to make an AR selfie app for Dumbo visitors to engage them explore the area by collecting AR selfie stickers at different spots. The stickers will only be unlocked on site. When they took the selfie, the app will automatically generated a climate-change-themed poster, saying something like "This is how Dumbo look like in 80 years due to the sea level rising caused by climate change." The app will be part of the "Dumbo Selfie Challenge" social campaign, like the ice bucket challenge, to get viral on internet and make some changes to help protect our planet.
+
+Here is an early [prototype](https://www.youtube.com/watch?v=ECLqdp6bo70).
+
+After a series of user testing, I figured that to make the stickers collectable, I need to cooperate with a popular franchise, like PokemonGo. So I chose Spongebob. 2019 happens to be Spongebob's 20th anniversary, and the undersea animation is a perfect match for showing Dumbo undersea.
+
+![](https://www.latimes.com/resizer/AXYvPAjRRvcTEjMwTfzkxGBgHEM=/800x0/www.trbimg.com/img-5c623424/turbine/la-et-hc-spongebob-20th-best-year-ever-2019021-001)
+
+To make the selfie app prototype, I found Daniel Shiffman's workshop materials on [Face Detection](https://github.com/JudeXSYD/Face-It) in Processing.
+
+There was a lot to read and watch, since everything was brand new to me. I even thought about using a screenshot of myself as a background instead of live camera with facial detection functions to focus on all the techniques I have already learned before midterm.
+
+But, after a week of playing back and forth of the preset examples, I figured out how to add images to my face and change the size of image according to the depth between me and the camera.
+
+I tried out the traditional square to crop the face, the emoji (of course), and even Kim Jeong-eun's face.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3b870f9619aff702a8b6e/1554233484517/Square.gif?format=1500w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3b8ec71c10b120c1ed805/1554233588449/Frog.gif?format=1500w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3b935355e980001da6c15/1554233659387/kim.gif?format=1500w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3bbc839259b00013e47b9/1554234320321/spongeface.gif?format=1500w)
+
+To make the app more interactive, I made a group of bubbles with Array and PVector. The bubbles will respond to mouse clicks and feels like the real bobbles undersea.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3b9b3e4966b6d86aadae2/1554233792987/Bubbles.gif?format=1500w)
+
+Everything looks great until I was trying to put everything together. First of all, Processing crashes every time when I tried to import two libraries at the same time. I presented my work in class and got help with enlarging the program storage.
+
+Secondly, when I was finally able to put everything together, the facial detection functions won't show up on the screen. I tried multiple ways of rearranging the code, but neither way works. So I have to get some help from the teaching assistant.
+
+The TA was super helpful. He told me the problem was the difference between video size and openCV size. They must remain exactly the same. He also showed me how to use pushMatrix and popMatrix to properly frame the images.
+
+The TA also showed me how to make simple animations by using PVector to rotate the stickers.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3bb5feb393132c371af93/1554234215745/spinning+frog.gif?format=750w)
+
+In the final product, I didn't use the stickers to cover the user's face, but to let the characters from Spongebob to stand on the user's shoulder.
+
+During the coding process, I also had some problems with the math, since the video needs to be scaled twice (e.x scale(2);) and pixels need to be translated horizontally to the right. (e.x translate(-200,0);) When I was trying to make the buttons, I have to put in the numbers to try out whether they are properly lined.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3bc3853450acb87cefc45/1554234429465/Screen+Shot+2019-04-02+at+3.46.48+PM.png?format=2500w)
+
+I also confused myself a little bit with the function of mouseClick. I imagined this prototype will be put in use of a smartphone application, so I coded mouseClick for all the interaction. When I try to reset the screen with mousePressed, I forgot it was also used for push away bubbles. So I realized I need to make separate buttons for each function.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3be694e17b62b6db24601/1554235173574/final+bubbles.gif?format=750w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3be9108522972c58b8627/1554235036608/patrick+star.gif?format=750w)
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5ca3beb49b747a3a1ae07fd3/1554235069177/spongebob.gif?format=750w)
+
+In the end, I am very satisfied with the final product. I fulfilled my goal of making an AR selfie prototype that can load vector images according to facial detection; the stickers can be switched with buttons; the bubbles are interactive with user's touch; the photos can be saved with the camera icon... Now, I am confident to use variables, arrays, classes, conditional statements, and code some sort of interaction, and even teach myself how to do things that I didn't learn from the class. I still could not believe I could reach this point only half way through the semester. Of course, there are still a lot to improve with the code structure and readability. For example, I could have created a class for the buttons, instead of coding one by one. I could have leave one more spot for reseting the screen with no stickers. Still, I am super satisfied with what I am capable of doing right now, and I am super looking forward to what I can do in the following few weeks.
+
+
 ## Tuesday, March 12, 2019
 ### Journal 12: Midterm Update-Face Detection
 

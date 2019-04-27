@@ -1,5 +1,71 @@
 # Wen Yu's Creative Coding Journal
+## Sunday April, 14th
+
+Today I tried to combine the pixelsorting with datamoshing. But I have a problem about pixelsorting. After I appreciate the coding of Philps, it troubles me that it is hard for to change the structure from it. I mean, pixelsorting's basic method if I want to use in my project is Philp's example. So I do not know how to change this method and use the almost the same code, and I try to add more functions to it and get the totally different result. 
+There is the exercise:
+
+![](images/wyu_images/111.png)
+![](images/wyu_images/milkyway.jpg)
+
+
+## Friday April, 12th
+Pixel sorting is so difficult for me to understand!!!! I spent a whole day in watching Daniel's video and just know the function of`set()` and `get()` . I feel so terrible about arraylist of pixels.
+So I started to learn from the example from Philps. But I still get a lot of problems in finding the logic of the structure.
+
+But I made some excises based on what I learned from videos:
+
+![](images/wyu_images/screenshot.png)
+![](images/wyu_images/1.png)
+
+## Friday April, 5th
+Today I have a more specific idea about what I want to. Instead of doing a realistic artwork, I prefer to present something more abstract with particles. To be more specific, in my previous work, I always try to make some scenario which based on reality, such as the birdstone and the button. But this time I would like to further my practice of the eat fish, which are built by bubbles to present the true fish. 
+
+### Inspirations
+
+* Inertia       *I really like this name :)*
+
+![](images/wyu_images/particles.png)
+
+[link](https://www.openprocessing.org/sketch/678253)
+
+It inspires me of using different types of particles rather than just ellipse to present the artwork.
+
+___
+
+* Constellation
+
+![](images/wyu_images/particles2.png)
+
+[link](https://www.openprocessing.org/sketch/672320)
+
+It inspires me of using nodes to present something like constellation. And I start to wonder whether I can use particles like rectangles to present it.
+
+But, I still need to solve the main problem: what actually I want to present or convey? I just know what kind of form I would like to use.
+
+:( sad about it
+
+
+
+
+## Wednesday April, 3rd
+Today I spend a long time in deciding my final project. To be honest, it is hard for me to find what I want to do. I would like to use particles to produce creative products, but which kind of form to present them still need time to think. I appreciated some artworks in Openprocesss, and I found nodes are really cool. The problem is that I still need to find what I want to present in my project rather than only nodes.
+
+### Midterm Project
+![](images/wyu_images/birdstone.png)
+
+I think it can primitively work as a story-teller to tell the audience about the story of Jingwei.
+
+## Thursday March, 28th
+After having the chart with Stearns, I got some structure ideas about my project. His advice is really helpful and what's more, the code he gave me as example really provide me with specific way to build my bird and stone functions. I would like to use the game mode to present the idea of jingwei, and bcz my previous project is only presenting the bird, which is hard for others to understand it. Game structure is a good way to present a story. Thanks to Stearns' help, I feel great to continue to build my prototype of the story.
+
+
+## Wednesday March, 27th
+The difficult I met in my project is that I do not know how to make my stones accumulate in the bottle. I tried to watch the video of Daniel again but I did not find the solution. So I used the openprocessing. However, I still found nothing really helpful and in this process I felt very sad cuz others' products is really fancy and creative and their effects are awesome. I felt terrible about my artwork.
+
+
+
 ## Wednesday March, 20th
+
 Instead of building a real job simulator, today I thought about building a protype which also can convey the idea of simulator. I would like to build a bottle and try to use the image of crow to fill the stone into water in the bottle. It sounds like a traditional Chinese mythology called "Jingwei filling the sea". Here is some basic ideas.
 
 **Story of Jingwei**

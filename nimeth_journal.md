@@ -1,3 +1,59 @@
+## Trying to break apart code 4/22
+
+This week I spent a lot of time researching over physically trying to make it work in processing. I did strip down the drawing machine that I built for the midterm and decided to focus on one "brush." I added in a new picture to test out, but I'm running into problems with that. 
+
+I do not think the PImage is the best way to go with this project.  I made a dummy concentric circle to try out to see if this is the direction I should be going in. Currently, all it does is follow the mouse, and it pulses.  But I'm trying to break down the codes that I saw on open processing to figure out the logic for having the circles or hopefully the watercolor brush continually move around the screen once the users' release the mouse click.
+
+I know I need an array for this, so that is what I'm am going to be focusing on now.
+
+I would show you a picture but it would just be a circle 
+
+## Starting the final(before coding) 4/20
+
+Before I started coding, I was looking for some examples of what I was trying to achieve. One project stood out to me on open processing called blue growth. When the user clicks and drags circles start to move, and they continue to grow for a few seconds then stop. I want the line or whatever the user wants to draw to move on the canvas continuously. 
+
+Here's a picture of what it looks like
+
+![](images/nimeth_images/blue_growth.jpg)
+
+[link to try it out!](https://www.openprocessing.org/sketch/178381)
+
+Also while I was searching through I stumbled upon this other project called frozen brush which has the "line" that the user draws stay on screen for a few seconds and then fades out. I think this is more of what I am going for but I want to figure out how to keep is moving all over the screen until the user clears it to start over,
+
+Heres a picture of this experience
+![](images/nimeth_images/frozen_brush.jpg) [link to try it out!](https://www.openprocessing.org/sketch/413567)
+
+## glitch art/ pixel sorting? 
+
+While trying to figure out how to make glitch art I was having a hard time figuring out how to call the columns of the x and y pixels. When I was trying to find some help at making it like we saw in class I stumbled on sampling which loads the picture one pixel at a time. I made my image appear one pixel at a time building upon itself and included alpha so you can see through the previous pixels. I finally got the image to randomly place the pixels on the screen. 
+
+This is the end product that I got 
+
+![](images/nimeth_images/pixel.jpg)
+
+## Final Project Proposal 
+
+Stress is everywhere 
+
+I want to make a installation that can help people take a minute to destress and clear their thoughts for a few minutes. For example, if it is a negative emotion the panel will be calming.  
+
+I first wanted to achive this by running pictures through a machine so the computer can reconize emotions so it can the draw a abstarct picture. 
+
+
+
+## Refection 4/1
+
+I ran into a lot of problems while coding this drawing machine, but I am happy with the final product. Once I figured out how to load the brushes in and get the pushMatrix/ popMatrix to work it was simple to modify. The one problem that I still can not figure out is how to make the color change with load pixels. I think I was just not sure where to place it into the code. But even when I was working on it with Che-Yu, all the pixels were not changing color. Even though I could not figure it out this project was a great learning experience. 
+
+![](images/nimeth_images/newyork.jpg)
+
+
+## Progress 3/30
+
+Over this weekend I tried a few different ways to try to make the brushes change colors. I went back to the way Che-Yu showed me, but it still wasn't working the way that I wanted it too. I know I should have reached out earlier to fix this problem. I think it has to do with using a png instead of building the brush directly in processing. 
+
+In the end, I just ended up creating three more png brushes in illustrator and changed the color their before loading it into processing. I achieved the look that I was going for with this method but I know it is not the most efficient way of coding and it is annoying if I want to change the color.
+
 
 ## Progress 3/25
 
@@ -10,82 +66,71 @@ Since my brushes were first created in illustrator I am having trouble changing 
 
 Over spring break I was testing out different brush styles. At first, I thought all of the brushes looked the same but then I started to change the height and widths. That's when I started to see the different styles more clearly. I also figure out how to make the screen full size and created a key to "erase" the drawing by pressing 'e'. I wasn't sure how to figure out the key for delete but I'm still looking into it! This is the progress that I made so far.
 
-![](images/nimeth_images/pricture2.jpg)
+![](images/nimeth_images/picture2.jpg)
+
 
 ## Progress 3/12
 
-Yesterday I went to see Che-Yu Wu (our TA) and we talked through how to start to program the different brushes. In the examples that we went through we used the moused pressed function to make the start drawing different line and he taught me if-else statements to change to different brushes. I'm trying to take what we talked about yesterday and apply svg images to create a variety of brush strokes. 
+Yesterday I went to see Che-Yu Wu (our TA) and we talked through how to start to program the different brushes. In the examples that we went through we used the moused pressed function to make the start drawing different line and he taught me if-else statements to change to different brushes. I'm trying to take what we talked about yesterday and apply svg images to create a variety of brush strokes.
 
-Here's an image of what we started to create 
+Here's an image of what we started to create
 
-![](images/nimeth_images/brushes.jpg) 
+![](images/nimeth_images/brushes.jpg)
 
-Here's a picture of one of the svg brushes that I'm testing out 
+Here's a picture of one of the svg brushes that I'm testing out
 
-![](images/nimeth_images/brush01.jpg) 
-
+![](images/nimeth_images/brush01.jpg)
 
 ## Mid-Term Progress 3/10
 
-Over the weekend I didn't have a lot of time to start programming my project but I was thinking about what type of brushes I want to include in my piece and how I am going to differentiate them. I drew a lot of inspiration from markers. I want the final programmed piece to have the same effect as if the user drew it with a maker and not on a computer.  So I want to try to have that faded maker look when the pen is not fully pressed down on the paper. 
+Over the weekend I didn't have a lot of time to start programming my project but I was thinking about what type of brushes I want to include in my piece and how I am going to differentiate them. I drew a lot of inspiration from markers. I want the final programmed piece to have the same effect as if the user drew it with a maker and not on a computer. So I want to try to have that faded maker look when the pen is not fully pressed down on the paper.
 
 I also want to have at least 3-5 different brush sizes to give the users some variation while making their composition. I figured I would programme numbers 1 to 3 (or 5) with 1 being the thinnest stroke to 3(or 5) being the thickest. I also want to add in ink splatter that is in the second picture below.
 
-Here are some posters that I was looking at 
+Here are some posters that I was looking at
 
 ![](images/nimeth_images/Heavyweight-JillianAdel.jpg)
-[source](https://www.designspiration.net/save/893435969752/)
+
 ![](images/nimeth_images/she_matters.jpg)
-[source](https://www.designspiration.net/save/3357496294711/)
 
+## Mid-Term project 3/8
 
-## Mid-Term project 3/8 
-
-For my midterm project, I want to focus on programming  different brushes in processing, to create typographical compositions. I first got my inspiration from Jessica Hische. She is an American type designer & hand letterer. You can see her work below.
+For my midterm project, I want to focus on programming different brushes in processing, to create typographical compositions. I first got my inspiration from Jessica Hische. She is an American type designer & hand letterer. You can see her work below.
 
 ![](images/nimeth_images/dig_the_earth.jpg)
 
-##### Jessica Hische l [Here's some of her work!  ](http://jessicahische.is/working)  
+##### Jessica Hische l [Here's some of her work!](http://jessicahische.is/working)
 
-As I searched for more inspiration, I stumbled upon an article by SOSO which is an interactive design agency located in Boston and San Diego. One of the designers, Jackie Littman, developed hand lettering in processing for a holiday card. This look made me think of Jessica Hische's work immediately. Since I now know it is possible to create typography in processing, I wanted to explore this more. 
+
+As I searched for more inspiration, I stumbled upon an article by SOSO which is an interactive design agency located in Boston and San Diego. One of the designers, Jackie Littman, developed hand lettering in processing for a holiday card. This look made me think of Jessica Hische's work immediately. Since I now know it is possible to create typography in processing, I wanted to explore this more.
 
 ![](images/nimeth_images/holiday-poster-art_1300.jpg)
 
-##### Jackie Littman l [Here's some of her work!  ](http://jackielittman.com/)  
+##### Jackie Littman l [Here's some of her work!](http://jackielittman.com/)
+##### SOSO l [Check them out!](https://www.sosolimited.com/)
 
-##### SOSO l [check them out!](https://www.sosolimited.com/)
-
-From looking at the code, it seems like they made an SVG file to create the image. What I am going to need to make this project is creating different classes to it is easy to see the different brushes in the code. I need to have key commands to switch to different brushes. I'm not sure if I will be able to control the weight on the lines. I'm trying to make at least three different brushes, so it creates an interesting composition in the end.   
-
-
-
+From looking at the code, it seems like they made an SVG file to create the image. What I am going to need to make this project is creating different classes to it is easy to see the different brushes in the code. I need to have key commands to switch to different brushes. I'm not sure if I will be able to control the weight on the lines. I'm trying to make at least three different brushes, so it creates an interesting composition in the end.
 
 ## What I learned 3/3
 
 When I start projects, I'm usually too ambitious. I ran into similar problems as last week, but I figured out arrays! (somewhat) It made it a lot easier for me to change the diameter of the circles. Still working on how to change the color by pressing a different key. Not sure if I can do it with the way I wrote this code.
 
-I wasn't able to get the lines to make it look exactly like Jackson Pollock's artwork.I was looking at adding in images, but every time I tried it, it wasn't working correctly. I decided to go back to the basics and try to get the circles in an array(which I couldn't figure out last time) and also to make the circles appear in a different position and size. 
+I wasn't able to get the lines to make it look exactly like Jackson Pollock's artwork.I was looking at adding in images, but every time I tried it, it wasn't working correctly. I decided to go back to the basics and try to get the circles in an array(which I couldn't figure out last time) and also to make the circles appear in a different position and size.
 
-![](images/nimeth_images/drawingMachine_jackson_pollock.jpg)
-
-
+![](images/nimeth_images/drawingMachine_jackson_pollock.png)
 
 ## Inspiration for paint machine 3/2
+For this project I am focusing on the artist Jackson Pollock. He is an american painter who was a big part of the expressionist movement. I want to make a machine that makes similar art works.
 
 ![](images/nimeth_images/jackson-pollock-paint.jpg)
 [Learn more about him here!](https://www.moma.org/artists/4675)
 
-For this project I am focusing on the artist Jackson Pollock. He is an american painter who was a big part of the expressionist movement. I want to make a machine that makes similar art works.
-
-1. Figure out drawing lines, not having them dissapear until the user presses delete 
+1. Figure out drawing lines, not having them dissapear until the user presses delete
 2. Using up and down arrow to make the line thicker with the up and thinner pressing the down button
-3. Changing color by pressing left to make it lighter and right to make it darker. 
+3. Changing color by pressing left to make it lighter and right to make it darker.
 
-
-#####Jackson Pollock l Refelection of the Big Dipper 
-
-![](images/nimeth_images/reflection-of-the-big-dipper.jpg) 
-
+##### Jackson Pollock l Refelection of the Big Dipper
+![](images/nimeth_images/reflection-of-the-big-dipper.jpg)
 
 ## Running into problems 2/23
 
