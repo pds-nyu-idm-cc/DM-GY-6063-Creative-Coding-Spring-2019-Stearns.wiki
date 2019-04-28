@@ -1,5 +1,5 @@
 ## 24 April
-###Flask and Python
+###### Flask and Python
 
 I haven't had the pleasure to play with the Arduino technology yet. I can't remember how I discovered the first raspberry pi. But once I bought my first one, I feel I have more than enough ground to cover before even considering an Arduino. A raspberry running with Linux and its GPIO ports is a great base to provide endless hours of experimentations into the small hours of the night. What I consider a great achievement is coupling this compact and powerful hardware with another brilliant technology: Python. Connecting everything with Python, you can have - rather quickly - the ability to access sensors - as mentioned - motors or LEDs from a webpage. 
 
