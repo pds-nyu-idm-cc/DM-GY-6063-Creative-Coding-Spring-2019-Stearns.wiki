@@ -8,7 +8,7 @@ Python allows you to run a web server - such as [Flask](http://flask.pocoo.org).
 My next experiment on the pipeline is a solution to water the few surviving plants in the house. This includes a sensor to control the soil moisture and a set of components to pump water from a container and add some to the plant. Alternatively, or following that - a [Magic mirror!](https://magicmirror.builders)
 
 ## 21 April
-###Tizio Lamp.
+### Tizio Lamp.
 
 A classic design comes from a simple requirement. Usually, the designer was bothered by whatever was around them. And after a tiring search, unable to find what matched their exact specifications, the designer finally surrenders and takes upon themselves to design something new for the world to see and enjoy. This is the familiar story behind the TIzio Lamp by Sapper. Originally designed in 1973 and still a solid and great (and expensive) option today. 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Lampe_Tizio_von_Richard_Sapper.jpg/1024px-Lampe_Tizio_von_Richard_Sapper.jpg)
@@ -20,7 +20,7 @@ Somehow the hard lines are an introduction of what's going to happen in the 1980
 The smallest details make the difference. The base that provides the counterweight to the lamp's structure rotates to cover a normal-size desk. The area around the lamp that quickly becomes hot features a little stem with a red dot at the end. By grabbing this seemingly delicate metal part, you can place the light whenever you need it. The on/off button has a double power mode (I / O / II). It reminds me of the Turbo button in the old 286 I played with growing up. 
 
 ## 17 April
-###Security, Security, Security
+### Security, Security, Security
 
 A few days ago I shared on the class' Slack channel a link: ['Hardening macOS'](https://blog.bejarano.io/hardening-macos.html)
 
@@ -33,7 +33,7 @@ macOS still has quite a few options to turn off to get to a 'hardened state.' In
 
 ## 14 April
 
-###KeystoneJS - build a product without having to learn software development from scratch. 
+### KeystoneJS - build a product without having to learn software development from scratch. 
 
 [A CMS out of the box.](www.keystonejs.com) That is a simple short description for KeystoneJS. Built on top of - you guessed it - nodeJS, is a one-stop solution to launch a blog or platform with all the required pieces. Leaving you plenty of time to play around with its UI. Although I find myself constantly googling error messages that Node spits out, I am able to make some progress and bring to life my static designs. 
 
@@ -81,7 +81,7 @@ I am happily surprised to find out that p5js supports obj files. Unfortunately, 
 
 ## Tuesday 26 March
 
-###BOSE AR workshop
+### BOSE AR workshop
 On Tuesday, I was invited to participate in a small workshop in collaboration with the NYU Game Center. The studio was set to allow us to play-test Bose's new audio AR Glasses. The Glasses have three sensors (accelerometer,  gyroscope, magnetometer), bluetooth, microphone and of course bose's very own mini-speakers. The audio comes out near the lobe that - unless is played at max volume - the wearer is the only person to hear it. The sensors can be used to set a virtual object in space and have an audio source coming from the virtual object. While wearing the glasses, you can walk around the sound source and have the audio in your ears move based on your position.  
 
 Overall they are an exciting piece of tech, designed and put to production in about nine months - as one of the engineers revealed. I wasn't overly happy with the audio quality - but it might have been because I was wearing a small size. Packed up with those sensors, they become an oversize tracking device - almost like a Fitbit. I feel that for my everyday needs - to substitute my earphones potentially - they would be too much. They can't be used with cinema audio systems or home theater systems, but I guess that will change soon.
