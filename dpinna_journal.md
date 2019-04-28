@@ -1,5 +1,5 @@
 ## 24 April
-###Flask and Python
+### Flask and Python
 
 I haven't had the pleasure to play with the Arduino technology yet. I can't remember how I discovered the first raspberry pi. But once I bought my first one, I feel I have more than enough ground to cover before even considering an Arduino. A raspberry running with Linux and its GPIO ports is a great base to provide endless hours of experimentations into the small hours of the night. What I consider a great achievement is coupling this compact and powerful hardware with another brilliant technology: Python. Connecting everything with Python, you can have - rather quickly - the ability to access sensors - as mentioned - motors or LEDs from a webpage. 
 
@@ -7,8 +7,10 @@ Python allows you to run a web server - such as [Flask](http://flask.pocoo.org).
 
 My next experiment on the pipeline is a solution to water the few surviving plants in the house. This includes a sensor to control the soil moisture and a set of components to pump water from a container and add some to the plant. Alternatively, or following that - a [Magic mirror!](https://magicmirror.builders)
 
+[Popular Raspberry Pi sensors](https://tutorials-raspberrypi.com/raspberry-pi-sensors-overview-50-important-components/)
+
 ## 21 April
-###Tizio Lamp.
+### Tizio Lamp.
 
 A classic design comes from a simple requirement. Usually, the designer was bothered by whatever was around them. And after a tiring search, unable to find what matched their exact specifications, the designer finally surrenders and takes upon themselves to design something new for the world to see and enjoy. This is the familiar story behind the TIzio Lamp by Sapper. Originally designed in 1973 and still a solid and great (and expensive) option today. 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Lampe_Tizio_von_Richard_Sapper.jpg/1024px-Lampe_Tizio_von_Richard_Sapper.jpg)
