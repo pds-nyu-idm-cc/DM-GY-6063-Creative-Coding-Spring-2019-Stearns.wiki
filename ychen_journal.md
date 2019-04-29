@@ -1,5 +1,77 @@
 # Iris Chen's Creative Coding Journal
 
+## Sunday, April 28th
+
+### Journal 28: Final Update - adding lines between particles
+
+Since my last try didn't work, I went back to my original inspiration, [Waves of light](https://www.teamlab.art/w/waves-of-light/), and wanted to see if I can add lines between the particles to show the movement. 
+
+From Waves of Light:
+> To visualize the waves, the behavior of the particles of the water was then extracted and lines were drawn in relation to the movement of the particles.
+
+
+I would say it _kind of_ worked, but it's not what I was expecting...It is still missing that 3D texture I imagined and the particles would all being "squeezed" together.
+
+Here's what I added to the codes (also in Final_2.pde):
+ 
+```
+void draw() {
+  background (bgcolor);
+  for (int i=0; i <total; i++) {
+    for (int j=i+1; j<total; j++) {
+      if (allparticles[i].distance(allparticles[j]) < maxDist) {
+        stroke(pcolor);
+        strokeWeight(1);
+        allparticles[i].drawLine(allparticles[j]);
+      }else if (allparticles[i].distance(allparticles[j]) > minDist){
+        noStroke();
+      }
+      if (allparticles_1[i].distance(allparticles_1[j]) < maxDist) {
+        stroke(p1color);
+        strokeWeight(1);
+        allparticles_1[i].drawLine(allparticles_1[j]);
+      }else if (allparticles_1[i].distance(allparticles_1[j]) > minDist){
+        noStroke();
+      }
+    }
+  }
+```
+and in class Particle()
+
+```
+  void drawLine(Particle _n) {
+    line(position.x, position.y, _n.position.x, _n.position.y);
+  }
+
+  float distance(Particle _n) {
+    return pow(pow(_n.position.x - position.x, 2) + pow(_n.position.y - position.y, 2), 0.5);
+  }
+```
+And the screenshots:
+
+Lines:
+![](images/ychen_images/Final_2_1.png)
+
+Squeezed!
+![](images/ychen_images/Final_2_2.png)
+
+
+## Thursday, April 25th
+
+### Journal 27: Final Update - changing particles' positions (not working)
+
+The applyforce concept is till very confusing...so I tried to work on the codes from midterm project and changed the positions of the particles (in the movement section). Unfortunately it didn't work. Nothing showed up.
+
+Here's what I added (also in Final_1.pde):
+
+```
+    for (int i = 0; i < total; i++) {
+        float n = noise(x * 0.1, i * 0.02, frameCount * 0.2);
+        position.x = map(n, 0, 1, 0, width);
+        position.y = map(n, 0, 1, 0, height);
+    }
+```
+
 ## Monday, April 22nd
 
 ### Journal 26: Some examples
