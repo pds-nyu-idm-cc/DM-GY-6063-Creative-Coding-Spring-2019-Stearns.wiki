@@ -1,5 +1,123 @@
 # James's Creative Coding Journal
 
+
+## April 30
+### A fun picture cropping utility
+
+I've seen a lot of instagram post like this:
+![alt text](http://files.toodaylab.com/2015/05/w_issueone_20150531160333_00.jpg)
+
+Granted that there are a lot of utilities out there for us to do this, but I think it would be cool to do it in processing using PImage.
+
+I am going to make a utility which split a picture into 9 parts. I think I got the code figured out but it does not seem to work. It will only save the last frame while I wanted it to save 9 pics. Please give me some comment.
+
+in `setup();`, I set the canvas resizable, because the idea is to save the screen while I move the picture around.
+
+```
+  surface.setResizable(true);
+  surface.setSize(img.width/3, img.height/3);
+```
+
+in the `draw();`, I put two for loops each iterate through the x and y coordinate 3 times (0,1,2), and I map them so the x and y value can represent the full length of the x, y value of the picture.
+
+Here is the code (please download my whole folder to execute so that you can see my picture):
+
+```
+PImage img;
+float _x, _y;
+
+void setup (){
+  size(100,100); //default size, resize later when pic is imported
+  frameRate(0.001);
+  surface.setResizable(true);
+  img = loadImage("puppy.jpg");
+  surface.setSize(img.width/3, img.height/3);
+  noLoop();
+}
+
+void draw() {
+  for (int y=0; y<3; y++) {
+    for (int x=0; x<3; x++) {
+      _y=map(y,0,3,0,img.height);
+      _x=map(x,0,3,0,img.width);
+      image(img, -_x, -_y);
+      println("x: "+_x);
+      println("y: "+_y);
+      
+      saveFrame("cropped-###.png");
+    }
+  }
+  
+}
+```
+
+From `Println();` we can see that I got the correct x, y coordinates, and it did have 9 groups of x and ys, but why does the `saveImage();` only save the last frame? Please contact me if you know the answer.
+
+
+## April 25
+### Making Glitch Art with Sonification
+In researching on Daniel Temkin, I came across his Glitchometry--a series or glitch art he makes using audio manipulation on images. I happened to have the tools he used, which I believe is Adobe Audition. So I decided to give it a try.
+
+I imitated Temkin's Glitchometry stripes, because a mentioned by himself, stripes are subtle enough to see the alteration to the images.
+
+I created a black/white stripe image using processing:
+
+* here is how it looks like: 
+
+![alt text](images/jzhong_images/glitchology.bmp)
+
+* and here is the code I used:
+
+```
+void setup (){
+  size (200,200);
+  background(0);
+  noLoop();
+}
+
+void draw (){
+  stroke(255);
+  strokeWeight(20);
+  for(float i = 0; i < 6; i++) {
+    float o = map(i,0,5,0,width);
+    println(i);println(o);
+    
+    line(o,0,o,height);
+  }
+  saveFrame("pic-###.bmp");
+}
+```
+
+Now, I input the `.bmp` file into Adobe Audition:
+
+![audition 1](images/jzhong_images/audition1.png)<br>
+This is how the image above looks like in waveform--with 48000hz sample rate and some import setting tweaking, of course.
+
+After applying some effects (I use echo here):
+
+![audition 2](images/jzhong_images/audition2.png)<br>
+After applying an echo effet
+
+
+It is note-worthy that:
+
+* Image files needs to be imported as `raw files`
+* `.jpg` would not work
+* it should support `.bmp`, `.tiff`, and a some other formats of images, but in my experience `.bmp` works the best
+* failure rate is pretty high; the more you manipulate the waveform, the more likely the image file will be broken
+* for example, I tried some delays and reverbs, all of my attempts failed--some heavier echos also failed, so this needs a lot of experimentation.
+
+
+AND here are some of the successful ones I've done:
+
+1. ![alt text](images/jzhong_images/pic-001.bmp) 
+2. ![alt text](images/jzhong_images/pic-002.bmp)
+3. ![alt text](images/jzhong_images/pic-003.bmp)<br>
+
+Please give it a try and use more effects than I did. I will elaborate this more during my research presentation.
+
+ 
+
 ## April 23
 ### Update on Final Project
 The final project is due about three weeks from now. However, I have not actually started it yet. The reason is that I wanted to figure out all the "tools" I would need before I start--which I believe I did.
