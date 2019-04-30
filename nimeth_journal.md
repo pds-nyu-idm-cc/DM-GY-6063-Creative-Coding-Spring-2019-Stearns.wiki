@@ -2,7 +2,7 @@
 
 Yesterday I met with Che-Yu and we went over the particle system and how to set up the sketch correctly so you can control a lot of different elements and make it an interesting interaction. By the time I got home I wasn't able to really modify the code to what I want it to be. 
 
-#####My goal for this week is: 
+##### My goal for this week is: 
 
 1.  make my code have many particles come out at once
 2.  have the particles die out over a period of time/ stop and
