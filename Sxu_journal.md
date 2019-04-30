@@ -1,5 +1,37 @@
 # Silu Xu
 
+## APRIL 23th-wk11
+### 1.painting choosing
+There are already people using after effect of flash to make moving paintings animation. For example, team lab has made several ones with Japanese painting. 
+[https://vimeo.com/8432191]()
+
+I notice that most of the moving painting is by moving the head or joint of people in the painting to make like they are moving. They do that by 3D modelling the 2D people sometimes. I feel like it is difficult and unnecessary to achieve that kind of precise movement in processing since processing can interactive functions that 3D modelling animation can’t make. 
+[https://vimeo.com/219627322]()
+![](images/SXu-images/wk111.png)
+
+
+I choose a UKIYO-E (Woodblock print on paper）by one of the three famous Japanese printmakers Utagawa Hiroshige. The painting titles “Nihonbashi, Clearing After Snow, No. 1 in One Hundred Famous Views of Edo,” a collection of Brooklyn Museum. In the background, the perfect form of Mount Fuji, symbol of nature and the divine; at the right, Edo Castle, representing political power; and in the foreground, riverside scenes teeming with activity, emblematic of the common 
+
+![](images/SXu-images/Nihonbashi-.png)
+
+### 2.
+With the help of professor Phillip and TA Cheyu, my final project starts to work on track. I cut the elements on the painting down and filled in the background. We used a array to load all the images and scale all of them in a percentage to fit the screen. My next step is to build maybe different class for the boats, people, and mountain. I think I should cut more background and make them move left and right, and also add music on each image. 
+
+
+## APRIL 16th-wk10
+### 1.
+After trying things like alpha masks, filter, and sorting pixels row by row, I find that I don't really want the original image to be completely unable to recognize. At first, I try to make the pixel sorting, or changing brightness, in some specific area, such as making half of the image sorting. But then I think it will be more interesting to make it like a physical filter mask that you can put on, like a blurry filter to cover on the camera. 
+![](images/SXu-images/wk101.png)
+
+### 2.
+In the beginning, the pixel was sorting form 0 to mouseX position. It was just like a physical mask that once my mouse moved to cover it, it cannot take down. This was a little boring since the interaction can be done in two seconds. Therefore, I made the pixel always update in another image, which was the original image, so once the mouse is moved away, we can still see the original image
+![](images/SXu-images/wk102.png)
+![](images/SXu-images/wk103.png)
+ Also, the adding of sin made the sorting pixel moving like a wave, and then I add the filter and tint that made the clear image has a blurry dreamy effect.
+![](images/SXu-images/00225.png)
+
+
+
 ## APRIL 9th-wk9
 ### 1.
 I really like this painting "a Sunday afternoon on the island of La Grande Jatte" by Seurat. It led to a controversial debate about the pointillist technique at that time. I like the way pointillist technique sketch the contours of a vague yet meticulous way. You can’t see anything if you step too close, but every dots make sense and compose into a large picture together. I think the charm of pixel art is to take a step back and enjoy the overall effect. I am thinking to write a particular drawing style to reproduce some famous artwork in the past.  
@@ -23,13 +55,15 @@ Those images are made by the stippling algorithm artist robert Hodgin writes. Th
 ### 1.
 The process of doing this midterm project is more like painting than coding. I did the animation first and then finding the right sound. At first, I realized that it is not that easy to do animation in coding comparing to After Effect, and there is not much effect you can make. The final effect I imagined before was the animation happening for a while and then left a trail on the background. Then I found that for the animation to happen, I need to refresh the background every time or the the shape would leave every trail it makes while moving, but by doing that I cannot save the overall look of the painting. Thus, I decided to refresh the background only when the first key is pressed. 
 
-![](images/SXu-images/wk8 2.png)refresh background
+![](images/SXu-images/wk82.png)
+refresh background
 
-![](images/SXu-images/wk8 3.png)without refresh
+![](images/SXu-images/wk83.png)
+without refresh
 
 
 It took me a lot of time testing out what animation effect I can add to the painting and make everything look harmonious. The colour combination was inspired by the film colour tone in Wes Anderson’s  The Grand Budapest Hotel.
-![](images/SXu-images/wk8 1.png)
+![](images/SXu-images/wk81.png)
 
 When I reached the fifth key, the whole picture became messy and distracting, since there were too much going on. Therefore I went back changing the scale of each animation, making a distinction between a major one and a minor one. 
 
@@ -37,16 +71,17 @@ When I reached the fifth key, the whole picture became messy and distracting, si
 ### 2.
 One of the weird problems I encountered was the key buttons change their place once I pressed them. This only happened when I pressed the key “S” and “D”. They dragged the whole key button level up, while, when I clicked other keys, the original key buttons showed up. It took me a long time to find out the problems was I used “rectMode(CENTER);”. The coordinate system was changed completely by this, so the buttons were drawn according to another coordinate system.
 
-![](images/SXu-images/wk8 4.png)
+![](images/SXu-images/wk84.png)
 
 Moreover, since I did not draw too many keys, I think using chords should be more easy to play with then single keys. The sound file I found online was either low quality or too short, so I played them in music software and export every single file.
 
-![](images/SXu-images/wk8 5.png)
+![](images/SXu-images/wk85.png)
+
 
 
 ## March 12th-wk6
 ### 1.
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 2019-03-12 下午5.37.25.png)
+![](images/SXu-images/屏幕快照2019-03-12下午5.37.25.png)
 
 I suddenly have the idea that, instead of choosing from the real keyboard and drawing keyboard on screen, why don't we combined them? The user can choose either using physical keyboard or mouse sliding to create a sequence of sound. 
 
@@ -54,7 +89,7 @@ I suddenly have the idea that, instead of choosing from the real keyboard and dr
 
 I do some research on music simulator, and there is a lot going on already. One of the simulator call “sampulator” inspired me for its simplicity. It does not add a single sound like other ones. To help music beginner makes good music in a short time, some of the sounds that a single button generate actually contain a sequence of sound, a chord. It also adds human voice on the bottom line of keys. Maybe I can use some sound other than a single instrument one too! even nature sound!
 
-![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/屏幕快照 2019-03-12 下午5.37.44.png)
+![](images/SXu-images/屏幕快照2019-03-12下午5.37.44.png)
 [http://sampulator.com/]()
 
 
