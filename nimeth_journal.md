@@ -1,3 +1,27 @@
+## This weeks plan 4/30
+
+Yesterday I met with Che-Yu and we went over the particle system and how to set up the sketch correctly so you can control a lot of different elements and make it an interesting interaction. By the time I got home I wasn't able to really modify the code to what I want it to be. 
+
+#####My goal for this week is: 
+
+1.  make my code have many particles come out at once
+2.  have the particles die out over a period of time/ stop and
+      have them move in different directions using noise. 
+3. make the particles start from big and reduing the size over time      
+4.  create a color scheme 
+5.  create another user interaction like having the particles move away
+      from or towards the mouse 
+      
+## Figuring out the code 4/26
+
+Over the weekend I spent a lot of time taking the code I found for the drawing machine apart. I was able to create an array list of particles, get them to be random sizes and fade out over time but this still wasn't the ultimate goal. I needed to add acceleration in different directions and get multiple particles going in different directions when the user clicks and drags. I got stuck on where to place this code so I ended up making an appointment with the TA to make sure my code was making sense. 
+
+Here's what I coded before I went to go get help:
+
+The circles starts out darker, I just couldn't take the picture quick enough!  
+
+![](images/nimeth_images/fading_circles.jpg)
+
 ## Trying to break apart code 4/22
 
 This week I spent a lot of time researching over physically trying to make it work in processing. I did strip down the drawing machine that I built for the midterm and decided to focus on one "brush." I added in a new picture to test out, but I'm running into problems with that. 
@@ -38,6 +62,10 @@ Stress is everywhere
 I want to make a installation that can help people take a minute to destress and clear their thoughts for a few minutes. For example, if it is a negative emotion the panel will be calming.  
 
 I first wanted to achive this by running pictures through a machine so the computer can reconize emotions so it can the draw a abstarct picture. 
+
+But that is not going to happen in this time frame so I want to make a brush that is watercolor like and have it keep moving around the screen until it eventually fades out. 
+
+I want to try to use the code I already created for the brushes I made but I'm not sure if that is the best way to go because I was having trouble with the PImage leaving a black mark.  
 
 
 
