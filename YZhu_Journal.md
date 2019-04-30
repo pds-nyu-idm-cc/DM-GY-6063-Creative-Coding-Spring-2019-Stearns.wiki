@@ -1,5 +1,101 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, April 30, 2019
+### Journal 21: Updates on Final Porject
+
+So, last week, I was able to use an arraylist to create multiple squares by color tracking. Once I click on the color that I want to track, the program is able to draw squares on the similar colors sensed by the camera.
+
+This week, I want to add more interactivity into the project, so I was trying to make an AR pong game.
+
+Here is my doodle of the idea:
+![](images/yzhu_images/3.jpg)
+
+I was able to create a virtual ball randomly flying in the screen, detect the walls and reset itself if it's outside the screen.
+![](images/yzhu_images/ball1.gif)
+
+Then I tracked the color of my red pen to draw a square on the screen, so that I can turn my red pen into a virtual paddle.
+![](images/yzhu_images/ball2.gif)
+
+Looks not bad. But I had problem detecting the edges of the square. I know the square is:
+
+rect (minx, miny, maxx, maxy);
+
+But I couldn't make this code work:
+  //void checkSquare(Square minx,miny,maxx,maxy) {
+  //  if (y - r < miny + s.h/2 && y + r > miny - maxy/2 && x - r < minx + maxx/2) {
+  //    if (x > minx) {
+  //      float diff = y - (miny - maxy/2);
+  //      float rad = radians(45);
+  //      float angle = map(diff, 0, maxy, -rad, rad);
+  //      xspeed = 5 * cos(angle);
+  //      yspeed = 5 * sin(angle);
+  //      x = minx + maxx/2 + r;
+  //      //xspeed *= -1;
+  //    }
+  //  }
+  //}
+  
+  I need help please!!!
+
+## Monday,April 29, 2019
+### Journal 20: Notes on computer vision
+
+Here is my study notes on computer vision.
+
+I watched Daniel Shiffman's tutorial video:
+[11.4: Introduction to Computer Vision - Processing Tutorial](https://www.youtube.com/watch?v=h8tk0hmWB44&list=PLRqwX-V7Uu6aG2RJHErXKSWFDXU4qo_ro)
+
+Core idea: 
+To track color means to find the distance between two pixels’ RGB differences. Think of the color as a 3D space. 
+
+R G B
+0,100,255
+200,50,255
+
+Float diff = dist (r1, g1, b1, r2, g2, b2);
+
+To keep track at a specific pixel, look at the currentColor,and set initial x,y to (0,0).
+
+No need to display the video when using computer vision, camera is just a sensor.
+
+To track motion: compare each frame’s pixel changing.
+
+OpenCV: originally invented by Intel. Now maintained by Open Processing.
+
+Face Detection: try to detect how many faces, swap faces.
+
+Microsoft kinect sensor: Open an Eye? 3D depth. Open Kinect is for Mac. Simple OpenanEye. Look for Kinect version 2.
+
+[11.5: Computer Vision: Color Tracking - Processing Tutorial](https://www.youtube.com/watch?v=nCVZHROb_dE&list=PLRqwX-V7Uu6aG2RJHErXKSWFDXU4qo_ro&index=2)
+
+Here is an article that I found very helpful:
+[Computer Vision for Artists and Designers: Pedagogic Tools and Techniques for Novice Programmers](http://www.flong.com/texts/essays/essay_cvad/)
+
+Computer vision is to let computer to see. To find something by what it sees.
+
+Begin loop to walk through every pixel: (the most important code for going through pixels)
+For (int x = 0; x < video.width; x++ ) {
+……
+
+Use the distance formula to find out if this pixel is the most “red” pixel, if we are tracking red.
+
+Set the averageX and averageY to 0.
+Int count = 0 to look at how many pixels are red.
+
+If (d < threshold) {
+	aveX += x;
+	avgY += y;
+	Count++;
+
+Add up all the x and y to take the average.
+
+If (count > 0) {
+	avgX = avgX / count;
+	avgY = avgY / count;
+	Fill…
+
+Threshold is used to better track the color. It looks more stable.
+
 ## Tuesday, April 23, 2019
 ### Journal 19: Final project update: Color Tracking
 
