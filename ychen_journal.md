@@ -1,5 +1,53 @@
 # Iris Chen's Creative Coding Journal
 
+## Sunday, May 5
+
+### Journal 30: Final Update - changing colors and adding sound file (Final_4.pde)
+
+Added a sound file to the sketch.
+
+Also tried to change the colors so it's less eye-hurty. I tried to do it in two ways: 
+
+* I just put the randomized colors in a mousePressed() function so that we can control it instead of having the colors flash crazily. This method works, but it's not ideal.
+
+```
+void mousePressed() {
+  pcolor = color (noise(mouseY/50, 100)*250, noise(mouseY/50, 200)*100, noise(mouseY/50, 200)*200);
+  p1color = color (noise(mouseX, 100)*100, noise(mouseX, 100)*150, noise(mouseX, 200)*350);
+  println("Particles colors: " + pcolor, p1color);
+}
+```
+
+* I wanted to see if I can make the colors change overtime. A lot of online resources use lerpColor()—didn't turn out good, the %—a bit too complicated to understand, frameCount/delay—sort of worked. The only problem with using frameCount/delay is that only two sets of colors appeared even though I set it to random.
+
+```
+color pcolorChange = color (noise(mouseY/50, 100)*250, noise(mouseY/50, 200)*100, noise(mouseY/50, 200)*200);
+color p1colorChange = color (noise(mouseX, 100)*100, noise(mouseX, 100)*150, noise(mouseX, 200)*350);
+```
+
+What the sketch looks like at the moment:
+
+![](images/ychen_images/Sky-0043.png)
+![](images/ychen_images/Sky-0058.png)
+
+
+## Thursday, May 2nd
+
+### Journal 29: Final Update - adding noise (Final_3.pde)
+
+So today Phillip walked me through adding the noise background to the sketch—the particles are now moving according to noise underneath the default background.
+
+I tried to use ArrayList but it's more complicated than I thought...Although I looked at the example we did in class, I got confused by the section where I need to add more particles. Since I don't need a threshold (1/10.0), I changed it to width and other variables but it stopped showing the particles. 
+
+```
+void addRandomParticles(){
+    if (random(1) < 1/10.0 ) {
+    println("should create a new particle");
+    particles.add(new Particle(width+25/2, random(0,height/2)));
+  }
+}
+```
+
 ## Sunday, April 28th
 
 ### Journal 28: Final Update - adding lines between particles
