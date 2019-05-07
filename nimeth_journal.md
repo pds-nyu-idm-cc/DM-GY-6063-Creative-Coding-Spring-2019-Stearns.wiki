@@ -1,3 +1,28 @@
+## Final Watercolor Serenity 5/5
+
+
+After numerous tries I finally got it to look more like a watercolor effect. I couldn't figure out how to blur the circle, so it wasn't such a hard edge.  I  put delta into the code to make the circle run away from the mouse when they are on the screen and have it grow, shrink and disappear.
+
+I chose to go with green and blue to have a more calming experience. I decided to have the fading out, and the mouse moving the circles off the screen slow, so it becomes more of a relaxing visual to watch and interact with. 
+
+I was also thinking back to what I proposed, and I think this would be a cool installation if the user walked by the screen and that triggered the bubbles growing and fading out. I think that would work better than trying to get cameras picking of human emotions.
+
+Here's a still of the final project (just imagine it floating in different directions)
+
+![](images/nimeth_images/watercolor0212.png)
+
+
+## Working towards the final product  5/1 
+
+During class, I figured out how to make multiple particles come out at once and making the colors change. But once I drew the particles on the screen, it would not continue to move, and the user could not interact with it after they drew it.  I did figure out how to get the particles to fade out over after a while on screen. 
+
+What I am trying to make by Tuesday is more movement on the screen by adding in noise and having the circles expand and collapse. I also want the user to be able to interact with the circles once they are on the screen and are fading out. I am also trying to get this closer to the watercolor effect that I propose at the beginning of the project.
+
+Here is where I am  currently at 
+
+![](images/nimeth_images/watercolor0273.png)
+
+
 ## This weeks plan 4/30
 
 Yesterday I met with Che-Yu and we went over the particle system and how to set up the sketch correctly so you can control a lot of different elements and make it an interesting interaction. By the time I got home I wasn't able to really modify the code to what I want it to be. 
