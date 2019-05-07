@@ -1,5 +1,41 @@
 # James's Creative Coding Journal
 
+## May 6
+### Final Project is getting into shape
+It is excited to know that my Final Project is comming into reality. Although I could not fulfill my ambitious goals as I mentioned during the pitch deck, I did accomplish my more practicle goals which are:
+
+* changing sizes with beat detection 
+* visualizing FFT
+* switching screens on-the-fly
+
+It would be really nice to have a GUI that allows user to change some of the features, parameters, and assign values to different variables. So going forward, I will try making more on-the-fly controls.
+
+Now, I could not incorporate minim, because I could not figure out how to getInputStream on minim. There is a function like that but the reference site does not specify on how to connect the input stream with the hardware (is there a driver or something?)
+
+If I could figure that out, I will be able to test the real-time sampling. However, I don't think my laptop will have enough computing power to do both real-time sampling and visualization without a glitch, not to mention it needs to run SonicPi at the same time, which also hogs power from the cpu for looping, adding effects, and playing back samples.
+
+I am thinking about using another laptop as the sound input, so my laptop can focusing on visualization. I am not sure if I will be able to make this happen in a week, though.
+
+## May 4
+
+### May the Forth be with you
+
+Happy Star Wars day. I have never seen this franchise so I'm not gonna talk anymore about it.
+
+### Updates on the Cropping utility
+
+I think I figured out why the picture utility did not work (see journal below). It looks like the whole loop will only save the photo once the for loop is finished. Because of that, my approach might not even work because I rely on it saving the picture every time it goes through the loop.
+
+I should go for another approach. The only one I could think of is to PImage the specific parts of the original image 9 times and then save the individual PImage. I wonder if that would work. I will probably finish that after the final project is done.
+
+### Updates on the final project
+
+I admit that my goal for the final project is too ambitious. I might not be able to make the image manipulation part work because 1) I am not 100% confident in image manipulation (especially after failing the image utility), and 2) live video feed is very hard to capture (takes a lot of computing power that I probably dont have).
+
+So, I focus on fulfilling my original humble goal of making the program work with several different modes. If I have time, I will try incorporating live sound to it. I don't think it is going to be very hard since minim already has the feature of sampling from the computer inputs. I just need to figure out whether the command for beat detecting and FFT of live audio and .mp3 files are different or not.
+
+
+
 
 ## April 30
 ### A fun picture cropping utility
