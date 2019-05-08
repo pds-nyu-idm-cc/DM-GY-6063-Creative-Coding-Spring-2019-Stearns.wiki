@@ -1,5 +1,49 @@
 # Silu Xu
 
+## MAY 7th-wk13
+### 1.
+I ask Cheyu why using for loop is not working for motion, and I understand the differnece. For loop only move the image to another position, and that create the trail of its step in a minute. However, we won’t be able to see the motion. 
+![](images/SXu-images/屏幕快照131.png)
+
+
+### 2.
+I still have the problem of finding the right place to add things. For example, after I changed  
+ `b1 = new Floating();     
+  b1.type="boat";
+ b1.pos = new PVector(posX[1], posY[1]);  
+ b1.img=images[1];`
+to
+
+ `b1 = new Floating( posX[1], posY[1], "BOAT", images[1]);`
+The random `st`(starttime) I gave to the sin is not working. At first, I tried to add ` float _st` to constructor, and then put `st` in b1 class parentheses. I tried putting `random(0,100)` directly in b1, and I finally see that is not the place for adding random variable…..finally solve that by adding `st` to sin or cos angle
+`sin(st + angle);`
+
+
+
+
+
+## APRIL 30th-wk12
+### 1.
+When I research for image distorting and traditional painting recreating, I find a interesting installation call “The Vast Land.” [http://thevastland.com/]() 
+![](images/SXu-images/1508734991755678.jpg)
+
+
+“The Vast Land” is originally painted during the Northern Song Dynasty by Wang Ximeng. Artist Cao Yuxi “repaints” with a live data and historical archive feed of Air Quality Index of Beijing in China. Based on Processing, Cao Yuxi adopted Beijing PM 2.5 air quality historical data in 2015 and 2016 as the new coordinate of the vertical axis of the pixel array, and “stretched” the picture to form a heart-breaking fault picture. The higher the PM2.5 value, the more distorted the picture is. The fine pavilions and small bridges in the original paintings are no longer clear – just like what we see in the haze.
+![](images/SXu-images/NSQ3-fxwztru6628348.jpg)
+
+
+### 2.
+A weird thing happened! I clearly remember I save the file and even make a copy in my other folder（except the GitHub folder), but both of the files only contain the few lines that I loaded the image. Everything else I changed after is disappeared! And my computer goes wrong, showing every single file in my computer triple times. I fix that problem by restarting the computer, but the processing sketch doesn’t come back. The good news is I find most of the things in the file that Prof Philip saved. while, this accident teaches me to save carefully every time. 
+
+### 3.
+Last week I made the boat movement in a separate sketch that only load one image when I tried to make it happen in the draft sketch, I was surprised that it had a lot to modify actually. That separate sketch loads the image differently and some name is different. I think some times I am still confused by the names using, but everything becomes better.
+
+
+
+
+
+
+
 ## APRIL 23th-wk11
 ### 1.painting choosing
 There are already people using after effect of flash to make moving paintings animation. For example, team lab has made several ones with Japanese painting. 
