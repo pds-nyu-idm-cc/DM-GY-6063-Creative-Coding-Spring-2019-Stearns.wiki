@@ -1,3 +1,34 @@
+## 6 May
+
+### D.R.Y.
+
+The acronym D.R.Y. summarizes one of the most memorable coding principles I can remember. It stands for "don't repeat yourself." It is a simple reminder that if a piece of code can be restructured to avoid repetitions, it should be rewritten. The negative alternative to DRY is W.E.T., which stands for Write Everything Twice. One of the main benefits of DRY coding is that a coder is reducing the point of (inevitable) failure in a code. If something doesn't work, it doesn't work consistently, because it uses the same portion of the code. A simple metaphor would be to add two engines to the car, without knowing which one works and which one doesn't. The car moves, but if you try any optimization or improvement and you're fiddling with the unused engine, you won't understand why, until many wasteful hours later, where you (hopefully) realize you've been looking at the wrong place. 
+
+Something I should remember more often. 
+
+## 1 May
+
+### Knock Knock
+
+With time, any hardware seems to slow down. If that happens with our primary work machine, that becomes frustrating. Among the multitude of reasons that can be behind this slowdown is the amount of software that executes at startup and (most likely) remains in execution in the background all the time. 
+
+To perform an analysis there several tools we can use. The last one I've discovered is called ["Knock knock."](https://github.com/synack/knockknock) This python script mainly analyzes all the executable files that can run at boot. Primarily designed to find out whether any known malware is running, it has the benefit of listing anything that is set to start once the computer boots. 
+
+This is useful, for example, to revise the list of software that is occupying precious hard disk space, even more, valuable ram resources or just annoying software we thought we removed, but it's still lurking around in some nested folder somewhere. 
+
+Running "knock knock" takes time, but the output is thorough and sometimes confusing. Every obscure part of the OS is revealed and most of the items, in the best scenarios, shouldn't be a concern. So it takes a few google searches to understand the majority of elements listed by this little tool. The second part of the analysis is left to the expert user. Knock Knock provides a list of anything that is not known to the software.  
+
+## 29 April
+
+### Minimal phones
+
+I don't resonate too much with the mainstream idea that the modern smartphone is a constant stream of interruptions and distractions. Nor I agree with the opinion that 'a phone call is something of the past.' Work relations with distributed teams work best with a phone call. If you can't be in the same place, you can at least talk, and a lot of misunderstandings get cleared with that two minutes call. 
+With this in mind, I've been intrigued by the idea of a 'minimalist phone.' One that takes a step back from adding more features and instead gives you only the basic ones. Punkt is one of those temptations. You can tell that in the designer's mind it was given more importance to calling. Also, texting is allowed, but it feels like a concession rather than something to continually rely on. 
+
+![](https://cdn.vox-cdn.com/thumbor/x2reVDzUO4kUy5SM5qv6drgs6n0=/0x0:2040x1360/920x0/filters:focal(0x0:2040x1360):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/10761739/akrales_180501_2507_0111_2.jpg)
+
+That being said, the main selling point for any minimal phone is that supposedly is going to keep you more focused or instead, interrupt you less frequently. But a tool doesn't necessarily help you change your habits - unless you start changing your habits. 
+
 ## 24 April
 ### Flask and Python
 
