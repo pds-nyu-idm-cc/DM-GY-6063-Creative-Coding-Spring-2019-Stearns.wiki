@@ -1,5 +1,185 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Tuesday, May 7, 2019
+### Jouranl 22: Final Wrap Up
+
+I have been exploring the video and computer vision in Processing and find it very interesting to engage human-computer interactions.
+
+I work and live few blocks away from the [Coolture Impact](https://www.cooltureimpact.com/), an interactive public art platform at Port Authority Terminal. One of the interactive artwork featured recently is Stardust Wishes. It offers visitors a unique experience of this emerging art form. By moving, dancing, waving, or pointing, visitors create their own spectacular light show. Whether shooting holiday fireworks across the massive screen, effortlessly creating swirls of kaleidoscopic colors with a wave of the hand, or swaying an abstract deco cityscape of light, they are essential participants in a unique artistic experience.
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1cb3471c10b7175847e78/1557252936018/coolture+impact.gif?format=2500w)
+People interact with the Coolture Impact at the Port Authority in New York City. VIDEO CREDIT: JOHN FRATASSI
+
+Every time I walked by the art installation, I slowed down my pace and interact with the virtual elements in the screen. Even a small movement of a simple image can trigger a lot of fun. So, I really want to make something as simple and as fun.
+
+So, my idea is very simple. I want to make an interactive program that can turn a user’s object into a virtual object to interact with the screen.
+
+First of all, I tried motion tracking. 
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1cced983e89000138c781/1557253369417/motion+tracking+code.png?format=2500w)
+Screenshot of the code for motion tracking.
+
+The core idea for motion tracking in Processing is to go over all the pixels and look for the thing that I want to track, either it’s brightness of a color or the movement between previous pixels and current pixels.
+
+It turns out like this:
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1ced5f9619a5283941a3a/1557253851179/MOTION+TRACKING+1.gif?format=1500w)
+
+My movement was mapped out by white points, and the colorful ball is able to travel to where the pixels are moving most.
+
+Then I tried simple color tracking. Colors can only be compared in terms of their red, green, and blue components, so it’s necessary to separate out these values. To compare the colors is to calculate the distance between two points via the Pythagorean Theorem, which is to think of color as a point in three-dimensional space and instead of (x,y,z) we have (r,g,b). If two colors are near each other in this color space, they are similar; if they are far, they are different.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1d1bee4966b9d725b53ec/1557254667298/color+tracking.gif?format=1500w)
+Tracking my skin color and map out the bones with blue points.
+
+Ok, now it’s time to add the virtual element to interact with. So, the first thing came to my mind was a ball. I can make an AR Pong game to pay tribute to my first try of programing.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1d5c8e2c483a9fe415aa6/1557255631299/ball.gif?format=1500w)
+An automatically generated virtual ball
+
+And not it’s time to turn my red pen into a paddle to hit the virtual ball:
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1d6454785d34716b196ce/1557255768176/first+try+of+paddle.gif?format=1500w)
+The color of the red pen was tracked and turned into a virtual paddle.
+
+Then I used ArrayList to create multiple virtual paddles:
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1d6f0e4966bcb8acca013/1557255935957/ArrayList+code.png?format=2500w)
+Screenshot of the ArrayList code to create multiple rectangular paddles.
+
+Now my two red pen are turned into multiple paddles. I also created a function to merge the squares into one when they collide each other.
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1d81d6e9a7f2a0ac49211/1557256233098/multiple+paddles.gif?format=1500w)
+
+However, I had trouble making the ball detection works. So I went to the Teaching Assistant, and he told me that to make the Pong game work, I need the ball to bounce to four directions in reaction to the four edges of the square paddle, so I divided the paddle into four parts:
+
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1d99971c10bcca7c2a9d2/1557256614144/Ball+detection.jpg?format=2500w)
+
+The code looks like this:
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1da0cec212d21650850f8/1557256732325/Ball+detects+four+edges.png?format=2500w)
+
+I also added a virtual explosion to exaggerate the ball-paddle collision.
+
+Boom! It works! 
+
+Check out the AR Pong Game that can turn anything you have into a virtual paddle to hit the ball:
+
+Single mode using a red pen:
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1dc27fa0d601bff7b408e/1557257276946/AR+Pong+Game+single+pen+mode.gif?format=1500w)
+
+Of course there is multiple player mode:
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1e304a4222fda78954e57/1557259025571/star+war.gif?format=1500w)
+
+Now it’s time to try out turning face into a paddle:
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1e39c15fcc06e0b568110/1557259234744/single+person.gif?format=1500w)
+
+And of course I tried to play in multiple player mode:
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1e433eb3931623976da50/1557259364637/Multiple+people.gif?format=1500w)
+
+To add levels of difficulties, I also coded a function to speed up the ball when the score reaches 100, 300, 500, and 1000.
+![](https://static1.squarespace.com/static/572105bfe32140c2166a88cb/t/5cd1e4ab65dfcb0001ccdb71/1557259865877/single+face+doesn%27t+move.gif?format=1500w)
+
+I am very satisfied with the result. I was able to use ArrayList to create multiple squares and explosion, Computer Vision core ideas to track motion and color, functions and conditional loops to make a simple game.
+
+It's been an amazing semester, and I could not believe how much I learned during these few months of first try of coding. I think the most important thing I learned from this class is the logic of programing. Instead of puting everything on the table like a painting, I need to think through what elements are essential for what kind of results that I want to achieve. Then figure out the connections between them, and write out the logic for triggering that condition.
+
+Of course what I learned and capable of doing is just the tip of an iceberg. But I am super happy with the results that I can start my creative coding journey with basic knowledge of algorithm and a few words in the language of Java and Javascript.
+
+A big thank you to my professor and classamtes!
+
+## Tuesday, April 30, 2019
+### Journal 21: Updates on Final Porject
+
+So, last week, I was able to use an arraylist to create multiple squares by color tracking. Once I click on the color that I want to track, the program is able to draw squares on the similar colors sensed by the camera.
+
+This week, I want to add more interactivity into the project, so I was trying to make an AR pong game.
+
+Here is my doodle of the idea:
+![](images/yzhu_images/3.jpg)
+
+I was able to create a virtual ball randomly flying in the screen, detect the walls and reset itself if it's outside the screen.
+![](images/yzhu_images/ball1.gif)
+
+Then I tracked the color of my red pen to draw a square on the screen, so that I can turn my red pen into a virtual paddle.
+![](images/yzhu_images/ball2.gif)
+
+Looks not bad. But I had problem detecting the edges of the square. I know the square is:
+
+rect (minx, miny, maxx, maxy);
+
+But I couldn't make this code work:
+  //void checkSquare(Square minx,miny,maxx,maxy) {
+  //  if (y - r < miny + s.h/2 && y + r > miny - maxy/2 && x - r < minx + maxx/2) {
+  //    if (x > minx) {
+  //      float diff = y - (miny - maxy/2);
+  //      float rad = radians(45);
+  //      float angle = map(diff, 0, maxy, -rad, rad);
+  //      xspeed = 5 * cos(angle);
+  //      yspeed = 5 * sin(angle);
+  //      x = minx + maxx/2 + r;
+  //      //xspeed *= -1;
+  //    }
+  //  }
+  //}
+  
+  I need help please!!!
+
+## Monday,April 29, 2019
+### Journal 20: Notes on computer vision
+
+Here is my study notes on computer vision.
+
+I watched Daniel Shiffman's tutorial video:
+[11.4: Introduction to Computer Vision - Processing Tutorial](https://www.youtube.com/watch?v=h8tk0hmWB44&list=PLRqwX-V7Uu6aG2RJHErXKSWFDXU4qo_ro)
+
+Core idea: 
+To track color means to find the distance between two pixels’ RGB differences. Think of the color as a 3D space. 
+
+R G B
+0,100,255
+200,50,255
+
+Float diff = dist (r1, g1, b1, r2, g2, b2);
+
+To keep track at a specific pixel, look at the currentColor,and set initial x,y to (0,0).
+
+No need to display the video when using computer vision, camera is just a sensor.
+
+To track motion: compare each frame’s pixel changing.
+
+OpenCV: originally invented by Intel. Now maintained by Open Processing.
+
+Face Detection: try to detect how many faces, swap faces.
+
+Microsoft kinect sensor: Open an Eye? 3D depth. Open Kinect is for Mac. Simple OpenanEye. Look for Kinect version 2.
+
+[11.5: Computer Vision: Color Tracking - Processing Tutorial](https://www.youtube.com/watch?v=nCVZHROb_dE&list=PLRqwX-V7Uu6aG2RJHErXKSWFDXU4qo_ro&index=2)
+
+Here is an article that I found very helpful:
+[Computer Vision for Artists and Designers: Pedagogic Tools and Techniques for Novice Programmers](http://www.flong.com/texts/essays/essay_cvad/)
+
+Computer vision is to let computer to see. To find something by what it sees.
+
+Begin loop to walk through every pixel: (the most important code for going through pixels)
+For (int x = 0; x < video.width; x++ ) {
+……
+
+Use the distance formula to find out if this pixel is the most “red” pixel, if we are tracking red.
+
+Set the averageX and averageY to 0.
+Int count = 0 to look at how many pixels are red.
+
+If (d < threshold) {
+	aveX += x;
+	avgY += y;
+	Count++;
+
+Add up all the x and y to take the average.
+
+If (count > 0) {
+	avgX = avgX / count;
+	avgY = avgY / count;
+	Fill…
+
+Threshold is used to better track the color. It looks more stable.
+
 ## Tuesday, April 23, 2019
 ### Journal 19: Final project update: Color Tracking
 

@@ -1,3 +1,12 @@
+## Low Fi
+### May 6
+
+This is my music inspiration: https://www.youtube.com/watch?v=hHW1oY26kxQ. Low Fi music has somehow worked its way into my favorite genre. I have searched low fi sonic pi music and this was the best example: https://github.com/Joe-Gigs/Lo-fi-beat-with-Sonic-Pi-Ruby-/blob/master/lo-fi-hip-hop.rb. In practicing, I see how I can manipulate my options to produce the particular sound. Including Sonic Pi was learning curve to say the least but I am committed. In submitting the final code, I will have a video of me writing my music in real time.
+
+## My Visuals
+### May 3
+Generating the shapes was not as daunting as I thought it would be. 
+
 ## Of Course It Couldn't Be That Easy
 ### April 23
 
