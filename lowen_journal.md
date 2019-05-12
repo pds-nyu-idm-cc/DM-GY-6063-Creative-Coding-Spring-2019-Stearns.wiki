@@ -1,3 +1,7 @@
+## The Presentation
+### May 6
+My classmates are amazingly talented. The projects presented were truly a sight to see. I wish I would have changed course after finding the exact code for the music visualizer. It feels as though I did not get to add much to the project. That it did really come from me. I could be graded on the music I create via Sonic Pi but the fact that this course was on Processing makes that feel weird. What can I do? I can make music via Sonic Pi and use it as an audio file in a processing visualizer. That way I wouldn't feel so tied to the online resources I found. I can't just use someone else's code as my own. Bad karma. So I will make some beats and make a music visualizer to show what it would look like. Late pivot but one that I can actually put my name on with pride.
+
 ## Low Fi
 ### May 6
 
