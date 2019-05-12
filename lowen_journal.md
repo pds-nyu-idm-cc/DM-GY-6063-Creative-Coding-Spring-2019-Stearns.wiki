@@ -5,7 +5,7 @@ This is my music inspiration: https://www.youtube.com/watch?v=hHW1oY26kxQ. Low F
 
 ## My Visuals
 ### May 3
-Generating the shapes was not as daunting as I thought it would be. 
+Generating the shapes was not as daunting as I thought it would be. It was harder.
 
 ## Of Course It Couldn't Be That Easy
 ### April 23
