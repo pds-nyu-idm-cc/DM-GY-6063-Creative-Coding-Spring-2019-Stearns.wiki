@@ -95,7 +95,8 @@ Whew sound. I prefer for working examples with code close to what I want to do a
 The code was great and it taught me about data files and importing the library adding that statement to the setup void and my 'q' on key press played "re" (like part of the Sound of Music song Do Re Me). Say less. It works. Now I need letter pronunciations. I thought procuring that was the easy part. There should be an abundant supply of mp3 or other audio files with the phonics of each letter. Its not easy. At all. The files I was able to find were not able to be downloaded in mass or at all (I read the page source code and couldn't download). So I setled for the time being with just letter sounds would sufficient. I believe this voce is British. He says "Z" weird. I will rerecord soon with the phonics I wanted.
 
 So I have a working prototype with a start screen, sounds, and texture regeneration. For the next iteration, I want my phonics. Maybe an option on the start screen for regular letter sounds or phonetics. Give the autonomy to the child based on their needs. I would also look into a more accessible version. How would this work on a phone? If I had a BlackBerry this wouldn't be an issue. So what do I do with a full keyboard. Kids have fat fingers and no real coordination so I dont want a keyboard on the screen. I must think through this and please believe that I will.
-____
+
+
 ## I am coming into my destiny, and it  is manifesting through my midterm
 ### March 10
 Children are the future, obviously. Whitney Houston said it and I am reiterating it now. So we must really look at the tools and resources we allocate to our young learners so that the societal pressures of this century and the impeding threat of true personal autonomy and loss of privacy via the intenret doesn't stunt their growth as productive members of society. This is where I come in. I wrote my personal statement for NYU on telling the stories of underrepesented groups and I did not know where that would lead me. As you can imagine, I was not very specifc with the outcome but I knew by underrepresented groups, I wanted to help the younge members. From children with physical limitations or learning disabilities, to those only able to communictae via sign language or assistive devices to those who just never see anyone that look like them on tv, I wanted to be their advocate. Our tools to teach things as foundamental as the alphabet and phonics should incorporate an experience that is reflective of its user's culture and upbringing. One size fits all fits only the few. 
@@ -103,7 +104,8 @@ Children are the future, obviously. Whitney Houston said it and I am reiterating
 So here we are with my alphabet. I originally had two ideas: 1.) the alphabet with sounds, and 2.) finalizing my science game. For some reason I started with the latter in my research to realize this was not an undertaking I was willing to take. Too much would be given to the development of levels while trying to incorporate education of scientific terms proved a venture that would require more than a week. Examples of platformer games (as I have learned they are referred to as) showed in-depth functionlaity and true planning. I was on a time crunch balancing a full course load and a full time job.
 
 In my mental exhaustion, I had an ephiphany. "Lauren, the letters."
-_____
+
+
 ## I may or may not have purchased an over priced water bottle. I did and I love it.
 ### March 4
 I was never the kid who's mom packed them a lunch. Ever. She said no beause I asked. Repeatedly. So as you can imagine, I have never owned a thermos until my adult life. How do things keep my water cold? Isnt this just a metal water bottle? Why is it so expensive? Will this spill in my book bag because I reall acnnot afford a new laptop?
@@ -114,8 +116,6 @@ A thermos uses a vacuum to remove the air. A double-walled container makes the a
 [Read about a Thermos](https://https://wonderopolis.org/wonder/how-does-a-thermos-work)
 
 
-
-_____
 ## I made myself into a gif but I really just caught into a rabbit hole that was not my homework assignment
 ### March 3
 ![Gif of my mind open to theh works](https://flyeatcode.com/code/wp-content/uploads/2018/09/lo-brain-final.gif)
@@ -125,7 +125,7 @@ A gif is file format that is animated. It uses a compression algorithm (I know a
 
 This caught on so well because it is a format suported by all browsers and multiple softwares can easily make one. Accessibility is not an issue. 
 [Read about Gifs](https://smallbiztrends.com/2016/03/what-is-a-gif.html)
-_____
+
 ## Screen readers are more than what you think
 ### February 26
 One of my first big jobs was doing an accessibilty study of my company's site and making corrections. The site was a walking lawsuit waiting to happen. In my research, I learned so much about ADA Compliance and truly designing for accessibilty. A lot of older users which make up majority of our demographics have visual impairments and need text size to be larger or have the pages coded so meticulously that the screen reader can read it effortlessly.
@@ -135,7 +135,6 @@ So what is  screen reader? It is software that uses a speech synthesizer to spea
 [Read about screen readers](http://www.afb.org/prodBrowseCatResults.aspx?CatID=49)
 
 
-_____
 ## Bluetooth is the future (and the now) although I do have concerns still
 ### February 24
 I still believe the infrared rays of bluetooth are killing us slowly, but I cannot live without airdrop. Interestingly enough, bluetooth headphones are moving at exponential rate of growth. Who has corded headphones anymore? Me but I'm waiting on some late birthday gifts. 
@@ -144,7 +143,7 @@ Voice activation, longer battery life, and better user design is coming at us qu
 
 [Read about the future of headphones](https://www.theverge.com/2018/8/31/17803728/wireless-headphones-usb-c-google-assistant-siri-ifa-2018)
 
-_____
+
 ## So now my spending is being tracked and they know I'm at Burger King pretty often
 ### February 17
 ![Image of Apple Pay logo](https://www.apple.com/v/apple-pay/i/images/overview/og_image.png?201812181248)
@@ -161,7 +160,7 @@ So what was I thinking?
 Nonetheless, I accidentally leave my wallet at home or its at the bottom of my book bag and super inconvenient to reach so much that I use Apple Pay all the time. I am okay with Apple knowing I buy Burger King fries and apple pies (vegan) a little too often.
 
 [Read about Apple Pay here](https://www.livescience.com/48360-apple-pay-security.html)
-____
+
 ## That's what you're into? Oh, okay cool.
 ### February 15
 ![Image of Cardi B promoting ASMR video](https://i.ytimg.com/vi/HUMygkRhB88/maxresdefault.jpg)
@@ -176,20 +175,20 @@ I never heard of this trend until Cardi B posted about her upcoming episode on y
 It is an art that I am not into, but each their own. Dr. Pimple Popper fulfills my weird video fetish more than enough (blackheads only, tumors or things with puss is gross).
 
 [Read about ASMR here](https://www.makeuseof.com/tag/5-youtube-videos-that-will-give-you-asmr-shivers/)
-___
+
 ## Howwwwwww is that possible? What program is that?
 ### February 10
 ![Image of wearable sign language to speech gloves](http://www.qrcodepress.com/wp-content/uploads/2019/02/Wearable-Technology-Sign-IO-YouTube.jpg)
 My brother shared an [article](http://www.qrcodepress.com/new-wearable-technology-transforms-sign-language-into-audible-speech/8535996/) with me about Roy Allela and his gloves that convert sign language gesture to speech. Previously, I have searched extensively on how I could be a sign language interpreter (it requires a lot of coursework) so this article was truly fascinating. Ability is often overlooked in technological advancement but this reinvigorated hope for me that we will truly be making the world that much of a better place for all. 
 
 The program behind it is easy to follow as well. The gloves have sensors on each finger to read the movement and positions that connect via bluetooth to the mobile device of the user and an app reads the gestures as text. The text is then translated to speech with settings for pitch, gender, and language. This wearable tech makes good use of existing software for a truly amazing experience that is making Kenya, and hopefully the rest of the world soon, even more accessible.
-___
+
 ## It's not tragic to die doing what you love! Challenge Yourself.
 ### February 9
 As much as I enjoy the satisfaction that comes with finishing (at least for the moment cause it is never really finished) coding something, especially if it is something I just started working in, I hope to hire developers to do the coding for me in the future. It is tiring and I am worried my eyes will get worse than they currently are from all the strain. I do want to learn Unity before I retire. I was briefly introduced to it last semester through a hackathon ([Google Feature](https://experiments.withgoogle.com/alphabets-got-talent)) and in the Radical Architecture course taught by Dana Karwas. In both group activities, I brought my other positive attributes to the team.
 
 I want to create content for children starting with books and eventually moving into games. Being able to create my own prototypes would allow me that much more creative control in truly articulating what I want so knowing Unity would be a major plus. It challenges me as a brand new mountain to climb that I have no idea where I would even start. It feels as if the man-hours would be endless and take a true mental toll but when I see amazing work from my peers or the latest PS4 release, I want in, even if it kills me. 
-____
+
 ## Inspiration! (Don't be weirded out)
 ### February 3
 Art inspires me. Creativity shakes me to my core. A good book, a painting, a masterfully written tv show dialogue, and even a good user interface design in the latest technologies shakes the room for me. So it is no surprise my book collection is massive and I hate loaning out books. Buy your own copy because mind are precious and I will never forgive you if you damage it. I binge watch tv shows because once I find something I like, I owe it to the artist/creator/writer to see it through, to know the intended final, to experience what they wanted for me. Movies are my weakness. I had phase where the Turner Classic Movies station was my favorite channel and I watched every Golden Era film they put on. Obsessed was an understatement.
@@ -201,10 +200,7 @@ ________
 # LAUREN OWEN
 ### 25 YEAR OLD WEB DEVELOPER & DIGITAL DESIGNER BASED IN NEW YORK CITY
 ### February 3
-<<<<<<< HEAD
 
-=======
->>>>>>> 299d4a6015eb516325fbf3f6173b7e4f6598e3d6
 Born and raised in Lithonia, Georgia, I am a 2016 graduate of the Howard University School of Business where I received a BBA in Information Systems with honors. My courses set the ground work for my career in web development and my leadership in extracurricular activities, including Alpha Chapter Delta Sigma Theta Sorority, Incorporated, Campus Pals, and student council, laid the foundation for my goal to help organizations make bigger more effective impacts. I aspire to promote technology and innovation for individuals and companies, which I have begun work in as a volunteer Tech Education Teacher at Georgetown Day School, a freelance web developer, and the Web Design and Development Specialist for the National Headquarters of my sorority. I seek to move into higher education as a professor later in life in order to inspire young minds the same way my Information Systems faculty inspired me.
 Fast forward to 2019, and I have found my purpose. My love of boos and technology have found a way to coexist. A TED Talk on people with [multiple passions](https://www.ted.com/talks/emilie_wapnick_why_some_of_us_don_t_have_one_true_calling?language=en&utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare) inspired me to challenge myself to stop looking for a box I fit in and instead make the world my playing field. I want to learn more languages so I can disrupt the book industry in ways they never saw coming. I want to get more creative to I can write page turners for readers from child to adult levels. I want the piece of mind that comes with autonomy, and I won't stop until I get it.
 Very aggressive. I am aware. When you found your calling, you go for it and don't let anything stop you.
