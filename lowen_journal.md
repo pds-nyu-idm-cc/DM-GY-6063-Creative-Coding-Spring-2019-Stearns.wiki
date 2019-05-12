@@ -11,7 +11,7 @@ This is my music inspiration: https://www.youtube.com/watch?v=hHW1oY26kxQ. Low F
 ### April 30
 My favorite font is Raleway every day of the week no matter what. It can be used on anything anywhere at anytime. However, Raleway would not have been possible without Helvetica. A slender font that has been used by the youngest Microsoft Word users to the biggest brands around the world such as Netflix, Toyota, and Google. However, it isn't perfect like nothing ever is and it has some faults. Some letters scrunch up together during certain casing and lowercase L's and 1's are hard to differentiate sometimes thus limiting its usage for audiences. Monotoype, the company the owns the font, decided it was time for an upgrade and introduced Helvetica Now. 40,000 updated characters and three different sizes to make the font able to handle anything. 
 
-![Comparison of "the" in Helvetica Nueue and New](https://i.ytimg.com/vi/2q4G5rhbIUM/maxresdefault.jpg)
+![Comparison of Helvetica Nueue and New](https://www.underconsideration.com/brandnew/archives/helvetica_now.png)
 For a font enthusiast such as myself, this means a lot. It is very easy to make a type and never touch it again leaving thus who purchased it or relied on it to go to different ends of the Earth to make it work. There have been countless times I have changed the letter spacing between words because they were too close or had to use a new type layer to truly make my vision come to reality. This effort to update a font used/recognized by most of the world is a great effort to show the adaptability technology must have to stay relevant even in the most minuscule ways.
 
 ## I Feel The Pressure
