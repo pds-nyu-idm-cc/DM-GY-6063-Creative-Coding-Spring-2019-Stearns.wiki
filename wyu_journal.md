@@ -1,6 +1,150 @@
 # Wen Yu's Creative Coding Journal
+## Sunday May, 5th
+Today I finish the demo of my game, and I really add a lot of things.
 
-## Sunday April, 22th
+* the control keys of the game: use `W`,`S` to control the bird moving
+* the background of the sky:  making the **color** changes with the **bird's movement**
+* the image of obstacles : use the **lightening** to present the obstacles ⚡️⚡️
+
+To be honest, when I look back at my midterm project, I cannot believe that I made such a huge different project. This result really encourages me to try more in the future.
+I feel so happy at the final I clearly learned how to use **ArrayList** to remove and add particles, which used to be a hard task for me to understand throughly. 
+
+
+###Midterm Animation
+![](images/wyu_images/midtermproject.png)
+###First Final Project Sketch
+![](images/wyu_images/firstsketch.png)
+###Continuous Changing
+![](images/wyu_images/addobstacles.png)
+###Final Demo
+![](images/wyu_images/demo1.png)
+
+From above pictures, it is clear that my project really get a huge progress. Much better than I used to think about my final project. Just add more game functions and use the sense of movement, and the same idea can be such different.
+
+What is more, jus using the change of color can make so much imagination and fantastic effects, which really encourages me to try to build more projects.
+
+Thanks to my final project, with using almost all the functions in processing, now I can certainly say that I have a good commend of basic knowledge of processing.
+
+##Friday May, 3rd
+After adding the obstacles to my final project, I really feel it more like a game. And I need to set the control button of the game logic.
+It looks harder than I thought before.
+
+###Imagination
+Start Setting 1
+![](images/wyu_images/start 1.jpg)
+
+This one is really cute, and have 4 functions to click: 
+
+* **Play** 
+
+* **Tutorial** 
+
+* **LearderBoard** 
+
+* **More Games**
+
+It reminds me of adding **the help** or the instruction of how to play the game and the idea of game in the start page. Also I can add the button of **play music** and adjust the **sound** of it, which can bring better game experience for the player.
+
+* Start Setting 2
+ ![](images/wyu_images/start2.png)
+
+This one is more mininism, which more like what I want in my game.I like the **front** of the title "Zombie Fighter", and I will try to change the front in my game to make it more trendy 😊
+This start page also have 4 funtions:
+
+* **START** 
+
+* **OPTION** 
+
+* **HELP** 
+
+* **MUSIC**
+
+And those functions are played in the center of the page, which makes the player feel good of using it. I noticed the function of the **sound**, it looks like that you can **turn on** or **turn off** the music with the click of the button. This idea is really clever, and the logic is simple. I can use the `if` to control the move of the blue light of the botton. Like this:
+
+```
+boolean bottonisclicked = false;
+if (bottonisclicked){
+       fill(0,200,0) //fill green in the botton
+}
+```
+
+###Reality
+
+ ![](images/wyu_images/start3.png)
+ 
+This is reality, still simple😢
+
+The change of botton is not easy for me, I still need more time to default it. However, what I have done is that using the functions of `mouseRealsed` and`mousePressed` I successfully made the **moving botton**. When I pressed the botton, it will looks like a botton is **pressed down**.
+
+
+
+## Friday April, 26th
+Today, I started to build my background. To my surprise, building the background of the game more difficult than I used to think.
+I would like use the perlin noise to build the terrain. However, the functions of using `noise()`and `push()` are difficult for me to understand. 
+
+I appreciated some code from openprocessing, but most of them are made by p5.js. And try to transfer the code from p5.js to processing are more complicated than I tried before.
+###For example
+
+* `push()`problem
+
+	![](images/wyu_images/code1.png)
+
+	I find the code like this`push({variable,variable});` but it just bothers me that how could `push()` to have variables in the parentheses`()` with the use of brackets`{}`? It hard to understand the syntax of it. And I looked through the reference of p5.js and processing. Neither of the reference shows this kind of usage. But, it is interesting when I found this function worked out in p5.js rather than in processing. 
+	
+	Apart from it, I also have no idea about the use of `x:-w/2`, the only meaning I know of this form is about the range, like count from the first x to a specfic range. But in this code, it did not make sense.
+	
+	Need to find some help.
+
+* `vertex()`
+
+
+ It is my first time to use the `vertex`, which reminds me of using `popMatrix()`, and I really spent a lot of time in understanding it. And I tried it to build a cute terrain in my game.
+ 
+  ```
+  beginShape();
+   vertex(width,height);
+  vertex(0,height);
+  
+  for(int i=-1; i<terrain.length-1;i++){
+   vertex(i*width/w,terrain[i+1]+height/2);
+  }
+  endShape();
+  ```
+  ![](images/wyu_images/terrain1.png)
+  It really encourages me to continue use perlin noise to build the background!
+ 
+ 
+## Wednesday April, 24th
+I have analyzed my drawback of my final project today.
+### Drawback
+* My demo only have some simple functions of animation.
+
+	For example, I have some functions like the bird will keep flying all the time, again and again. The bird will drop stones when I click mouse near it except when I click in the beach area. The stone will be collectived under the sea and will disappear when it touch the beach.
+
+* The background is too simple to have the sense of movement
+* The lack of game functions, still like an animation
+
+### Challenge
+Now my biggest challenge is to design the game elements.
+
+**How to design a game which can convey the idea of the story and play more smooth?**
+
+* The game has a start and end interface (plus background music)
+* The Game start with the countdown of 60 minutes
+* The bird keeps flying and accelerate its speed, the obstacles are set in random, try to use mouse to control the bird to avoid the obstacles.
+* Cast stones: click on the bird to cast the stone
+* Count: the count of stones at the bottom of the sea
+* The requirement of win: More than 100 stones
+
+**Examples**:
+![](images/wyu_images/examples1.png)
+
+![](images/wyu_images/examples2.png)
+(Internet source)
+
+	
+
+## Sunday April, 21th
 Today, when I continued to try the excerice in Daniel's video, it inspires me of my style of the game I want to make.
 
 ### *My exercise*
