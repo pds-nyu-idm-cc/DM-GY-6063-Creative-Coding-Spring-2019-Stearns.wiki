@@ -43,9 +43,15 @@ My amazing reference: [rbn1tube](https://rbnrpi.wordpress.com/2017/09/20/a-visua
 ### April 16
 6
 
-## Go DJ, that's my DJ
-### April 15
-6
+## Game of CGI
+### April 9
+Best show on television is Game of Thrones. Hands down. Without a doubt. I cannot think of anything more creative than CGI. People are literally making dragons and dire wolves appear out of green balls tapped to sticks. Absolutely amazing and not that easy as I learn those mechanics in Unity. You cannot just drop in a 3D file and hope for the best. It takes a lot of work and even some motion capture experience as seen below.
+
+![](http://2.media.dorkly.cvcdn.com/23/15/1f71aef306356a3cfbfe97998583f83b_13.mp4)
+
+How does it work exactly? I never really wondered but this week I decided to investigate. CGI stands for computer-generated imagery and designers are creating three-dimensional images and special effects in both live-action and animated movies and television programs. The first to make it popular was George Lucas in his 1977 film Star Wars. Fast forward to the 90s and we have Steven Spielberg blowing our minds away with it in Jurassic Park. As technology advanced, so has this capability make Toy Story, Ted, Avatar and Westworld possible.
+
+Maya is the top tier for #D graphics and often used in conjunction with other software to make these scenes come to life. Super cool but a headache to get right if you are a novice like myself. Yet, when your texture is finally applied right, and the animations aren't breaking, and you only needed a little C# to make it function right, it feels amazing. May we all bend the knee to CGI for making our fantasies come to life.
 
 ## Go DJ, that's my DJ
 ### April 9
