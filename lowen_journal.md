@@ -39,6 +39,13 @@ Once I found that video, I found this one too: https://www.youtube.com/watch?v=n
 My amazing reference: [rbn1tube](https://rbnrpi.wordpress.com/2017/09/20/a-visualiser-for-sonic-pi-3/)
 ![Image of me playing with the system](http://i66.tinypic.com/5b7b53.png)
 
+## Go DJ, that's my DJ
+### April 16
+6
+
+## Go DJ, that's my DJ
+### April 15
+6
 
 ## Go DJ, that's my DJ
 ### April 9
