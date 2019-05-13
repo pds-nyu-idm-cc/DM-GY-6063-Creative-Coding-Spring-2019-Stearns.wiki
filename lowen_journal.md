@@ -93,6 +93,12 @@ I felt pretty defeated today. I felt very tired. I also felt like this was all w
 
 ![Image of new start screen draft with characters](http://i64.tinypic.com/1zmk1hk.jpg)
 
+## My other love: AR
+### March 12
+I am currently in Mark's AR course taught every Friday afternoon. I want to help engage children with books so this class felt like a given to take. I may or may not have subconsciously decided that my AR assignments will have to do with the food industry. I am a vegan for health reasons, not animal cruelty yet here I am with an AR experience that would make PETA proud. The Meat Aisle takes unsuspecting shoppers face to face with the animal they are consuming in droves: cows. When thinking of what I could put some place where someone doesn't want it to be, I could only think of a grocery aisle. I believe it was an episode of Parks and Recreation where one of the main characters brought a live pig to a community bbq and adamantly suggested that they kill the animal and eat it. Everyone was opposed, however, when someone far away in Omaha kills the animal and delivers it to the local Whole Foods nicely packaged, no one says a thing. So here we are, in a grocery store with a few cows brought to you by a placement indicator created with a quod and some lines of C#. After getting the indicator to move to the proper area, you tap the screen and a cow will appear to scale. FYI Cows are huge. Keep tapping and more cows appear. I purposely positioned the cows to be looking at the products they create so we have blank almost sad look stares at the ground beef and steak as well as the cheese area. Audio was rather difficult as I originally wanted the cow to moo but I managed to found the mp3 of the Sarah McLachlan song in those sad animal commercials to really set the mood and attempt to guilt shoppers. 
+
+Watch it [here](https://youtu.be/lKEt91ETM5I)
+
 ## The Development of Letter Learner
 ### March 12
 Everything happens for a reason but I feel as though I wasted valuable time on researching platformer games that could have been used to perfect my Letter Learner (copyright soon pending). I found that using vectors to draw the letters opposed to stock images would allow me more control over the coloring and patterns with user input . I know interactivity was a necessity to keep child engagement so redrawing the texture on repreated key presses seemed great. Children love [textures](https://www.modernmom.com/different-kinds-of-textures-for-children-123633.html) and I am thinking of them first. Next, I needed sound. 
