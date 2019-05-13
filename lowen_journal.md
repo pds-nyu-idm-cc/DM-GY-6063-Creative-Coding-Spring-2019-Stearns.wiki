@@ -39,15 +39,28 @@ Once I found that video, I found this one too: https://www.youtube.com/watch?v=n
 My amazing reference: [rbn1tube](https://rbnrpi.wordpress.com/2017/09/20/a-visualiser-for-sonic-pi-3/)
 ![Image of me playing with the system](http://i66.tinypic.com/5b7b53.png)
 
-## Go DJ, that's my DJ
+## An AR Children's Book
 ### April 16
-6
+![Book - Z is for Zuri Monster](https://2.bp.blogspot.com/-iBKzqgXfp9U/XKZs_X8o56I/AAAAAAAAAMs/zPS_CL7hG08IXClOwnBTctbY8aylobAwwCLcBGAs/s200/IMG_7292.HEIC)
+I have a god daughter (my cousin's kid) and her first birthday was in March. To commemorate the occasion, I wrote her a book called "Z is for Zuri Monster." Her name is Zuri and my nickname for her is Zuri Monster. I thought about how she really needs to learn her alphabet first and foremost which made me think about what I want to create regarding the final project. I would love to help children learn but a session with Jan Plass taught me that often people use mediums that overcomplicate the process. So how I can improve this physical book that already will help her learn that K is Kraken? I can make each letter/creature come to life on the pages to engage with my young reader even more. I think of the cards Harry Potter use to collect of famous wizards.
+
+![](https://2.bp.blogspot.com/-uiFfrs7Uz9M/XMMw7rPY3KI/AAAAAAAAAPA/bQDwbTkxWmMcpwzSaLPCwGvuoWK79O_7wCLcBGAs/s1600/Screen%2BShot%2B2019-04-26%2Bat%2B12.24.42%2BPM.png)
+I will be using Vuforia to create triggers and some additional code in Unity to make the AR experiences generate as video. I was trying to decide what to do for the IDM showcase: the AR book or live code some music. It is looking like I will go with the former.
+
+Watch update of AR Book [here](https://youtu.be/Ny7xJE4m_EE)
+
+## Notes on Processing
+### April 15
+Kind of tired of Processing (ha!) I appreciate learning this nonetheless. My full-time employment has picked up and I have instantly regretted being a simultaneous full-time student. Lots of work and I am getting very tired. Whew. This language is very cool and I have started a case study in another class with OpenProcessing founder Sinan Ascioglu. We had to create pitches for our respective companies as if it were our own. Here is mine:
+> OpenProcessing is a social coding platform for everyday coders — an Instagram for coding. Individuals interested in expanding their basic skills can use the platform for an accessible, creative, and social experience. They will be able to practice P5JS or javascript before they transition to more complex development platforms and code editors. Teachers can facilitate assignments and monitor submissions and others can follow and build on the work of others or their own. Coding shouldn’t be monopolized by engineers, it can be for everyone.
+
+I know other Creative Coding classes used the platform in their own coursework, and I can understand why. It is easily accessible, online, and you have access to all of your peer's work as well. Github is a leaning curve to say the least but a useful tool to have in your repository. Sinan has plans to expand to other languages so it is only a matter time for his brainchild to become a staple everywhere.
 
 ## Game of CGI
 ### April 9
 Best show on television is Game of Thrones. Hands down. Without a doubt. I cannot think of anything more creative than CGI. People are literally making dragons and dire wolves appear out of green balls tapped to sticks. Absolutely amazing and not that easy as I learn those mechanics in Unity. You cannot just drop in a 3D file and hope for the best. It takes a lot of work and even some motion capture experience as seen below.
 
-![](http://2.media.dorkly.cvcdn.com/23/15/1f71aef306356a3cfbfe97998583f83b_13.mp4)
+![Tyrion with dragon before CGI](https://i.imgur.com/gFyh8mj.gif?noredirect)
 
 How does it work exactly? I never really wondered but this week I decided to investigate. CGI stands for computer-generated imagery and designers are creating three-dimensional images and special effects in both live-action and animated movies and television programs. The first to make it popular was George Lucas in his 1977 film Star Wars. Fast forward to the 90s and we have Steven Spielberg blowing our minds away with it in Jurassic Park. As technology advanced, so has this capability make Toy Story, Ted, Avatar and Westworld possible.
 
@@ -78,6 +91,12 @@ Goodness. I make such high expectations for myself without considering constrain
 
 I am satisfied with the final result but I know there is always room for improvement. A great professor once told me make sure its done over perfect. Technically this has been done for a month.
 
+
+## Deepfakes and Open Source
+### March 26
+I have taken a personal interest in the deepfake movement. According to [www.highsnobiety.com/p/what-are-deepfakes-ai-porn/](Alec Banks), Deepfake is the use of artificial intelligence to superimpose existing visuals onto other image and videos. This human image synthesis has developed enough to make realistic renditions of a subject either moving or still. An anonymous Reddit user with the username “deepfakes” made their first appearance in the fall of 2017 uploading numerous pornographic videos starring famous celebrities. They used machine learning algorithms, the films, and the images of the actresses to created AI scenes that blurred reality for many and created a devote following. A subreddit, similar to a forum, was created with thousands of followers who were creating and sharing clips at rapid speeds after the original user shared the code and process for others to follow suit. By February of 2018, Reddit banned and dismantled the group citing violations of their “involuntary pornography” policy and other sites as other platforms such as Twitter and Pornhub did as well. However, all of the videos added to the group were not explicit with many just testing the capabilities of the software, for instance, Nicolas Cage being added as the star of over 100 movies. These harmless videos have been permitted once again while those with more adult interests are finding ways to give their videos monikers that evade the checks and balances that are often time extremely unreliable.
+
+It amazes me how talented people are and what can happen when one person has an idea. Although the usage has run pretty rampant, open source of work really can empower so man people to add to a concept developing it further than ever imagined similar to how we work in class when we expand someone's assignment. Attribution is obviously key and I am working on that daily, but it truly is inspiring to see this progression. I hope we can get a hold on the privacy issue with deepfakes while still enabling others to be creative.
 
 ## Encouragement comes when you least expect it
 ### March 26
