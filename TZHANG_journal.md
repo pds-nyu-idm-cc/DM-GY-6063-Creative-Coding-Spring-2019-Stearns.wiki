@@ -104,11 +104,11 @@ From my conclusion, Martin Wattenberg is a AI researcher, data visualiser, artis
 One of his project call THINK MACHINE:
 The think machine can display the thinking step of a computer playing the chess against the people. 
 
-![](images/tzhang_images/THINKMACHINE.PNG)
+![](images/tzhang_images/thinkmachine.png)
 
 Other is WIND MAP: The wind map grabs the data online and generates the real-time wind visualisation the specific map location.
 
-![](images/tzhang_images/WINDMAP.PNG)
+![](images/tzhang_images/windmap.png)
 
 (Reference: http://www.bewitched.com/)
 
@@ -118,13 +118,13 @@ Clickclickclick.click reveals the browser events used to monitor our online beha
 
 Lots of people on internet was actually afraid of this thing, and thinking that it might be able to steal their bank card information. The truth is that any browser is monitoring your activity everyday. We should be afraid of all, but we are all have a food heart to be a responsible men, especially for those big company. This website just reveal something we never know or never want to know before.
 
-![](images/tzhang_images/CLICK.PNG)
+![](images/tzhang_images/CLICK.png)
 
 # Nonotak
 
 Noemi Schipfer + Takami Nakamoto =  Nonotak, founded by these two people. Nonotak, also known as Nonotak Studio, is a collaborative installation and performance project founded by visual artist Noemi Schipfer and architect-musician Takami Nakamoto that was conceived in 2011 with a commission from architect Bigoni-Mortemard to create a mural in the lobby of a public housing building in Paris.
 
-![](images/tzhang_images/NONOTAK.PNG)
+![](images/tzhang_images/NONOTAK.png)
 
 # Tuesday, Apr 9th
 # Journal 20
@@ -328,11 +328,11 @@ This week's journal is about MoMA exhibitions. Even though I am not always into 
 
 “Is there art in a broomstick? Yes, says Manhattan's Museum of Modern Art, if it is designed both for usefulness and good looks.” - 1953 Time magazine review of one of MoMA’s mid-century Good Design exhibitions. It let people to think that What is good design and how can it enhance everyday life?
 
-![](images/tzhang_images/moma1.PNG)
+![](images/tzhang_images/moma1.png)
 
 Simone Fattal: "Works and Days explores the impact of displacement, as well as the politics of archeology and excavation, as these themes resonate across the artist’s multifaceted practice."
 
-![](images/tzhang_images/moma2.PNG)
+![](images/tzhang_images/moma2.png)
 
  
 
@@ -340,11 +340,11 @@ Simone Fattal: "Works and Days explores the impact of displacement, as well as t
 # Journal 08
 This weeks's assignment is to reproduce the art work we could found online with a reasonable time range. We are asked to user arrary and class to remake the art work. From my perspective, art work and aesthical thing is not my strong part. And I chose the artisit called  Sophie Taeubar. The following image is her art work. 
 
-![](images/tzhang_images/colorgrid.JPG)
+![](images/tzhang_images/colorgrid.jpg)
 
 This image is full of boxes and grid with colors filled in. And I started think how can I make various boxes over it. The best thing to do is make a arraylist of grid and make them show on the screen and rearrange them into random orders, so that it satisfy the art work's requirements, with grids and different colors. The following is the final outcomes. 
 
-![](images/tzhang_images/picgrid.TIF)
+![](images/tzhang_images/picgrid.tif)
 
 From the coding part, what I have done is two parts. First is to make grid class and then make the grids into arryalist to demonstrate the final piece. 
 
