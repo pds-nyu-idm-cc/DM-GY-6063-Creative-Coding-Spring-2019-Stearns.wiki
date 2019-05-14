@@ -6,7 +6,7 @@ Hope I can finish the game tonight :)
 
 After finding the music, what I need to do is to use the right library to import the music. However, I never thought the problems would happen again.
 
-###SoundFile
+### SoundFile
 
 I have a really disappointed experience with the use of soundfile.
 As I learned from the reference
@@ -41,7 +41,7 @@ As a result, I just give up using the `SoundFile` library and try to find a new 
 
 And I found the one which is perfect for my game: `minim`
 
-###Minim
+### Minim
 
 `minim` is really easy to use! Just like load a `image` from the processing
  
@@ -362,8 +362,6 @@ After having the chart with Stearns, I got some structure ideas about my project
 ## Wednesday March, 27th
 The difficult I met in my project is that I do not know how to make my stones accumulate in the bottle. I tried to watch the video of Daniel again but I did not find the solution. So I used the openprocessing. However, I still found nothing really helpful and in this process I felt very sad cuz others' products is really fancy and creative and their effects are awesome. I felt terrible about my artwork.
 
-
-
 ## Friday March, 22th
 After deciding that I want to build a simulator about the story of JingWei, I start wondering how to present it.
 What I want is trying to make the player to experience the story of Jingwei
@@ -381,7 +379,9 @@ What I want is trying to make the player to experience the story of Jingwei. So 
 * Use `mouseX` and `mouseY` to make the bird move with the **mouse** of the player
 
 * **Click mouse** to make the bird drop the stone in to the bottle.
+
 ###Process
+
 * Build a bottle
 ![](images/wyu_images/bottle.png)
 Here, I use the **rectangle** and **lines** to build the body of the bottle. It reminds me of the first week when I built my house. **Small things but really need time** to find the points to make those shapes as an entity.
