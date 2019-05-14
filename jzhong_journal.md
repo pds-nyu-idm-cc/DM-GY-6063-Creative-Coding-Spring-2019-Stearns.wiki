@@ -1,5 +1,147 @@
 # James's Creative Coding Journal
 
+## May 12
+### Final Project almost completed
+Happy mother's day.
+
+I am making the changes that I said I would do.
+
+As advised by Phillip, I added a `boolean[] modes;` in my main tab and establish the array size with `int qtyModes;`
+
+I got 6 modes, including the Dr. Strange easter egg, so my `qtyModes = 6;`
+
+For the switch, a seperate function is added, triggered by key press and it will turn each mode on and off: 
+
+```
+void keyPressed() {
+  switch(key) {
+  case'0':
+    modes[0] = !modes[0];
+    break;
+  case'1':
+    modes[1] = !modes[1];
+    break;
+  case'2':
+    modes[2] = !modes[2];
+    break;
+  case'3':
+    modes[3] = !modes[3];
+    break;
+  case'4':
+    modes[4] = !modes[4];
+    break;
+  case'5':
+    modes[5] = !modes[5];
+    break;
+  default:
+    println("Mode not available yet!");
+    break;
+  }
+}
+```
+
+Then in the draw loop, these if statements are added:
+
+```
+  if (modes[0]) strange();
+  if (modes[1]) rotating_circles();
+  if (modes[2]) rotating_freq();
+  if (modes[3]) rotating_freq2();
+  if (modes[4]) particles();
+  if (modes[5]) freq();
+```
+
+Essentially, these are just drawing different modes from the array and see if they are on. If they are, it will display. And they won't be distrubed if other modes are being turned on and off. 
+
+_About my Concerns:_
+
+Turns out, the global variables are fine because I barely change them. They are more like a reference then actually variables. I already put the ones that needed to be changed in local. YAY me!
+
+Now, the second concern has come up quite usually, and I am trying to establish the colorMode, strokeWeight, fill, etc. at the begining of each mode. I did put each mode in a different tab which healped a lot. I think it is a good habit.
+
+I do need to replace each of the `background();` into a shape with a very low alpha. This way, a tthe same time it cleans out the trails of the current mode, it won't block the previous mode.
+
+These modes are just layering on top of each other, so I needed to be careful of not blocking the bottom ones.
+
+Please feel free to copy my project and use it with a song you like. The instruction of switching songs is commented on the file.
+
+P.S. Thank you Jude for saving a copy of my project. I accidentally broke my newly edited code and almost ruined the whole project. Thankfully, Jude made a copy to play with and saved my life!
+
+
+It has been a wonderful semester before graduation. I appreciate Phillip's time and efforts and our peer's support. 
+
+Wish everyone all the best!
+
+
+
+## May 8
+### Final Project improvements
+I reflected upon Phillip's suggestion and changed the `if-then` into a switch using `key` as its switch.
+
+Here is a comparison of my original code and the updated version.
+
+original:
+
+```
+if (key == '1') {
+  rotating_circles();
+} else if (key == '2') {
+  rotating_freq();
+} else if (key == '3') {
+  rotating_freq2();
+} else if (key == '4') {
+  particles();
+} else if (key == '0') {
+  strange();
+} else {
+  freq();
+  }
+
+
+```
+
+
+updated version:
+
+```
+switch(key){
+	case '0':
+	strange();
+	break;
+	case '1':
+	rotating_circles();
+	break;
+	case '2':
+	rotating_freq();
+	break;
+	case '3':
+	rotating_freq2();
+	break;
+	case '4':
+	particles();
+	break;
+	default:
+	freq();
+	break;
+}
+```
+
+It seems that in this case, the swtich is faster to use, but functionally, they have very little differences. I would argue that the `if-then` is more intuitive especially for me who is new to java.
+
+However, it is definitely worth changing given that I am attempting to change from alternating trought different displays to turning them on and off by toggling the number key. 
+
+
+I am concern about two things: 
+
+1. the global variables I am using in multiple screens might be changed in one screen but are not supposed to change in the other ones
+2. the different colormodes, stroke values, fill colors might interfere each other when I turn on more than one screen at a time.
+
+My purposed solutions:
+
+1. I might need to declare local variables instead of using global ones.
+2. I might need to establish these values at the begining of each screen.
+ 
+
 ## May 6
 ### Final Project is getting into shape
 It is excited to know that my Final Project is comming into reality. Although I could not fulfill my ambitious goals as I mentioned during the pitch deck, I did accomplish my more practicle goals which are:
@@ -33,6 +175,7 @@ I should go for another approach. The only one I could think of is to PImage the
 I admit that my goal for the final project is too ambitious. I might not be able to make the image manipulation part work because 1) I am not 100% confident in image manipulation (especially after failing the image utility), and 2) live video feed is very hard to capture (takes a lot of computing power that I probably dont have).
 
 So, I focus on fulfilling my original humble goal of making the program work with several different modes. If I have time, I will try incorporating live sound to it. I don't think it is going to be very hard since minim already has the feature of sampling from the computer inputs. I just need to figure out whether the command for beat detecting and FFT of live audio and .mp3 files are different or not.
+
 
 
 
@@ -292,6 +435,20 @@ for(int i = 0; i<count; I++) {
 ```
 What `map();` does in this example is that it takes the int i from 0 to count
 
+## April 11
+### Thoughts after Round Table
+I think the final project idea has been too ambitious.
+
+Now, I decided to focus on the more achievable goals:
+
+- enable beat listener class as an improvement of MidTerm project
+- create some sort of UI: either graphic or just key presses - so that user can be creative
+- accomplish the moving particles/circles with Class, which I was not able to do in the Mid-Term.
+
+I would only start incorporating SonicPi and sample livesound when I am comfortable and satisfied with the project fulfilling the goals above. And I believe these goals are fundamental for incorporating livesound as well as graphic manipulation.
+
+Speaking of graphic manipulation, I don't think I am going to try that because it needs a lot of power and it also requires another library. I am only scratching the surface of the current one: Minim. I figured I should only start using the other ones after I am comfortable with this one.
+
 ## April 9
 
 ### Round Table + Final project idea
@@ -303,11 +460,45 @@ To transform from my mid-term project to the final, I will need to redesign the 
 
 I got the inspiration from last weeks research presentation, in which the programmers DJ'ed and coded graphics at the same time. I am essentially making a more approachable version of it and will only require a little coding (or no coding) techniques.
 
+## April 3
+### forgot about the beat listener class
+I didn't realize until I presented my midterm in class that I did not put a beat listener class in my project.
+
+I was imitating the example and realized that I could not use the beatLister class. I was confused for whole week thinking that it should be included in minim's library, since it was in the example. I think my brain just selectively skipped the Class function underneath the variables because I usually put it in another tab.
+
+Here is what need to be added into my mid term project:
+
+```
+class BeatListener implements AudioListener {
+  private BeatDetect beat;
+  private AudioPlayer source;
+  
+  BeatListener(BeatDetect beat, AudioPlayer source) {
+    this.source = source;
+    this.source.addListener(this);
+    this.beat = beat;
+  }
+  
+  void samples (float[] samps) {
+    beat.detect(source.mix);
+  }
+  
+  void samples (float[] sampsL, float[] sampsR) {
+    beat.detect(source.mix);
+  }
+
+}
+```
+
+Essentially, this class just combined beat detector, which is included in the library already, with the AudioListener, which I don't know what for. It is interesting to see how two objects in libraries can be combined to make a new object. 
+
+I will definitely look closer next time when I use a new library.
+
 
 ## April 2
 
 ### Complete project
-I managed to incorporate three patterns in my art, and let it run without the `backtround(0)` so when the song is over there will ba an image created using the song's data.
+I managed to incorporate three patterns in my project, and let it run without the `backtground(0)` so when the song is over there will ba an image created using the song's data.
 
 ### Unable to use Class
 I tried to translate the code from a for loop to a more object based structure, but it didn't work. I am going to use the old `for loop` just for the demonstration. And I will probably add some more feature to the code.
@@ -365,7 +556,24 @@ Second, the `circles.animation` function requires way more complicated coding th
 
 * I treated it as the easing part that we used in one of the class challenges, and my logic is that every time Minim detects a beat, it will make it bigger by 5 pixels in radius. I think what I had mistaken was the visualizer changes every frame while easing require several frames to work.
 
+I will go to one of the TA hours to seek help on topics such as ArrayList, Objects, etc.
+
 ## Mar 30
+
+### beat listener not working
+
+It might have been because of the new update, I cannot use the beat listener object shown in the example:
+
+`BeatListener  bl;` 
+
+It might have been removed from the library and there should be another way to get it back. 
+
+![alt text](images/jzhong_images/screenshot bl.png)
+
+I followed two different examples, though, which might have contradicted with each other.
+
+I don't think I will have the time to figure it out because I still need to get to the Class object for my moving particles. Right now I am stuck with the `for()` loop, which actually works, but I wanted to include Class because we learned about it. I might need to go to the TA for help.
+
 ### Getting it ready
 
 This week I have been working on the visualization project and it is going well. I decided to use minim to extract a `beat` parameter, which will then be assigned to the y-coordinate of my shapes.
@@ -387,6 +595,16 @@ The next step is to make the data extracting more controlable. For now, the FFT 
 I would also see if I can get another set of data with Minim. For now I only get the frequency and amplitude. With another set of data, I can assign it to another parameter. For example, I am currently using frequency as the x axis, and amplitude for the radius. With another data set, I can get the music to control the y axis, too.
 
 Feel free to explore my project in the student_work folder.
+
+## March 18
+### Midterm Project Ideas
+I am inspired by Iris' ideas, and I also want to make moving particles. However, I want my particles to move according to something. I think it would be interesting to sample data from a picture or sound, which are not usually seen as numbers, and channel them in actively changing data sets. Then I can use this data set to create moving particles which will then draw something.
+
+I am leaning into sound files because I have a music background and I've made some music myself. I understand the relationship between time and vibration in music, and I believe they are very suitable data for dynamic data sets.
+
+At the same time, there are some libraries/gadgets available for Processing which are made for analyzing audio. What I need to do is just to learn how they function and sample the data I want from them. Incorporating what we have learned in class, e.g. for loops, objects, movements, I believe I can make something excited.
+
+I will come back to this after spring break. I wish everybody a wonderful and relaxing spring break!
 
 ## March 12th
 
