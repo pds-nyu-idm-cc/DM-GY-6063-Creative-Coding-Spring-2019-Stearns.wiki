@@ -140,8 +140,9 @@ After adding the obstacles to my final project, I really feel it more like a gam
 It looks harder than I thought before.
 
 ### Imagination
-Start Setting 1
-![](images/wyu_images/start 1.jpg)
+
+Start Setting 1<br>
+![](images/wyu_images/start\ 1.jpg)
 
 This one is really cute, and have 4 functions to click: 
 
