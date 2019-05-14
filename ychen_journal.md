@@ -1,6 +1,35 @@
 # Iris Chen's Creative Coding Journal
 
-## Sunday, May 5
+## Monday, May 13th
+
+### Journal 32: final final final
+
+Done! Finished everything and very satisfied with what I've created!
+
+I wanted to extend my midterm sketch, which used the particle system and array to create patterns of lines, to make something more fun and dynamic. My goals were to:
+
+* 1) add texture;  
+* 2) add sound; 
+* 3) use control P5 for interaction.
+
+First two: checked. Unfortunately I didn't get to the third one. But that's ok—I've completed what I really really wanted to do and the work turned out pretty nicely. 
+
+See final document: SpaceSimulation_ Final_Final.pde (wish we could embed video in markdown!)
+
+
+## Thursday, May 9th
+
+### Journal 31: Final Update - changing colors (Final_5.pde)
+
+So today Phillip helped me create a class for the colors so I could make them change more subtly. We used a TriWave () class and the sketch has a fading effects!
+
+![](images/ychen_images/Final 5_1.png)
+![](images/ychen_images/Final 5_2.png)
+
+However, I wanted to see if I can make them change to random colors over time. I will look at lerpColor() function and see if I can do it.
+
+
+## Sunday, May 5th
 
 ### Journal 30: Final Update - changing colors and adding sound file (Final_4.pde)
 
