@@ -1,3 +1,14 @@
+## Last Update 5/13
+
+I decided to keep the circles as they are and not change them to a PImage because I like how the user can interact with them after the initial drawing on the screen. Some updates I did add were adding instructional text on the screen so when it launches the user knows what to do. Once the mouse is clicked, the text goes away. I also added in sound to make it a more exciting experience and I looped it so it will never stop.
+
+I think the next step with this is to learn how to make the bubbles move with a camera so the user will not have to press a mouse, they will be able to move in front of the screen. If you have an example of this, please let me know! I want to see if I can make this work. I learned a lot in this class, and I'm going to try to continue making projects to see how far I can push myself. Hope You have a great summer!
+
+Nicole 
+
+![](images/nimeth_images/watercolor0743.png)
+
+
 ## Final Watercolor Serenity 5/5
 
 
