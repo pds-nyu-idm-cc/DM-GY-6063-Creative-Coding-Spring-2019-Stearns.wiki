@@ -1,3 +1,8 @@
+## The Final: Feels
+### May 13
+Anything is possible. I doubted myself and yet here I am having made exactly what I set out to with some cool new features. I am beyond proud of myself for holding on and finding a way to make it work. Check it out!
+![Feels](https://im4.ezgif.com/tmp/ezgif-4-9332ed530432.gif)
+
 ## The Presentation
 ### May 7
 My classmates are amazingly talented. The projects presented were truly a sight to see. I wish I would have changed course after finding the exact code for the music visualizer. It feels as though I did not get to add much to the project. That it did really come from me. I could be graded on the music I create via Sonic Pi but the fact that this course was on Processing makes that feel weird. What can I do? I can make music via Sonic Pi and use it as an audio file in a processing visualizer. That way I wouldn't feel so tied to the online resources I found. I can't just use someone else's code as my own. Bad karma. So I will make some beats and make a music visualizer to show what it would look like. Late pivot but one that I can actually put my name on with pride.
