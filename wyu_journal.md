@@ -142,7 +142,7 @@ It looks harder than I thought before.
 ### Imagination
 
 Start Setting 1<br>
-![](images/wyu_images/start\ 1.jpg)
+![](images/wyu_images/start1.jpg)
 
 This one is really cute, and have 4 functions to click: 
 
