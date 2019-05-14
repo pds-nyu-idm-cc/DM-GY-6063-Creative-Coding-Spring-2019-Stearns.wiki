@@ -1,9 +1,25 @@
 # Silu Xu
 
+## MAY 13th-finalweek
+### 1.
+I am pretty surprised and satisfied with what I have got so far. When I first started, I once worried about how to extend my idea and make the project more functional and interactive (which is the problem I have in midterm). I talked to Cheyu at that time, and he told me there is always more to add. Just do the ideas you have first. 
+And then, through the process of learning in every workshops and officehour, I found that when I know what I can with coding, I have more ideas. Although there is definitely more to extend on this project, I think it contains most of the elements I want to achieve in my pitch.
+![](/Users/siluxu/Desktop/coding/DM-GY-6063-Creative-Coding-Spring-2019-Stearns.wiki/images/SXu-images/wk151)The place with red arrow is interactive 
+
+I used to have resistance towards coding, but now I find it interesting and full of possibilities.  I am glad that this course take me into a whole new world. 
+
+### 2.what I failed 
+2. I want the person on the boat do a mirror rotating motion, but I didn’t find any build-in function to do that. I tried to put a mirror image (I mirror it in photoshop ahead) on top of the person while I mouse over, however I don’t know how to make the lower image disappear while I do that. So I gave up and simply did the rotating part lol.
+
+2. Another attempt I failed was giving a scale up motion to the information image while it opening. Right now, when you mouse over the upper right label, the image with background information for this painting directly show up in the center. I used to want the info image to pop out from the label and scale up gradually to the center. I tried to use `sin()`, but that made the info image scale back and forth. Emmm I think I should try to write a function that add up the width and height of info image gradually. 
+
+### 3.
+It took me a long time to figure out how to make the sailing boat stop at the ending. I wrote a if statement `if(x2 - x) <= 1…` first, but `x2-x/sailtime` would become decimal in the end, and the boat would wondering(shaking) for a while in the ending area before it stopped. At last I add abs and changed x to pos.x, so the boat could stop immediately at the end.  
+
 ## MAY 7th-wk13
 ### 1.
 I ask Cheyu why using for loop is not working for motion, and I understand the differnece. For loop only move the image to another position, and that create the trail of its step in a minute. However, we won’t be able to see the motion. 
-![](images/SXu-images/屏幕快照131.png)
+![](images/SXu-images/wk131.png)
 
 
 ### 2.
@@ -125,7 +141,7 @@ Moreover, since I did not draw too many keys, I think using chords should be mor
 
 ## March 12th-wk6
 ### 1.
-![](images/SXu-images/屏幕快照2019-03-12下午5.37.25.png)
+![](images/SXu-images/wk61.png)
 
 I suddenly have the idea that, instead of choosing from the real keyboard and drawing keyboard on screen, why don't we combined them? The user can choose either using physical keyboard or mouse sliding to create a sequence of sound. 
 
@@ -133,7 +149,7 @@ I suddenly have the idea that, instead of choosing from the real keyboard and dr
 
 I do some research on music simulator, and there is a lot going on already. One of the simulator call “sampulator” inspired me for its simplicity. It does not add a single sound like other ones. To help music beginner makes good music in a short time, some of the sounds that a single button generate actually contain a sequence of sound, a chord. It also adds human voice on the bottom line of keys. Maybe I can use some sound other than a single instrument one too! even nature sound!
 
-![](images/SXu-images/屏幕快照2019-03-12下午5.37.44.png)
+![](images/SXu-images/wk62.png)
 [http://sampulator.com/]()
 
 
@@ -206,7 +222,7 @@ A challenge I am facing is the learning pace is too fast for me. Not only I don'
 
 To imitate Andy Warhol's style, my first idea was to put in an image and change the colour, hue, and etc. I liked the blue coke bottle piece I saw at the Whitney Museum, so I want to reproduce that.  Then I noticed that it was difficult to find the exact area of the bottle, so I decided to draw a bottle-like shape as a compromise. I wrote my drawing machine with a for loop to draw the image, but we need to use recursion. It can achieve the same function but the logic is different. That was the most challenage I faced. 
 
-![](images/SXu-images/屏幕快照 3.png)
+![](images/SXu-images/wk43.png)
 
 
 
@@ -226,7 +242,7 @@ People can get a close look at the details, turn them around, and make a combina
 
 This week I had a hard time finding what game I can do with my little coding experience. In the end, I did a snake game but I didn’t successfully draw a real snake and control its tail. Instead, I replaced the snake with the little ball I made the last time. One of the major challenage I met was how to make the ball detect the object (the food in snake game). After asking for help from others, I ended up bringing up the range that the ball detects things, so the object is easier to be detected. Another challenge I didn’t manage to solve is to actually end the game. I think I might need to add another “if” condition. 
 
-![](images/SXu-images/屏幕快照 .png)
+![](images/SXu-images/wk32.png)
 
 
 
@@ -254,7 +270,7 @@ One of the projects I love is the Penguins Mirror.
 
 The Penguins Mirror is an interactive mirror constructed with 450 stuffed penguins atop rotating motors. The artist Daniel Rozin also makes several similar rotating interactive installation like fur mirror, wooden mirror. I find really interesting that coding change the way a mirror can be. 
 
-![](images/SXu-images/屏幕快照 2019-02-26 下午5.27.10.png)
+![](images/SXu-images/wk11.png)
 
 
 ### Inspiration
