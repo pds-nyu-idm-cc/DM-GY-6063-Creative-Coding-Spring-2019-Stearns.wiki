@@ -1,7 +1,49 @@
 # Yundi Jude Zhu's Creative Coding Journal
 
+## Monday, May 13, 2019
+### Week 14 Journal 27&28: Final notes
+
+Here is the final documentation for my final project:
+
+"Face Pong" is an AR Pong Game that can turn any same-color object into virtual paddels to hit the ball. 
+ 
+ * Use the mouse to click on the object and the program will start color tracking and draw rectangles. 
+ * Move your object to hit the ball to score.
+ * The higher the score is, the faster the ball moves.
+ * Press "s" to save a screenshot.
+ * Press "r" to reset the ball's position, in case it's stuck somewhere. This function is also used to test what happens when the score reaches 100, 300, 500, 1000.
+
+Check out the creative making process here: [http://www.juuud.com/argames](http://www.juuud.com/argames)
+
+For this final project, I extend the computer vision I've been exploring since my midterm project--AR Spongebob Selfie Prototype.
+
+I customized functions to make the ball move and generate smoke after collision. I also used Array and ArrayList to make multiple paddles and smoke effects. I used video as my main media for AR and computer vision. The program can also export screenshots when press the "s" button.
+
+The meaning of this interactive program is not about getting higher scores, but to try out the AR function by turning anything into a human-computer interaction tool. I want people to make funny movements and take interesting screenshots while playing around with the ball.
+
+I cannot believe this is the last journal. I had a great semester, and it's been an amazing start for my life-long exploration of creative coding. Thanks to professor, amazing classmates, and all the amazing artists that we learned about during the semester!
+
+Keep on the good work!
+
+## Tuesday, May 8, 2019
+### Week 13 Journal 26: Inspiration from classmates' fial project presentation
+
+First of all, I want to say that I am so honored to be in a group of super talented people. I saw so many great projects today, and I am super excited for the future use of our final projects.
+
+Nicole and I want to combine our projects together. We would like to make Nicole's amazing bubbles interact with human shadows captured by computer vision. It should be possible if I imported her particle codes into my computer vision library. I know how to make the bubbles appear on video, which I did for my midterm project. The problem is how do I transfer the mousePressed() into human-shape detection.
+
+Here are two solutions I brainstormed:
+First, I can use my Face Pong strategy to detect the color of human skins and transfer into virtual bubbles. The bubbles can then generate particles that can be interactive to other bubbles.
+
+Or, I can use the same code for pixel motion detection. The particles can be generated according to the amount of pixel changes, like more bubbles will pop up if you move your arms super fast.
+
+Maybe these two strategies can both exist so that we have one class of bubbles for human shapes and one class for movement.
+
+Sounds like a plan and I will work on it!
+
+
 ## Tuesday, May 7, 2019
-### Jouranl 22: Final Wrap Up
+### Week 13 Jouranl 25: Final Wrap Up
 
 I have been exploring the video and computer vision in Processing and find it very interesting to engage human-computer interactions.
 
@@ -85,7 +127,7 @@ Of course what I learned and capable of doing is just the tip of an iceberg. But
 A big thank you to my professor and classamtes!
 
 ## Tuesday, April 30, 2019
-### Journal 21: Updates on Final Porject
+### Week 12 Journal 24: Updates on Final Porject
 
 So, last week, I was able to use an arraylist to create multiple squares by color tracking. Once I click on the color that I want to track, the program is able to draw squares on the similar colors sensed by the camera.
 
@@ -122,7 +164,7 @@ But I couldn't make this code work:
   I need help please!!!
 
 ## Monday,April 29, 2019
-### Journal 20: Notes on computer vision
+### Week 12 Journal 23: Notes on computer vision
 
 Here is my study notes on computer vision.
 
@@ -181,7 +223,7 @@ If (count > 0) {
 Threshold is used to better track the color. It looks more stable.
 
 ## Tuesday, April 23, 2019
-### Journal 19: Final project update: Color Tracking
+### Week 11 Journal 22: Final project update: Color Tracking
 
 I have been watching Daniel’s tutorial on Computer Vision and played around with the [Blob Detection](https://www.youtube.com/watch?v=h8tk0hmWB44&list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8&index=5&t=0s) example. 
 
@@ -202,7 +244,7 @@ I can probably add one more Arraylist for another PVector that responds to the m
 
 
 ## Monday, April 22, 2019
-### Journal 18: Inspiration: Microsoft Kinect
+### Week 11 Journal 21: Inspiration: Microsoft Kinect
 
 Except the computer vision that I have been exploring, I also found Daniel Shiffman’s tutorials on [Kinect and Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZMlWHdcy8hAGDy6IaoxUKf). 
 
@@ -211,7 +253,7 @@ This playlist covers how to use the Microsoft Kinect depth sensor (both version 
 Sadly, I don’t own a Microsoft Kinect depth sensor, so I can’t really run the result to see how it looks like. But, I think so far it’s good for me to learn more about the pixels. As far as I understand, the Kinect works on detecting pixels and pixel sorting to map out the depth of images.
 
 ## Tuesday, April 16, 2019
-### Journal 17: I turned myself into a gorilla!
+### Week 10 Journal 20: I turned myself into a gorilla!
 
 I really enjoy the final assignment of pixel sorting and image manipulation. I made a mouse-triggered interactive mirror (I used still image of myself instead of live camera, so not exactly a mirror) to turn myself into a gorilla. According to the requirement, I used pixel sorting, filter() to invert the image, brightness() to dissolve the image and saturation() to make it exaggerated.
 
@@ -222,7 +264,7 @@ I have already been thinking about using a lot of headshots to create a horror m
 ![](https://static.stereogum.com/uploads/2014/07/01bff2a9-608x547.jpg) 
 
 ## Monday, April 15, 2019
-### Journal 16: Inspirations
+### Week 10 Journal 19: Inspirations
 
 As I mentioned earlier in my journals, I work and live few blocks away from the [Coolture Impact](https://www.cooltureimpact.com/), an interactive public art platform at Port Authority Terminal. 
 
@@ -240,7 +282,7 @@ I was watching [Daniel’s tutorials](https://www.youtube.com/playlist?list=PLRq
 
 
 ## Tuesday, April 9, 2019
-### Jouranl 15: Thoughts on Final Project
+### Week 9 Jouranl 18: Thoughts on Final Project
 
 For Final project, I want to keep exploring the live camera interaction artwork with Computer Vision and P5JS. I want to show my capability of creative coding in use of conditional loops, arrays, PVector, images, and imported libraries.
 
@@ -255,7 +297,7 @@ Here are some of my ideas for final project, I will eventually pick one from the
 I also want to know how to export the Processing works to website and mobile devices for prototyping.
 
 ## Monday, April 8, 2019
-### Jouranl 14: Inspiration
+### Week 9 Jouranl 17: Inspiration
 
 I have been browsing other’s interactive artwork and tried to get inspired for the final project. I was searching “camera motion” on OpenProcessing, and here are some of interesting projects that I found:
 
@@ -268,7 +310,7 @@ However, I found many examples found on OpenProcessing cannot work while my brow
 I also found Daniel Shiffman’s [tutorial videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) on Computer Vision. I was watching these videos for my midterm project, and I still need to look into his Blob examples.
 
 ## Tuesday, April 2, 2019
-### Journal 13: Midterm project process documentation
+### Week 7&8 Journal 14&15&16: Midterm project process documentation
 
 In this journal, I will document the process of my project-making for midterm.
 
@@ -330,7 +372,7 @@ In the end, I am very satisfied with the final product. I fulfilled my goal of m
 
 
 ## Tuesday, March 12, 2019
-### Journal 12: Midterm Update-Face Detection
+### Week 6 Journal 13: Midterm Update-Face Detection
 
 So, I found Daniel Shiffman’s workshop class six years ago at ITP on [Face Detection](https://github.com/JudeXSYD/Face-It). 
 
@@ -360,7 +402,7 @@ Code: https://github.com/atduskgreg/opencv-processing/blob/master/examples/Dilat
 These help me a lot on the first try of facial detection in Processing.
 
 ## Monday, March 11, 2019
-### Journal 11: Midterm update-What we learned so far
+### Week 6 Journal 12: Midterm update-What we learned so far
 
 I want to make an animated filter in Processing that can be applied on an AR environment. First of all, how to make the animation?
 
@@ -374,9 +416,8 @@ It means that I won't be spending a lot of time on learning new things that we h
 
 I think this is very important so that I can new shifting my main focus to how to utilize the examples and homeworks that I have did before.
 
-
 ## Friday, March 8, 2019
-### 1-Page Description about Midterm Project
+### Week 5 Journal 11: 1-Page Description about Midterm Project
 
 For the midterm project, I want to make something that can be part of an ongoing project of mine. I am proposing a Dumbo selfie challenge social campaign that engage people to explore Dumbo, take selfies with collectable AR sticker/frame/filters, which can only be unlocked on site at certain spots. The spots include famous Dumbo attractions, stores, coffee shops, bars, public park, etc. The AR sticker/frame/filters are underwater-related elements or scenes. The idea is to let users know how Dumbo looks like underwater in 80 years due to the climate change. According to [scientific research](https://www.dailymail.co.uk/sciencetech/article-5040895/New-York-map-shows-parts-city-water.html), by 2100, the estimated 500-year flood height would be 17 feet (5.2 meters), and by 2300 it would be about 50 feet (15 meters).
 
@@ -402,7 +443,7 @@ I need more research on making animation and AR demos in Processing, and how to 
 
 
 ## Tuesday, March 5, 2019
-### Journal 10: Robert Hodgin Flight 404
+### Week 5 Journal 10: Robert Hodgin Flight 404
 
 Today, it's my turn for the research presentation. One of the artists I chose is Robert Hodgin.
 
@@ -431,7 +472,7 @@ He explained in details how he came up with the idea, doing the scratch, how he 
 
 
 ## Monday, March 4, 2019
-### Journal 9: Lauren McCarthy
+### Week 5 Journal 9: Lauren McCarthy
 
 When I was watching this week's video about p5.js, Daniel Shiffman recommended another great coder on earth: Lauren McCarthy, who created p5.js.
 
@@ -445,7 +486,7 @@ These are the questions we need to think about, and we can keep asking the quest
 
 
 ## Tuesday, February 26, 2019
-### Journal 8: Today I created a drawing machine!
+### Week 4 Journal 8: Today I created a drawing machine!
 
 For the Drawing Machine project, I reproduced Piet Mondrian's "Composition with Red, Blue and Yellow" (1930). I chose it because the colors are so beautiful.
 
@@ -471,8 +512,8 @@ On canvas. No reflection.
 ####Note on the design of drawing machine to recreate this art piece:
 I wanted to make a drawing machine to randomly recreate the composition. The shapes are going to relocate themselves according to the randomly assigned big red square. It took me a while to figure out how to caculate the coordinate for each shape. The hardest part of this project is that I couldn't find a good place for using recursion. So I created a circle pattern in background. Also, I am having trouble writing a function to export the image. I wonder if there is a screenshot function in Processing?
 
-## Monday, February 18, 2019
-### Journal 7: Tech problem form The Wandering Earth(2019)
+## Monday, February 25, 2019
+### Week 4 Journal 7: Tech problem form The Wandering Earth(2019)
 
 This week, I interviwed Guo Fan, the director of China's first homemade sci-fi blockbuster--"The Wandering Earth"(2019).
 
@@ -505,7 +546,7 @@ I guess it's much hard to practice in film set. But, with the learning of Proces
 
 ## Tuesday, February 19, 2019
 
-### Journal 6: Today I (maybe) finished my first game! 
+### Week 3 Journal 6: Today I (maybe) finished my first game! 
 
 It took me almost two weeks to catch up all the coding concepts and techniques to make a super simple game in Processing. It feels like the debugging process takes centuries, but I am glad that I made something that looks like a game! Yay!
 
@@ -520,7 +561,7 @@ I went to cover the [New York Tory Fair](https://www.toyfairny.com/) these days,
 Even though my very frist game is really shitty, and I still have tons of work to catch on, I finally get the idea of what I am doing and what I should do next. Hopefully I can be able to code soon, like I am able to write and shoot.
 
 ## Monday, February 18, 2019
-### Journal 5: Coolture Impact
+### Week 3 Journal 5: Coolture Impact
 I came across an interactive display named [Coolture Imact](https://www.cooltureimpact.com/) on 42nd street, 8th Avenue. According to the website, it is "the largest interactive public art platform that intertwines reality and fantasy on the windows of the Port Authority Bus Terminal in Times Square."
 
 Coolture Impact is an incubator that explores and exploits new technologies, art content and social interaction. It creates a new paradigm in storytelling, where digital art is activated by, and exposed to, a large audience. Viewers are invited to experience and interact with art in a personal and exciting way to become an intrinsic part of the soulful artworks of our talented, featured artists.
@@ -532,7 +573,7 @@ Since I work and live in the neighborhood, I have seen at least two different pr
 I wonder what techniques used for this kind of installation? What coding language does it use? Can Processing do something like this? Can I make something cool with Processing that can be featured on this screen one day?
 
 ## Tuesday, February 12, 2019
-### Journal 4: Self challenge: Thinking in Math
+### Week 2 Journal 4: Self challenge: Thinking in Math
 
 First of all, I found this [Macdown reference](https://macdown.uranusjr.com/blog/macdown-help/) that is very helpful.
 
@@ -551,7 +592,7 @@ Since we are moving faster on the chapters, I am trying my best to adjust my log
 >>> 
 
 ## Monday, February 11, 2019
-### Journal 3: What program is that?
+### Week 2 Journal 3: What program is that?
 
 So, I looked through professor Stearns' website and found [this artwork](https://phillipstearns.com/artwork#/ayearincode/) very interesting:
 
@@ -559,8 +600,12 @@ So, I looked through professor Stearns' website and found [this artwork](https:/
 
 The website didn't say much about what program used to create this cyborg oil painting. Can we do something similar with Processing? I am super excited to know how!
 
+5/13 UPDATE: OK, now I learned that this is pixel sorting coded with Processing.
+
+[Here](http://datamoshing.com/2016/06/16/how-to-glitch-images-using-pixel-sorting/) is a blog that I found that explains in details about datamonishing for Glitch art in Processing.
+
 ## Tuesday, February 5, 2019
-### Journal 2: Jude's inspiration
+### Week 1 Journal 2: Jude's inspiration
 
 I am a full-time multimedia journalist who covers US-China related stories. My job requires me to be inspired by all the local and international media and news agencies. So, I am really into New York Times, New Yorker, VOX, VICE, and many Chinese media companies, such as Xinhua News Agency (新华社), South China Morning Post（南华早报）, and some social media channels like 当下频道 (sorry I didn't find their English name). I read their stories and watch their videos on a daily basis to get story ideas. I want my work to go viral and engage social awareness on some topics. Last year, I did a [short documentary](https://www.facebook.com/watch/?v=10156444655351291) on how Trump's immigration policy has been impacting millions of hardworking international students in getting their work visa.
 
@@ -571,8 +616,14 @@ I am also inspired by "Summer Wars" (2009) and "Ready Player One" (2018), which 
 ![](https://media.giphy.com/media/3tMxUacS1ahcNSdBVh/giphy.gif)
 A clip from "Ready Player One" (2018)
 
+Also! I made my very first sketch in Processing for assignment one. I coded (not drew) a pig house:
+![](images/yzhu_images/pighouse.png)
+
+It was super challenging for me, because I always doodle simply on a paper. I am used to see the magic happens with the movement of my hand and the ink from a pen. This was the very frist time that I drew a picture with calculation of the coordinates and length of lines. Images in my mind are converted into computer languages which is based on math. I started to view the world differently, which is an amazing experience.
+
+
 ## Monday, February 4, 2019
-### Journal 1: About Yundi Jude Zhu
+### Week 1 Journal 1: About Yundi Jude Zhu
 
 ![](https://66.media.tumblr.com/2f7033d432826a8fc7ef20bf626a5c85/tumblr_nus14aE8YX1uefyhgo1_1280.jpg)
 Jude's crazy selfie
