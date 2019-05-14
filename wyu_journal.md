@@ -1,6 +1,6 @@
 # Wen Yu's Creative Coding Journal
 
-## Saturday May, 11th
+## Saturday May, 12th
 Hope I can finish the game tonight :)
 
 After finding the music, what I need to do is to use the right library to import the music. However, I never thought the problems would happen again.
