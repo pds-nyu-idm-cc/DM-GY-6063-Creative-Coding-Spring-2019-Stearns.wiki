@@ -120,13 +120,13 @@ Today I finish the demo of my game, and I really add a lot of things.
 To be honest, when I look back at my midterm project, I cannot believe that I made such a huge different project. This result really encourages me to try more in the future.
 I feel so happy at the final I clearly learned how to use **ArrayList** to remove and add particles, which used to be a hard task for me to understand throughly. 
 
-###Midterm Animation
+### Midterm Animation
 ![](images/wyu_images/midtermproject.png)
-###First Final Project Sketch
+### First Final Project Sketch
 ![](images/wyu_images/firstsketch.png)
-###Continuous Changing
+### Continuous Changing
 ![](images/wyu_images/addobstacles.png)
-###Final Demo
+### Final Demo
 ![](images/wyu_images/demo1.png)
 
 From above pictures, it is clear that my project really get a huge progress. Much better than I used to think about my final project. Just add more game functions and use the sense of movement, and the same idea can be such different.
@@ -135,11 +135,11 @@ What is more, jus using the change of color can make so much imagination and fan
 
 Thanks to my final project, with using almost all the functions in processing, now I can certainly say that I have a good commend of basic knowledge of processing.
 
-##Friday May, 3rd
+## Friday May, 3rd
 After adding the obstacles to my final project, I really feel it more like a game. And I need to set the control button of the game logic.
 It looks harder than I thought before.
 
-###Imagination
+### Imagination
 Start Setting 1
 ![](images/wyu_images/start 1.jpg)
 
@@ -178,7 +178,7 @@ if (bottonisclicked){
 }
 ```
 
-###Reality
+### Reality
 
  ![](images/wyu_images/start3.png)
  
@@ -192,7 +192,7 @@ I would like use the perlin noise to build the terrain. However, the functions o
 
 I appreciated some code from openprocessing, but most of them are made by p5.js. And try to transfer the code from p5.js to processing are more complicated than I tried before.
 
-###For example
+### For example
 
 * `push()`problem
 
@@ -264,7 +264,7 @@ I really like it when the picture only has it contour and the contrast between w
 It encourages me to change my game into black and white with its contour of my bird, sea and seashore.
 Also, it looks like traditional Chinese painting style of Ink wash painting. Only with the change of lines it can present the movement in a really simple way.
 
-###*The Swords*
+### *The Swords*
 
 ![](images/wyu_images/jianshuo.gif)
 
@@ -367,7 +367,7 @@ The difficult I met in my project is that I do not know how to make my stones ac
 ## Friday March, 22th
 After deciding that I want to build a simulator about the story of JingWei, I start wondering how to present it.
 What I want is trying to make the player to experience the story of Jingwei
-###Imagination
+### Imagination
 * Use a **bottle** to present the sea
 
 * Use the **image of bird** to present the girl called Jingwei
@@ -589,10 +589,13 @@ And here is my first game
 ![](images/wyu_images/ball1.png)
 ![](images/wyu_images/ball2.png)
 
-###Process
+### Process
+
 I made the two balls to move from different direction and **collide** with each other. Then the balls **change** the direction to the wall and back to collision.
 And I add an **interaction** in this game using `keyPressed` to change the background color.
-###Challenges
+
+### Challenges
+
 The challenge I met in this game is to make the two balls to collide with each other and change their direction.
 I use `if` statement to control the collision and change the direction
 
@@ -619,18 +622,20 @@ the **change** of the **value** of the variable`speedX` help the circle to move 
 
 But, in this process, I do not use the **distance** bewteen the two balls to change the direction and the collision, and next time I will try to use it instead of using math to calulate the distance between two balls.
 
-
-
-
 ## Friday February, 13th
 ###About Me
 I am a person who wants to try a variety of things and pursue a sense of freshness. I learned some things about film editing while I was undergraduate, but I still don’t know much about creative practice. I am currently interested in these areas of big data and interaction design. I feel that it is a very cool thing to create a work in a field that I have not tried through my own learning from scratch, especially in the field of big data visualization. Currently, my favorite project is Histography, which is an interactive timeline spanning 14 billion years of history, from the Big Bang to 2017. 
 
 Here is the [LINK](http://histography.io).
+
 ## Wednesday February, 11th
-###My Inspiration
+
+### My Inspiration
+
 To be honest, my inspiration is from a friend of mine. My friend's major is interactive design. I often see the projects and works he has created on Facebook and I find it very interesting. Since I have been learning more about traditional news reports and theoretical knowledge, I am curious about the unlearned design and interactive design fields. In addition, I used to be an intern at Uber during my undergraduate degree. I really like the company's design philosophy. It is minimalist and close to life and is committed to connecting the city and people. This also makes me have more expectations for learning creative coding.
+
 ## Friday February, 8th
+
 Today, I tried to create the first week homework, a house.
 To be honest, when I first saw the project, my imagination is 
 
@@ -644,7 +649,7 @@ Here it is
 
 Although this house is very simple, I think I can use some basic knowledge of processing to finish it.
 
-###IN PROCESS
+### IN PROCESS
 
 I use rectangles and triangles to build the house, it was harder than I thought before, cz I need to calculate the **width** and the **height** of the rectangle and triangle. Also I need to remeber those points to combine those shapes into a entity....
 
@@ -675,7 +680,7 @@ After watching the videos of Daniel, I found it will be nice for me to make the 
 
 After trying several times, I found I can make *the `y` to subtract some value*, while *the `x` keeps adding value*, then the sun will move like a curve line.
 
-###RESULT
+### RESULT
 
 ![](images/wyu_images/house6.png)
 Looks great! My first processing project is cute.
